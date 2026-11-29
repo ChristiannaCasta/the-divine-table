@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<title>The Divine Table IV</title>
+<meta name="description" content="The Divine Table IV by Christianna Casta, Dream Path to the Sun." />
+<meta name="theme-color" content="#14110e" />
+<meta name="apple-mobile-web-app-title" content="The Divine Table IV" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2314110e'/%3E%3Cpath d='M32 14c-3.2-3.4-7.6-4.6-13-4.4v40c5.4-.2 9.8 1 13 4.4 3.2-3.4 7.6-4.6 13-4.4v-40c-5.4-.2-9.8 1-13 4.4z' fill='none' stroke='%23c4a35a' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M32 14v40' stroke='%23c4a35a' stroke-width='3'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Outfit:wght@300;400;500;600&display=swap" />
+<style>
+:root{
+  --ivory:#f6f0e6; --paper:#fbf7f0; --cream:#efe6d6; --ink:#1c1814;
+  --muted:#7a6f62; --line:#d9cdb8; --rule:#d9cdb8; --gold:#a6853a;
+  --gold-bright:#c4a35a; --gold-soft:#c4a35a; --espresso:#14110e;
+  --font-display:"Cormorant Garamond","Iowan Old Style",Georgia,serif;
+  --font-sans:"Outfit",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--ivory);color:var(--ink);font-family:var(--font-sans);font-weight:300;line-height:1.5;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;background:none;border:0;cursor:pointer;color:inherit}
+.font-display{font-family:var(--font-display)}
+.kicker{font-family:var(--font-sans);letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-size:.68rem;font-weight:500;line-height:1.6}
+.gold-rule{background:var(--gold);width:3.5rem;height:1px}
+.pill-gold{color:#1c1612;background:rgba(201,162,77,.38);border:1px solid rgba(201,162,77,.55);border-radius:9999px;backdrop-filter:blur(8px)}
+.chip-btn{min-height:44px;border-radius:9999px;border:1px solid rgba(201,162,77,.4);background:rgba(201,162,77,.2);padding:.4rem 1rem;font-size:.72rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.chip-btn.on{border-color:rgba(201,162,77,.7);background:rgba(201,162,77,.45);color:var(--espresso)}
+.btn-gold{display:inline-flex;min-height:44px;align-items:center;justify-content:center;gap:.5rem;border-radius:.375rem;border:1px solid #8a6d2f;background-color:#c9a24d;background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.07) 0 2px,rgba(0,0,0,.03) 2px 4px),linear-gradient(135deg,#e6cb7d 0%,#c9a855 30%,#a6853a 52%,#d3b26a 78%,#93702c 100%);box-shadow:inset 0 1px 0 rgba(255,246,214,.65),inset 0 -1px 0 rgba(90,66,18,.35),0 1px 2px rgba(20,17,14,.18);padding:.5rem 1.25rem;font-size:.875rem;font-weight:600;letter-spacing:.04em;color:#241a08}
+.btn-gold:hover{filter:brightness(1.06)}
+.dl-pill{display:inline-flex;min-height:40px;flex-shrink:0;align-items:center;justify-content:center;gap:.45rem;border-radius:9999px;border:1px solid #8a6d2f;background-color:#c9a24d;background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.07) 0 2px,rgba(0,0,0,.03) 2px 4px),linear-gradient(135deg,#e6cb7d 0%,#c9a855 30%,#a6853a 52%,#d3b26a 78%,#93702c 100%);box-shadow:inset 0 1px 0 rgba(255,246,214,.65),inset 0 -1px 0 rgba(90,66,18,.35),0 1px 2px rgba(20,17,14,.18);padding:.45rem .95rem;font-size:.82rem;font-weight:600;letter-spacing:.05em;color:#241a08;white-space:nowrap}
+.dl-pill:hover{filter:brightness(1.06)}
+.dl-pill svg{width:15px;height:15px}
+.btn-outline-light{display:inline-flex;min-height:44px;align-items:center;justify-content:center;gap:.5rem;border-radius:.375rem;border:1px solid rgba(246,240,230,.3);padding:.5rem 1.25rem;font-size:.875rem;font-weight:500;letter-spacing:.04em;color:var(--ivory)}
+.btn-outline-light:hover{border-color:var(--gold-soft);color:var(--gold-soft)}
+.btn-outline-dark{display:inline-flex;min-height:44px;align-items:center;justify-content:center;border-radius:.375rem;border:1px solid rgba(28,24,20,.8);padding:.5rem 1.25rem;font-size:.875rem;font-weight:500;color:var(--ink)}
+.btn-outline-dark:hover{border-color:var(--gold);color:var(--gold)}
+/* Header */
+header.topbar{position:sticky;top:0;z-index:40;border-bottom:1px solid rgba(217,205,184,.8);background:rgba(246,240,230,.92);backdrop-filter:blur(12px)}
+.topbar-in{margin:0 auto;display:flex;height:4rem;width:100%;align-items:center;gap:1rem;padding:0 1rem}
+@media(min-width:640px){.topbar-in{height:4.25rem;padding:0 1.5rem}}
+.brand{display:flex;flex-shrink:0;flex-direction:column;line-height:1}
+.brand .b-series{white-space:nowrap;font-size:.62rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.brand .b-title{white-space:nowrap;font-family:var(--font-display);font-size:1.05rem;line-height:1.25;color:#7d5f27}
+@media(min-width:640px){.brand .b-series{font-size:.68rem;letter-spacing:.22em}.brand .b-title{font-size:1.25rem}}
+nav.mainnav{display:none;min-width:0;flex:1;align-items:center;justify-content:center;gap:1rem}
+@media(min-width:768px){nav.mainnav{display:flex}}
+@media(min-width:1024px){nav.mainnav{gap:1.5rem}}
+@media(min-width:1280px){nav.mainnav{gap:2rem}}
+nav.mainnav a, nav.mainnav button.navlink{white-space:nowrap;font-size:.68rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:#7d6c42;min-height:44px;display:inline-flex;align-items:center}
+@media(min-width:1024px){nav.mainnav a,nav.mainnav button.navlink{letter-spacing:.16em}}
+nav.mainnav a:hover,nav.mainnav button.navlink:hover{color:#7d5f27}
+nav.mainnav a.on{color:var(--gold)}
+.head-icons{margin-left:auto;display:none;flex-shrink:0;align-items:center;gap:1rem}
+@media(min-width:768px){.head-icons{display:flex}}
+.head-icons a{color:#a6853a;position:relative;display:inline-flex;min-height:44px;min-width:44px;align-items:center;justify-content:center}
+.head-icons a:hover{color:#7d5f27}
+.badge{position:absolute;top:-2px;right:-2px;display:inline-flex;min-width:1rem;align-items:center;justify-content:center;border-radius:9999px;background:var(--gold);padding:0 .25rem;font-size:.75rem;line-height:1rem;font-weight:500;color:var(--espresso);font-variant-numeric:tabular-nums}
+.badge-wrap{position:relative;display:inline-flex}
+.lang-pill{margin-left:auto;display:inline-flex;flex-shrink:0;align-items:center;border:1px solid rgba(166,133,58,.6);border-radius:9999px;overflow:hidden;background:#f2e5c3}
+@media(min-width:768px){.lang-pill{margin-left:0}}
+.lang-pill button{min-height:36px;min-width:40px;padding:.2rem .55rem;font-size:.68rem;font-weight:600;letter-spacing:.12em;color:#5c4a1e}
+.lang-pill button.on{background-color:#b28c3e;background-image:linear-gradient(135deg,#d9b968 0%,#b28c3e 55%,#93702c 100%);color:#241a08}
+.menu-btn{margin-left:.25rem;display:inline-flex;width:2.75rem;height:2.75rem;flex-shrink:0;align-items:center;justify-content:center;color:#a6853a}
+.menu-btn:hover{color:#7d5f27}
+@media(min-width:768px){.menu-btn{display:none}}
+.subbar{border-top:1px solid rgba(217,205,184,.7)}
+.subbar-in{margin:0 auto;display:flex;height:3rem;width:100%;align-items:center;justify-content:space-between;padding:0 1rem}
+@media(min-width:640px){.subbar-in{padding:0 1.5rem}}
+.nav-arrow{display:inline-flex;height:2.75rem;align-items:center;gap:.5rem;color:var(--rule)}
+.nav-arrow.live{color:var(--gold)}
+.nav-arrow.live:hover{color:var(--ink)}
+.nav-arrow .na-label{font-family:var(--font-display);font-size:1.125rem;font-style:italic;letter-spacing:.02em}
+.mobile-menu{position:fixed;left:0;right:0;top:7rem;bottom:0;z-index:30;overflow-y:auto;background:var(--ivory);padding:1.5rem 2rem}
+@media(min-width:640px){.mobile-menu{top:7.25rem}}
+.mobile-menu nav{margin:0 auto;display:flex;max-width:28rem;flex-direction:column}
+.mobile-menu a.mm-link{border-bottom:1px solid rgba(217,205,184,.8);padding:1rem 0;font-family:var(--font-display);font-size:1.875rem;color:#7d5f27}
+.mobile-menu .mm-dl{display:inline-flex;align-items:center;gap:.6rem;margin-top:1.25rem;align-self:flex-start;min-height:48px;border-radius:9999px;border:1px solid #8a6d2f;background-color:#c9a24d;background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.07) 0 2px,rgba(0,0,0,.03) 2px 4px),linear-gradient(135deg,#e6cb7d 0%,#c9a855 30%,#a6853a 52%,#d3b26a 78%,#93702c 100%);box-shadow:inset 0 1px 0 rgba(255,246,214,.65),inset 0 -1px 0 rgba(90,66,18,.35),0 1px 2px rgba(20,17,14,.18);padding:.65rem 1.4rem;font-size:1rem;font-weight:600;color:#241a08}
+.mobile-menu .mm-dl:hover{filter:brightness(1.06)}
+/* Footer carousel */
+footer.bookfoot{margin-top:1rem;border-top:1px solid var(--rule);background:var(--paper);padding-bottom:7rem}
+.foot-grid{display:grid;grid-template-columns:1fr 1fr}
+.foot-cell{min-height:6rem}
+.foot-link{display:flex;align-items:center;gap:1rem;padding:2rem 1.25rem;height:100%}
+@media(min-width:640px){.foot-link{padding:2rem}}
+.foot-link.fwd{justify-content:flex-end}
+.foot-txt{display:flex;min-width:0;flex-direction:column;gap:.125rem}
+.foot-link.fwd .foot-txt{align-items:flex-end;text-align:right}
+.foot-dir{display:inline-flex;align-items:center;gap:.25rem;font-family:var(--font-display);font-size:1rem;font-style:italic;color:var(--gold)}
+@media(min-width:640px){.foot-dir{font-size:1.125rem}}
+.foot-name{font-family:var(--font-display);font-size:1.2rem;line-height:1.15;color:var(--ink);overflow-wrap:break-word}
+@media(min-width:640px){.foot-name{font-size:1.5rem}}
+.foot-link:hover .foot-name{color:var(--gold)}
+.foot-img{height:4rem;width:6rem;flex-shrink:0;border-radius:1rem;object-fit:cover;box-shadow:0 1px 3px rgba(20,17,14,.25)}
+@media(min-width:640px){.foot-img{height:5rem;width:7rem}}
+.site-link{display:block;padding:1.5rem 1rem;text-align:center;font-size:.72rem;letter-spacing:.22em;color:var(--gold);min-height:44px}
+/* Bottom tabs */
+nav.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:50;border-top:1px solid var(--rule);background:rgba(246,240,230,.96);backdrop-filter:blur(12px)}
+.tabbar-in{margin:0 auto;display:flex;max-width:32rem;align-items:stretch;justify-content:space-around;padding:.375rem 1.5rem max(.4rem, env(safe-area-inset-bottom))}
+.tabbar a{display:flex;min-height:44px;min-width:4rem;flex-direction:column;align-items:center;justify-content:center;gap:.125rem;color:var(--muted)}
+.tabbar a.on{color:var(--ink)}
+.tabbar .t-label{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase}
+/* Pages */
+.wrap-3xl{margin:0 auto;max-width:48rem;padding:3rem 1.25rem}
+.wrap-6xl{margin:0 auto;max-width:72rem;padding:3rem 1rem}
+@media(min-width:640px){.wrap-6xl{padding:3rem 1.5rem}}
+h1.page-title{margin-top:.75rem;font-family:var(--font-display);font-size:3rem;line-height:1.05;color:var(--ink);font-weight:500}
+/* Hero */
+.hero{position:relative;min-height:calc(100dvh - 7rem);overflow:hidden;background:var(--espresso)}
+@media(min-width:640px){.hero{min-height:calc(100dvh - 7.25rem)}}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:12% 8%}
+@media(min-width:768px){.hero img.bg{object-position:18% 6%}}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(to top,var(--espresso),rgba(20,17,14,.25),transparent)}
+@media(min-width:768px){.hero .shade{background:linear-gradient(to right,transparent,rgba(20,17,14,.15),rgba(20,17,14,.75))}}
+.hero-in{position:relative;margin:0 auto;display:flex;min-height:calc(100dvh - 7rem);max-width:72rem;flex-direction:column;justify-content:flex-end;padding:4rem 1.5rem}
+@media(min-width:640px){.hero-in{min-height:calc(100dvh - 7.25rem)}}
+@media(min-width:768px){.hero-in{flex-direction:row;align-items:center;justify-content:flex-end;padding-bottom:2rem}}
+.hero-card{width:100%;max-width:32rem;text-align:center}
+@media(min-width:768px){.hero-card{text-align:left}}
+.hero-card h1{margin-top:1.25rem;font-family:var(--font-display);font-size:3rem;line-height:.92;color:var(--ivory);font-weight:500}
+@media(min-width:640px){.hero-card h1{font-size:4.5rem}}
+.hero-card .gold-rule{margin:1.5rem auto;background:var(--gold-soft)}
+@media(min-width:768px){.hero-card .gold-rule{margin-left:0}}
+.hero-sub{font-family:var(--font-display);font-size:1.125rem;color:rgba(246,240,230,.85);font-style:italic}
+@media(min-width:640px){.hero-sub{font-size:1.25rem}}
+.hero-byline{margin-top:1rem;font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:rgba(246,240,230,.7)}
+.hero-price{margin-top:1.5rem;font-family:var(--font-display);font-size:2rem;color:var(--gold-soft)}
+.hero-actions{margin-top:1.25rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.75rem}
+@media(min-width:768px){.hero-actions{justify-content:flex-start}}
+.buy-note{margin-top:1rem;max-width:26rem;font-size:.9rem;line-height:1.55;color:rgba(246,240,230,.92)}
+@media(min-width:768px){.buy-note{margin-left:0}}
+.hero-card .buy-note{margin-left:auto;margin-right:auto}
+@media(min-width:768px){.hero-card .buy-note{margin-left:0}}
+/* Philosophy */
+.philo{border-bottom:1px solid var(--rule)}
+.philo-grid{display:grid}
+@media(min-width:768px){.philo-grid{grid-template-columns:1fr 1fr}}
+.philo-img{position:relative;min-height:18rem}
+@media(min-width:768px){.philo-img{min-height:36rem}}
+.philo-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.philo-txt{display:flex;flex-direction:column;justify-content:center;background:var(--paper);padding:4rem 1.5rem}
+@media(min-width:640px){.philo-txt{padding:4rem 3rem}}
+@media(min-width:1024px){.philo-txt{padding:4rem 4rem}}
+.philo-txt h2{margin-top:1rem;max-width:28rem;font-family:var(--font-display);font-size:2.25rem;line-height:1.05;color:var(--ink);font-weight:500}
+@media(min-width:640px){.philo-txt h2{font-size:3rem}}
+.philo-txt .gold-rule{margin:1.5rem 0}
+.philo-body{max-width:28rem;font-size:1rem;line-height:1.7;color:var(--ink)}
+.philo-sign{margin-top:2rem;max-width:24rem;font-size:.72rem;line-height:1.7;letter-spacing:.18em;text-transform:uppercase;color:var(--ink)}
+/* Cards */
+.cards{display:grid;gap:1.5rem}
+@media(min-width:640px){.cards{grid-template-columns:1fr 1fr}}
+@media(min-width:1024px){.cards{grid-template-columns:1fr 1fr 1fr}}
+.card{position:relative;display:flex;flex-direction:column;background:var(--paper)}
+.card .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--cream)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease-out}
+.card:hover .thumb img{transform:scale(1.04)}
+.card .num{position:absolute;top:.75rem;left:.75rem;padding:.25rem .5rem;font-family:var(--font-display);font-size:.875rem}
+.card .heart{position:absolute;top:.75rem;right:.75rem;display:inline-flex;width:2.5rem;height:2.5rem;align-items:center;justify-content:center;background:rgba(251,247,240,.92);color:var(--ink);z-index:2}
+.card .heart:hover{color:var(--gold)}
+.card .heart.saved{color:var(--gold)}
+.card .heart.saved svg{fill:var(--gold)}
+.card-body{display:flex;flex:1;flex-direction:column;gap:.5rem;padding:1rem}
+.card-body h3{font-family:var(--font-display);font-size:1.5rem;line-height:1.2;color:var(--ink);font-weight:500}
+.card-body h3 a:hover{color:var(--gold)}
+.pills{display:flex;flex-wrap:wrap;gap:.375rem;list-style:none}
+.pills li{padding:.25rem .625rem;font-size:.75rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase}
+.card-meta{margin-top:auto;padding-top:.5rem;font-size:.75rem;letter-spacing:.03em;color:var(--muted)}
+/* Section head */
+.sec-head{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:1.5rem}
+@media(min-width:640px){.sec-head{flex-direction:row;align-items:flex-end}}
+.sec-head h2{margin-top:.75rem;font-family:var(--font-display);font-size:2.25rem;color:var(--ink);font-weight:500}
+@media(min-width:640px){.sec-head h2{font-size:3rem}}
+/* Closing quote */
+.closing{background:#000;background-size:cover;background-position:center;padding:4rem 1.5rem;text-align:center;color:#e6d3ae}
+@media(min-width:640px){.closing{padding:5rem 1.5rem}}
+.closing .row{margin:0 auto;display:flex;max-width:48rem;align-items:center;justify-content:center;gap:1rem}
+@media(min-width:640px){.closing .row{gap:1.5rem}}
+.closing .rule{height:1px;width:2rem;flex-shrink:0;background:rgba(230,211,174,.75)}
+@media(min-width:640px){.closing .rule{width:5rem}}
+.closing .std{font-size:.68rem;line-height:1;letter-spacing:.22em}
+@media(min-width:640px){.closing .std{font-size:.875rem;letter-spacing:.34em}}
+.closing .mark{margin-top:.75rem;font-size:.62rem;letter-spacing:.42em}
+.closing blockquote{margin:2rem auto 0;max-width:42rem;font-family:var(--font-display);font-size:1.5rem;line-height:1.35;color:#f4ecdf;font-style:italic}
+@media(min-width:640px){.closing blockquote{margin-top:2.5rem;font-size:1.875rem}}
+.closing .close-lines{margin-top:2rem;font-size:.62rem;line-height:1.7;letter-spacing:.32em}
+/* Contents */
+.chap-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--line);padding-bottom:.5rem}
+.chap-head h2{font-family:var(--font-display);font-size:1.875rem;color:var(--ink);font-weight:500}
+.chap-head span{font-family:var(--font-display);color:var(--gold);font-variant-numeric:tabular-nums}
+.contents-list{list-style:none;margin-top:.25rem}
+.contents-list a{display:flex;align-items:baseline;gap:1.25rem;border-bottom:1px solid rgba(217,205,184,.7);padding:.875rem 0;min-height:44px}
+.contents-list .cn{width:2rem;flex-shrink:0;font-family:var(--font-display);font-size:1.125rem;color:var(--gold);font-variant-numeric:tabular-nums}
+.contents-list .ct{font-family:var(--font-display);font-size:1.65rem;line-height:1.2;color:var(--ink)}
+.contents-list a:hover .ct{color:var(--gold)}
+/* Recipe page */
+.recipe-hero{margin:0 auto;max-width:48rem}
+.recipe-hero .frame{aspect-ratio:4/5;overflow:hidden;background:var(--cream)}
+@media(min-width:640px){.recipe-hero .frame{aspect-ratio:16/10}}
+.recipe-hero img{width:100%;height:100%;object-fit:cover}
+.recipe-body{margin:0 auto;max-width:48rem;padding:2rem 1.25rem}
+.recipe-body h1{margin-top:.75rem;font-family:var(--font-display);font-size:3rem;line-height:1.1;color:var(--ink);font-weight:500}
+.recipe-intro{margin-top:1.5rem;line-height:1.7;color:var(--ink)}
+.recipe-actions{margin-top:2rem;display:flex;flex-wrap:wrap;gap:.75rem}
+.recipe-actions .pill-gold{display:inline-flex;min-height:44px;align-items:center;padding:.5rem 1.25rem;font-size:.875rem;color:#1c1612}
+button.pill-gold:hover{border-color:var(--gold)}
+.added-msg{margin-top:.75rem;font-size:.875rem;color:var(--muted)}
+.ing-head{margin-top:2.5rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--line);padding-bottom:1rem}
+.ing-head h2{font-family:var(--font-display);font-size:2.25rem;font-style:italic;color:var(--ink);font-weight:500}
+.stepper{display:inline-flex;height:3rem;align-items:center;border-radius:9999px;border:1px solid #e4dccb;background:#fbf7f0;padding:0 .25rem;box-shadow:0 1px 3px rgba(20,17,14,.12)}
+.stepper button{display:inline-flex;width:2.75rem;height:2.75rem;align-items:center;justify-content:center;border-radius:9999px;font-size:1.125rem;color:var(--ink)}
+.stepper .sv{min-width:7.5rem;padding:0 .25rem;text-align:center;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);font-variant-numeric:tabular-nums}
+.ing-list{list-style:none;margin-top:1rem}
+.ing-list li{border-bottom:1px solid rgba(217,205,184,.7);padding:.5rem 0;color:var(--ink)}
+.steps-list{list-style:none;margin-top:2.5rem;display:flex;flex-direction:column;gap:1rem}
+.steps-list li{display:flex;gap:1rem}
+.steps-list .sn{font-family:var(--font-display);font-size:1.25rem;color:var(--gold);font-variant-numeric:tabular-nums}
+.steps-list p{line-height:1.7;color:var(--ink)}
+.nutrition{margin-top:2.5rem;border-top:1px solid var(--line);padding-top:1.5rem}
+.nutrition dl{margin-top:1.5rem;display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(min-width:640px){.nutrition dl{grid-template-columns:repeat(5,1fr)}}
+.nutrition dt{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.nutrition dd{font-family:var(--font-display);font-size:1.875rem;color:var(--ink);font-variant-numeric:tabular-nums}
+.nutrition .per{margin-top:.5rem;font-size:.875rem;color:var(--muted)}
+.extra-box{margin-top:2.5rem;background:var(--paper);padding:1.5rem;display:flex;flex-direction:column;gap:2rem}
+.extra-box h2{font-family:var(--font-display);font-size:1.5rem;color:var(--ink);font-weight:500}
+.extra-box p{margin-top:.5rem;line-height:1.7;color:var(--ink)}
+.extra-box dt{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.extra-box dd{color:var(--ink);margin-top:.25rem}
+.serve-box{margin-top:2.5rem;background:var(--paper);padding:1.5rem}
+.serve-box h2{font-family:var(--font-display);font-size:1.5rem;color:var(--ink);font-weight:500}
+.serve-box p{margin-top:.5rem;font-size:.875rem;line-height:1.7;color:var(--muted)}
+/* Cook mode */
+.cook{background:var(--ink);color:#f6f0e6;min-height:100dvh}
+.cook header{position:static;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 1.25rem}
+.cook .back-link{display:inline-flex;min-height:44px;align-items:center;font-size:.875rem;color:var(--gold-bright)}
+.cook .count{font-size:.875rem;color:var(--gold-bright);font-variant-numeric:tabular-nums}
+.cook .frame{margin:0 auto;max-width:48rem;aspect-ratio:16/10;overflow:hidden}
+.cook .frame img{width:100%;height:100%;object-fit:cover}
+.cook .inner{margin:0 auto;display:grid;max-width:48rem;gap:2rem;padding:2rem 1.25rem 4rem}
+.cook .ct-title{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-bright)}
+.cook .ct-step{margin-top:1.5rem;font-family:var(--font-display);font-size:2.25rem;line-height:1.3}
+@media(min-width:640px){.cook .ct-step{font-size:3rem}}
+.cook .ct-actions{margin-top:2.5rem;display:flex;flex-wrap:wrap;gap:.75rem}
+.cook .ct-actions .pill-gold{display:inline-flex;min-height:48px;align-items:center;padding:.5rem 1.5rem;font-size:.875rem}
+.cook .ct-actions button:disabled{opacity:.4}
+/* Saved */
+.saved-grid{margin-top:2.5rem;display:grid;gap:0 2.5rem}
+@media(min-width:1024px){.saved-grid{grid-template-columns:1fr 1fr}}
+/* Market */
+.market-head{margin-top:.75rem;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem}
+.market-tools{display:flex;gap:.5rem}
+.market-tools button{min-height:44px;padding:.25rem .75rem;font-size:.875rem;color:var(--muted)}
+.market-tools button:hover{color:var(--ink)}
+.market-empty{margin-top:2rem;max-width:28rem;font-size:1.125rem;line-height:1.6;color:var(--muted)}
+.market-summary{margin-top:1rem;max-width:36rem;color:var(--muted);line-height:1.6}
+.market-list{list-style:none;margin-top:2rem}
+.market-list li{border-bottom:1px solid var(--line);padding:1rem 0}
+.market-row{display:flex;align-items:flex-start;gap:.75rem}
+.market-check{margin-top:.25rem;display:flex;width:2.75rem;height:2.75rem;cursor:pointer;align-items:center;justify-content:center;flex-shrink:0}
+.market-check input{width:1.25rem;height:1.25rem;accent-color:var(--gold)}
+.market-item{flex:1;min-width:0}
+.market-name{font-family:var(--font-display);font-size:1.5rem;line-height:1.25;color:var(--ink)}
+.market-name.done{color:var(--muted);text-decoration:line-through}
+.market-parts{margin-top:.25rem;font-size:.875rem;color:var(--muted);line-height:1.6}
+.market-parts a:hover{color:var(--gold)}
+.market-bump{display:flex;align-items:center}
+.market-bump button{display:inline-flex;width:2.75rem;height:2.75rem;align-items:center;justify-content:center;color:var(--ink)}
+.market-bump button:hover{color:var(--gold)}
+.basket-foot{margin-top:2rem;display:flex;align-items:flex-end;justify-content:space-between;border-top:1px solid var(--rule);padding-top:1.25rem}
+.basket-num{margin-top:.5rem;font-family:var(--font-display);font-size:2.25rem;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1}
+.basket-sub{font-size:.875rem;color:var(--muted)}
+.basket-right{text-align:right;font-size:.875rem;color:var(--muted);line-height:1.6}
+.send-panel{margin-top:2.5rem;background:var(--paper);border:1px solid var(--line);padding:1.5rem}
+.send-panel h2{font-family:var(--font-display);font-size:1.75rem;color:var(--ink);font-weight:500}
+.send-actions{margin-top:1rem;display:flex;flex-wrap:wrap;gap:.75rem}
+.send-actions .pill-gold{display:inline-flex;min-height:44px;align-items:center;padding:.5rem 1.25rem;font-size:.875rem}
+.send-msg{margin-top:.75rem;font-size:.875rem;color:var(--muted)}
+/* Collection */
+.search-input{width:100%;border:0;border-bottom:1px solid var(--rule);background:transparent;padding:.75rem 0;font-size:1.125rem;color:var(--ink);outline:none;font-family:var(--font-sans);font-weight:300}
+.search-input:focus{border-color:var(--gold)}
+.search-input::placeholder{color:var(--muted)}
+.filter-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.collection-empty{margin-top:2.5rem;font-family:var(--font-display);font-size:1.875rem;color:var(--ink)}
+/* Effect page */
+.effect-hero{position:relative;min-height:26rem;overflow:hidden;background:var(--espresso)}
+@media(min-width:640px){.effect-hero{min-height:32rem}}
+.effect-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%;opacity:.5}
+.effect-hero .shade{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(20,17,14,.5),rgba(20,17,14,.75),var(--espresso))}
+.effect-hero-in{position:relative;margin:0 auto;display:flex;min-height:26rem;max-width:48rem;flex-direction:column;align-items:center;justify-content:center;padding:5rem 1.5rem;text-align:center}
+@media(min-width:640px){.effect-hero-in{min-height:32rem}}
+.effect-hero-in h1{margin-top:1.25rem;font-family:var(--font-display);font-size:3rem;line-height:.95;color:var(--ivory);font-weight:500}
+@media(min-width:640px){.effect-hero-in h1{font-size:4.5rem}}
+.effect-body{margin:0 auto;max-width:48rem;padding:4rem 1.5rem}
+.effect-intro{font-family:var(--font-display);font-size:1.5rem;line-height:1.55;color:var(--ink);font-style:italic}
+@media(min-width:640px){.effect-intro{font-size:1.7rem}}
+.effect-body .gold-rule{margin:2.5rem 0}
+.pillars{list-style:none;display:flex;flex-direction:column;gap:2rem}
+.pillars p{margin-top:.75rem;max-width:36rem;font-size:1rem;line-height:1.7;color:var(--ink)}
+.effect-sign{margin-top:3.5rem;font-family:var(--font-display);font-size:1.5rem;color:var(--ink);font-style:italic}
+.effect-credit{margin-top:1rem;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.effect-fig{margin:3.5rem -1.5rem 0}
+@media(min-width:640px){.effect-fig{margin-left:0;margin-right:0}}
+.effect-fig img{width:100%}
+.casta-pages{display:grid;background:var(--ivory)}
+.casta-pages figure{margin:0;padding:2.5rem 1rem;display:flex;align-items:flex-start;justify-content:center;border-bottom:1px solid var(--rule)}
+.casta-pages img{display:block;width:100%;max-width:30rem;height:auto;border:1px solid rgba(166,133,58,.35);box-shadow:0 18px 44px rgba(80,60,25,.22)}
+/* Note page */
+.note-page{background:var(--ivory)}
+.note-page img{margin:0 auto;width:100%;max-width:48rem}
+.contents-fig{margin:4rem -1.25rem 0}
+@media(min-width:640px){.contents-fig{margin-left:0;margin-right:0}}
+.contents-fig img{width:100%}
+/* Download sheet */
+.dl-sheet{position:fixed;inset:0;z-index:60;display:none}
+.dl-sheet.open{display:block}
+.dl-sheet .scrim{position:absolute;inset:0;background:rgba(20,17,14,.45)}
+.dl-panel{position:absolute;left:0;right:0;bottom:0;background:var(--paper);border-top:1px solid var(--rule);padding:1.5rem 1.5rem max(1.5rem, env(safe-area-inset-bottom));text-align:center}
+.dl-panel h2{font-family:var(--font-display);font-size:1.75rem;color:var(--ink);font-weight:500}
+.dl-panel .row{margin-top:1rem;display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:639px){.topbar-in{gap:.55rem;padding:0 .75rem}.brand{min-width:0;max-width:7.5rem}.brand .b-series{white-space:normal;font-size:.56rem;letter-spacing:.14em}.brand .b-title{white-space:normal;font-size:.95rem;line-height:1.15}.lang-pill button{min-width:34px;padding:.2rem .45rem}.dl-pill{min-height:38px;padding:.4rem .7rem;font-size:.76rem}.menu-btn{width:2.5rem;height:2.5rem;margin-left:0}}
+</style>
+</head>
+<body>
+<div id="shell"></div>
+<main id="app"></main>
+<div id="below"></div>
+<div class="dl-sheet" id="dlSheet" role="dialog" aria-modal="true">
+  <div class="scrim" id="dlScrim"></div>
+  <div class="dl-panel">
+    <h2 id="dlTitle">Download the book</h2>
+    <div class="row">
+      <button type="button" class="btn-gold" id="dlHtml">HTML edition</button>
+      <button type="button" class="btn-gold" id="dlTxt">Text edition</button>
+    </div>
+  </div>
+</div>
+<script>
+"use strict";
+var STRIPE_PAYMENT_LINK = "";
+var DATA = {"siteEn": {"series": "The Casta Effect", "title": "The Divine Table IV", "titleLines": ["The Divine", "Table IV"], "subtitle": "Dream Path to the Sun", "byline": "Christianna Casta", "description": "The Divine Table IV by Christianna Casta, Dream Path to the Sun.", "themeColor": "#14110e", "siteUrl": "https://thecastaeffect.com", "coverImage": "assets/images/cover.jpg", "introImage": "assets/images/intro.jpg", "introAlt": "Mediterranean villa terrace with lemons, olive branches and the sea", "marbleImage": "assets/images/marble-quote.jpg", "noteImage": "assets/images/note-card.jpg", "contentsNoteAlt": "A note from Christianna Casta. Food is a universal love language. A healthier happier you knows no borders. Christianna Casta, founder of The Casta Effect.", "effectNoteAlt": "A note from Christianna Casta, founder of The Casta Effect. Food is a universal love language. A healthier happier you knows no borders.", "notePageAlt": "A note from Christianna Casta. Food is a universal love language. A healthier happier you knows no borders. Christianna Casta, founder of The Casta Effect.", "pathKicker": "The path", "pathHeadline": "A sandwich can be simple and still feel complete.", "pathBody": "The path is balance: richness needs acid, softness needs crunch, salt needs freshness, and heat often wants something cool. Every sandwich includes a pairing and a flavor compass so the plate feels intentional rather than crowded.", "pathSignoff": "Dream Path to the Sun · The World Sandwich Table", "collectionKicker": "Fifty sandwiches, breakfast to dinner", "collectionTitle": "From the collection", "contentsKicker": "The World Sandwich Table", "contentsTitle": "Contents", "contentsIntro": "FOOD IS A UNIVERSAL LOVE LANGUAGE. Let this be your invitation to explore, create and savor a more vibrant life. Cooking beautiful foods is part of the original manuscript of health, each ingredient intends to restore. Savor every bite!", "livingStandard": "A HIGHER STANDARD OF LIVING", "effectMark": "THE CASTA EFFECT", "quote": "Let food be thy medicine, and let medicine be delicious.", "closeLines": ["NOURISH TODAY", "RADIATE TOMORROW"], "effectHero": ["Fuel. Radiate.", "Live longer."], "effectIntro": "This book was written as a path, not a diet. Fifty sandwiches from breakfast to dinner, each with a pairing and a flavor compass. Richness needs acid, softness needs crunch, and the plate should feel intentional. These are original Casta Effect interpretations.", "effectSignoff": "Nourish today. Radiate tomorrow.", "effectCredit": "Christianna Casta · The Divine Table IV", "pillars": [{"name": "Food", "line": "Nourishment without deprivation. Whole ingredients, treated with care, plated with intention."}, {"name": "Body", "line": "Protein, healthy fats, fiber and plants, the architecture of strength, glow and sustained energy."}, {"name": "Mind", "line": "A calm ritual in the kitchen. Meals that restore rather than overwhelm."}, {"name": "Soul", "line": "Honor the temple. Return to your power. Let the table be a higher way of living."}], "serveNote": "Use warm white plates or stoneware. Finish with fresh herbs or citrus, and leave negative space so the food looks intentional rather than crowded.", "pageImages": {"book": "assets/sandwiches/cover.jpg", "contents": "assets/sandwiches/dawn.jpg", "recipes": "assets/sandwiches/stack.jpg", "saved": "assets/sandwiches/garden.jpg", "market": "assets/sandwiches/passage.jpg", "effect": "assets/sandwiches/sea.jpg", "note": "assets/images/intro.jpg"}}, "siteEs": {"series": "The Casta Effect", "title": "The Divine Table IV", "titleLines": ["The Divine", "Table IV"], "subtitle": "Sendero Soñado hacia el Sol", "byline": "Christianna Casta", "description": "The Divine Table IV por Christianna Casta · Sendero Soñado hacia el Sol.", "themeColor": "#14110e", "siteUrl": "https://thecastaeffect.com", "coverImage": "assets/images/cover.jpg", "introImage": "assets/images/intro.jpg", "introAlt": "Terraza de una villa mediterránea con limones, ramas de olivo y el mar", "marbleImage": "assets/images/marble-quote.jpg", "noteImage": "assets/images/note-card.jpg", "contentsNoteAlt": "Una nota de Christianna Casta. La comida es un lenguaje universal del amor. Una versión de ti más sana y feliz no conoce fronteras. Christianna Casta, fundadora de The Casta Effect.", "effectNoteAlt": "Una nota de Christianna Casta, fundadora de The Casta Effect. La comida es un lenguaje universal del amor. Una versión de ti más sana y feliz no conoce fronteras.", "notePageAlt": "Una nota de Christianna Casta. La comida es un lenguaje universal del amor. Una versión de ti más sana y feliz no conoce fronteras. Christianna Casta, fundadora de The Casta Effect.", "pathKicker": "El camino", "pathHeadline": "Un sándwich puede ser simple y aun así sentirse completo.", "pathBody": "El camino es el equilibrio: lo rico necesita ácido, lo suave necesita crocante, la sal necesita frescura, y el calor a menudo pide algo fresco. Cada sándwich incluye un acompañamiento y una brújula de sabor para que el plato se sienta intencional y no apretado.", "pathSignoff": "Sendero Soñado hacia el Sol · La Mesa Mundial de Sándwiches", "collectionKicker": "Cincuenta sándwiches, del desayuno a la cena", "collectionTitle": "De la colección", "contentsKicker": "La Mesa Mundial de Sándwiches", "contentsTitle": "Índice", "contentsIntro": "LA COMIDA ES UN LENGUAJE UNIVERSAL DEL AMOR. Que esta sea tu invitación a explorar, crear y saborear una vida más vibrante. Cocinar alimentos hermosos es parte del manuscrito original de la salud, cada ingrediente busca restaurar. ¡Saborea cada bocado!", "livingStandard": "UN NIVEL DE VIDA MÁS ALTO", "effectMark": "THE CASTA EFFECT", "quote": "Que la comida sea tu medicina, y que la medicina sea deliciosa.", "closeLines": ["NUTRE HOY", "IRRADIA MAÑANA"], "effectHero": ["Nutre. Irradia.", "Vive más."], "effectIntro": "Este libro fue escrito como un camino, no como una dieta. Cincuenta sándwiches del desayuno a la cena, cada uno con un acompañamiento y una brújula de sabor. Lo rico necesita ácido, lo suave necesita crocante, y el plato debe sentirse intencional. Estas son interpretaciones originales de The Casta Effect.", "effectSignoff": "Nutre hoy. Irradia mañana.", "effectCredit": "Christianna Casta · The Divine Table IV", "pillars": [{"line": "Nutrición sin privación. Ingredientes enteros, tratados con cuidado, servidos con intención.", "name": "Comida"}, {"line": "Proteína, grasas saludables, fibra y plantas, la arquitectura de la fuerza, el brillo y la energía sostenida.", "name": "Cuerpo"}, {"line": "Un ritual de calma en la cocina. Comidas que restauran en lugar de abrumar.", "name": "Mente"}, {"line": "Honra el templo. Vuelve a tu poder. Que la mesa sea una forma más elevada de vivir.", "name": "Alma"}], "serveNote": "Usa platos blancos cálidos o de cerámica. Termina con hierbas frescas o cítricos, y deja espacio negativo para que la comida se vea intencional y no apretada.", "pageImages": {"book": "assets/sandwiches/cover.jpg", "contents": "assets/sandwiches/dawn.jpg", "recipes": "assets/sandwiches/stack.jpg", "saved": "assets/sandwiches/garden.jpg", "market": "assets/sandwiches/passage.jpg", "effect": "assets/sandwiches/sea.jpg", "note": "assets/images/intro.jpg"}}, "chEn": [{"id": "morning", "name": "Morning Altar", "range": "01–10", "line": "Breakfast and eggs."}, {"id": "open", "name": "Open-Faced", "range": "11–18", "line": "Tartines, rye and the open plate."}, {"id": "cafe", "name": "Baguettes & Café", "range": "19–25", "line": "Baguettes, bocadillos and the café roll."}, {"id": "panini", "name": "Italian Panini", "range": "26–32", "line": "Hot and pressed."}, {"id": "latin", "name": "Latin America, Brazil & Mexico", "range": "33–40", "line": "Tortas, tacos, cemitas and the south."}, {"id": "burgers", "name": "Great Burgers", "range": "41–45", "line": "The patty, built with intention."}, {"id": "icons", "name": "World Icons", "range": "46–50", "line": "Lunch and dinner from the world table."}], "chEs": [{"id": "morning", "name": "Altar de la Mañana", "range": "01–10", "line": "Desayuno y huevos."}, {"id": "open", "name": "Abiertos", "range": "11–18", "line": "Tartinas, centeno y el plato abierto."}, {"id": "cafe", "name": "Baguettes y Café", "range": "19–25", "line": "Baguettes, bocadillos y el panecillo de café."}, {"id": "panini", "name": "Panini Italianos", "range": "26–32", "line": "Calientes y prensados."}, {"id": "latin", "name": "América Latina, Brasil y México", "range": "33–40", "line": "Tortas, tacos, cemitas y el sur."}, {"id": "burgers", "name": "Grandes Hamburguesas", "range": "41–45", "line": "La hamburguesa, construida con intención."}, {"id": "icons", "name": "Íconos del Mundo", "range": "46–50", "line": "Almuerzo y cena de la mesa del mundo."}], "recipes": [{"n": 1, "slug": "the-divine-benedict", "title": "The Divine Benedict", "purpose": "American/French café · Breakfast · Open-faced · Egg", "chapter": "morning", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 split English muffin, toasted", "2 slices Canadian bacon", "2 poached eggs", "1 cup baby spinach", "2 tbsp lemon-Dijon hollandaise", "Chives, black pepper"], "steps": ["Wilt spinach briefly in a skillet.", "Warm bacon and place over muffin halves with spinach.", "Top each half with a poached egg and hollandaise; finish with chives and pepper."], "nutrition": {"cal": 470, "protein": 24, "carbs": 32, "fat": 28, "fiber": 3}, "image": "assets/sandwiches/plates/the-divine-benedict.jpg", "pairing": "Crisp breakfast potatoes, citrus salad, or berries.", "compass": "Acid: lemon · Salt: ham · Crunch: toasted muffin · Freshness: spinach/chives", "paths": {"simple": "Use deli ham and a soft fried egg.", "elevated": "Add asparagus and Dijon hollandaise.", "divine": "Finish with shaved truffle or salmon roe."}}, {"n": 2, "slug": "nordic-salmon-benedict", "title": "Nordic Salmon Benedict", "purpose": "Scandinavia-inspired · Breakfast · Open-faced · Egg", "chapter": "morning", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 English muffin or rye roll, toasted", "3 oz smoked salmon", "1/2 avocado, sliced", "2 poached eggs", "2 tbsp lemon-dill yogurt hollandaise", "1 tsp capers", "Dill"], "steps": ["Layer avocado and smoked salmon over toasted bread.", "Add poached eggs.", "Spoon over sauce and finish with capers, dill and lemon zest."], "nutrition": {"cal": 455, "protein": 25, "carbs": 34, "fat": 25, "fiber": 6}, "image": "assets/sandwiches/plates/nordic-salmon-benedict.jpg", "pairing": "Cucumber salad, berries, or roasted breakfast potatoes.", "compass": "Acid: lemon/capers · Salt: salmon · Cream: avocado · Freshness: dill", "paths": {"simple": "Use lemon Greek yogurt instead of hollandaise.", "elevated": "Add pickled red onion and cucumber ribbons.", "divine": "Add salmon roe and microgreens."}}, {"n": 3, "slug": "prosciutto-sunrise-benedict", "title": "Prosciutto Sunrise Benedict", "purpose": "Italy-inspired · Breakfast · Open-faced · Egg", "chapter": "morning", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["2 small ciabatta halves, toasted", "2 oz prosciutto", "2 poached eggs", "1 cup arugula", "2 tbsp basil hollandaise", "2 tbsp shaved Parmesan"], "steps": ["Arrange prosciutto and arugula over ciabatta.", "Add poached eggs and basil hollandaise.", "Finish with Parmesan and cracked pepper."], "nutrition": {"cal": 440, "protein": 27, "carbs": 31, "fat": 24, "fiber": 3}, "image": "assets/sandwiches/plates/prosciutto-sunrise-benedict.jpg", "pairing": "Melon, citrus fruit, or rosemary potatoes.", "compass": "Acid: lemon in sauce · Salt: prosciutto/Parmesan · Peppery bite: arugula", "paths": {"simple": "Swap hollandaise for pesto yogurt.", "elevated": "Add roasted tomato.", "divine": "Finish with balsamic pearls or truffle."}}, {"n": 4, "slug": "goddess-avocado-egg-toast", "title": "Goddess Avocado Egg Toast", "purpose": "California/Mediterranean · Breakfast · Open-faced · Egg", "chapter": "morning", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["2 slices country sourdough", "1/2 avocado", "2 jammy eggs", "1 oz feta", "1/2 cup sprouts or arugula", "Lemon, chili flakes, flaky salt"], "steps": ["Toast sourdough deeply.", "Mash avocado with lemon and salt; spread over toast.", "Top with eggs, feta, greens and chili."], "nutrition": {"cal": 385, "protein": 17, "carbs": 38, "fat": 20, "fiber": 9}, "image": "assets/sandwiches/plates/goddess-avocado-egg-toast.jpg", "pairing": "Fresh berries, grapefruit, or a small green salad.", "compass": "Acid: lemon · Salt: feta · Crunch: toast · Heat: chili", "paths": {"simple": "Use only avocado, egg and lemon.", "elevated": "Add pickled onions and herbs.", "divine": "Add smoked salmon and capers."}}, {"n": 5, "slug": "brazilian-cafe-breakfast-sandwich", "title": "Brazilian Café Breakfast Sandwich", "purpose": "Brazil · Breakfast · Hot sandwich · Egg", "chapter": "morning", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 pão de queijo-style bun or crusty roll", "2 eggs, softly scrambled", "1.5 oz queijo minas or mozzarella", "2 tomato slices", "Parsley or chives", "1 tsp butter"], "steps": ["Butter and toast the roll.", "Melt cheese over soft scrambled eggs.", "Build with tomato and herbs; serve hot."], "nutrition": {"cal": 430, "protein": 24, "carbs": 39, "fat": 20, "fiber": 2}, "image": "assets/sandwiches/plates/brazilian-cafe-breakfast-sandwich.jpg", "pairing": "Papaya with lime, tropical fruit, or café coffee.", "compass": "Acid: tomato/lime fruit · Salt: cheese · Softness: egg · Crunch: toasted roll", "paths": {"simple": "Use mozzarella and a plain roll.", "elevated": "Add avocado and hot sauce.", "divine": "Add thin picanha and chimichurri."}}, {"n": 6, "slug": "german-bauernfruhstuck-sandwich", "title": "German Bauernfrühstück Sandwich", "purpose": "Germany · Breakfast · Hot sandwich · Egg", "chapter": "morning", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["2 slices seeded rye", "2 eggs", "3 oz roasted potato, sliced", "2 oz Black Forest ham", "1 tbsp mustard crème", "Chives", "1 tsp butter"], "steps": ["Crisp potato slices in a skillet.", "Cook eggs to preference and warm ham.", "Spread rye with mustard crème; stack potatoes, ham, eggs and chives."], "nutrition": {"cal": 505, "protein": 27, "carbs": 48, "fat": 23, "fiber": 6}, "image": "assets/sandwiches/plates/german-bauernfruhstuck-sandwich.jpg", "pairing": "Apple-cabbage slaw, pickles, or fruit.", "compass": "Acid: mustard/pickles · Salt: ham · Crunch: rye/potato · Freshness: chives", "paths": {"simple": "Skip potato and use egg, ham and mustard.", "elevated": "Add sauerkraut.", "divine": "Add Gruyère and caramelized onion."}}, {"n": 7, "slug": "french-croque-madame", "title": "French Croque Madame", "purpose": "France · Breakfast/lunch · Hot sandwich · Egg", "chapter": "morning", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["2 slices pain de mie or brioche", "3 oz French-style ham", "2 oz Gruyère", "2 tbsp light béchamel", "1 tsp Dijon", "1 fried egg"], "steps": ["Spread bread with Dijon and béchamel; add ham and Gruyère.", "Griddle or bake until crisp and melted.", "Crown with fried egg and black pepper."], "nutrition": {"cal": 610, "protein": 35, "carbs": 42, "fat": 34, "fiber": 2}, "image": "assets/sandwiches/plates/french-croque-madame.jpg", "pairing": "Frisée salad with lemon-Dijon vinaigrette or fruit.", "compass": "Acid: Dijon/salad · Salt: ham/cheese · Crunch: toasted bread", "paths": {"simple": "Make a croque monsieur without the egg.", "elevated": "Add tomato and herbs.", "divine": "Use Comté, truffle and a perfect sunny egg."}}, {"n": 8, "slug": "italian-breakfast-panino", "title": "Italian Breakfast Panino", "purpose": "Italy · Breakfast · Pressed panini · Egg", "chapter": "morning", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 small focaccia square", "2 eggs, scrambled", "2 oz prosciutto", "1.5 oz fontina", "2 tomato slices", "1/2 cup arugula", "1 tbsp pesto"], "steps": ["Split focaccia and spread with pesto.", "Layer eggs, prosciutto, fontina, tomato and arugula.", "Press until bread is crisp and cheese melts."], "nutrition": {"cal": 495, "protein": 31, "carbs": 43, "fat": 23, "fiber": 4}, "image": "assets/sandwiches/plates/italian-breakfast-panino.jpg", "pairing": "Orange wedges, fruit salad, or dressed greens.", "compass": "Acid: tomato · Salt: prosciutto · Herb: pesto · Crunch: pressed focaccia", "paths": {"simple": "Egg, mozzarella and tomato.", "elevated": "Add roasted peppers.", "divine": "Add burrata after pressing and balsamic."}}, {"n": 9, "slug": "mexican-sunrise-torta", "title": "Mexican Sunrise Torta", "purpose": "Mexico · Breakfast · Hot torta · Egg", "chapter": "morning", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 bolillo roll", "2 eggs, scrambled", "1/3 cup black beans", "1/4 avocado", "1.5 oz Oaxaca cheese", "2 tbsp pico de gallo", "1 tbsp chipotle-lime crema"], "steps": ["Toast bolillo and spread with beans.", "Add eggs and cheese; warm until melted.", "Finish with avocado, pico and crema."], "nutrition": {"cal": 560, "protein": 27, "carbs": 62, "fat": 24, "fiber": 12}, "image": "assets/sandwiches/plates/mexican-sunrise-torta.jpg", "pairing": "Fresh pineapple, jicama-lime salad, or roasted potatoes.", "compass": "Acid: lime/pico · Heat: chipotle · Cream: avocado · Crunch: toasted bolillo", "paths": {"simple": "Egg, beans and cheese only.", "elevated": "Add pickled jalapeños.", "divine": "Add chorizo or carne asada."}}, {"n": 10, "slug": "japanese-tamago-morning-sando", "title": "Japanese Tamago Morning Sando", "purpose": "Japan · Breakfast · Cold sandwich · Egg", "chapter": "morning", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["2 thick slices milk bread", "2 hard-boiled eggs", "1 tbsp Japanese-style mayo", "1 tsp Dijon", "1 tbsp chopped chives", "Thin cucumber", "Pinch salt and white pepper"], "steps": ["Mash eggs with mayo, Dijon, chives, salt and pepper.", "Layer cucumber on milk bread and add egg filling.", "Trim crusts if desired and slice cleanly."], "nutrition": {"cal": 390, "protein": 19, "carbs": 42, "fat": 16, "fiber": 2}, "image": "assets/sandwiches/plates/japanese-tamago-morning-sando.jpg", "pairing": "Mandarin oranges, melon, or lightly salted edamame.", "compass": "Acid: Dijon · Salt: egg seasoning · Freshness/crunch: cucumber", "paths": {"simple": "Egg and mayo only.", "elevated": "Add jammy egg center.", "divine": "Add tobiko or smoked salmon."}}, {"n": 11, "slug": "scandinavian-smoked-salmon-smrrebrd", "title": "Scandinavian Smoked Salmon Smørrebrød", "purpose": "Denmark-inspired · Breakfast/lunch · Open-faced · Cold", "chapter": "open", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 large slice dark rye", "1 tsp cultured butter", "3 oz smoked salmon", "1/3 cucumber, ribboned", "1 tbsp capers", "Pickled red onion", "Dill", "1 soft-boiled egg"], "steps": ["Butter rye lightly.", "Arrange salmon, cucumber and egg in layers.", "Finish with capers, onion, dill and lemon."], "nutrition": {"cal": 365, "protein": 22, "carbs": 30, "fat": 18, "fiber": 5}, "image": "assets/sandwiches/plates/scandinavian-smoked-salmon-smrrebrd.jpg", "pairing": "Cucumber salad, radishes, berries, or apple.", "compass": "Acid: pickled onion/lemon/capers · Salt: salmon · Crunch: rye/cucumber", "paths": {"simple": "Salmon, cucumber and dill.", "elevated": "Add egg and pickled onion.", "divine": "Add salmon roe and horseradish crème."}}, {"n": 12, "slug": "danish-roast-beef-smrrebrd", "title": "Danish Roast Beef Smørrebrød", "purpose": "Denmark · Lunch · Open-faced · Cold", "chapter": "open", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 slice dark rye", "4 oz rare roast beef", "1 tbsp horseradish crème", "2 tbsp crispy onions", "2 cornichons, sliced", "Watercress"], "steps": ["Spread rye with horseradish crème.", "Fold roast beef generously over bread.", "Top with cornichons, crispy onions and watercress."], "nutrition": {"cal": 410, "protein": 31, "carbs": 35, "fat": 17, "fiber": 6}, "image": "assets/sandwiches/plates/danish-roast-beef-smrrebrd.jpg", "pairing": "Beet salad, apple slaw, or a cup of soup.", "compass": "Acid: cornichons · Heat: horseradish · Crunch: onions · Freshness: watercress", "paths": {"simple": "Roast beef and mustard.", "elevated": "Add pickled beets.", "divine": "Add blue cheese and fried shallots."}}, {"n": 13, "slug": "russian-salmon-egg-rye", "title": "Russian Salmon & Egg Rye", "purpose": "Russia-inspired · Breakfast/lunch · Open-faced · Cold", "chapter": "open", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 thick slice dark rye", "2 tbsp farmer's cheese or labneh", "2.5 oz smoked salmon", "1 hard-boiled egg, sliced", "Cucumber", "Dill", "Optional salmon roe"], "steps": ["Spread rye with farmer's cheese.", "Layer salmon, egg and cucumber.", "Finish with dill, lemon and optional roe."], "nutrition": {"cal": 395, "protein": 24, "carbs": 32, "fat": 19, "fiber": 5}, "image": "assets/sandwiches/plates/russian-salmon-egg-rye.jpg", "pairing": "Tomato-cucumber salad, pickles, or berries.", "compass": "Acid: lemon/pickles · Salt: salmon · Freshness: cucumber/dill", "paths": {"simple": "Use cream cheese.", "elevated": "Add capers and onion.", "divine": "Add salmon roe and cultured butter."}}, {"n": 14, "slug": "russian-mushroom-toast", "title": "Russian Mushroom Toast", "purpose": "Russia-inspired · Lunch · Open-faced · Hot", "chapter": "open", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 large slice rye", "1.5 cups mixed mushrooms", "1 tsp butter", "1 garlic clove", "2 tbsp sour cream", "1 soft egg", "Dill", "Caramelized onion"], "steps": ["Sauté mushrooms with butter, garlic and onion until deeply browned.", "Pile onto toasted rye and spoon over sour cream.", "Add soft egg, dill, salt and pepper."], "nutrition": {"cal": 390, "protein": 15, "carbs": 43, "fat": 19, "fiber": 7}, "image": "assets/sandwiches/plates/russian-mushroom-toast.jpg", "pairing": "Pickled cucumber, cabbage salad, or beet salad.", "compass": "Acid: pickles/sour cream · Umami: mushrooms · Crunch: rye", "paths": {"simple": "Mushrooms and sour cream.", "elevated": "Add caramelized onions.", "divine": "Add porcini, truffle and a poached egg."}}, {"n": 15, "slug": "french-black-truffle-egg-tartine", "title": "French Black-Truffle Egg Tartine", "purpose": "France · Breakfast/lunch · Open-faced · Hot", "chapter": "open", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 thick slice country bread", "2 eggs, softly scrambled", "1 oz Gruyère", "1 tbsp minced shallot", "1 tsp butter", "Chives", "Truffle paste or fresh truffle to taste"], "steps": ["Toast bread and sauté shallot in butter.", "Cook eggs slowly until custardy; fold in Gruyère.", "Spoon over toast and finish with chives and restrained truffle."], "nutrition": {"cal": 425, "protein": 21, "carbs": 34, "fat": 23, "fiber": 3}, "image": "assets/sandwiches/plates/french-black-truffle-egg-tartine.jpg", "pairing": "Peppery arugula salad with lemon or sliced pear.", "compass": "Acid: lemon salad · Salt: Gruyère · Aroma: truffle · Crunch: bread", "paths": {"simple": "Egg and Gruyère tartine.", "elevated": "Add mushrooms.", "divine": "Finish with fresh truffle and radish."}}, {"n": 16, "slug": "mediterranean-burrata-garden-tartine", "title": "Mediterranean Burrata Garden Tartine", "purpose": "Italy/Mediterranean · Lunch · Open-faced · Cold", "chapter": "open", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 large sourdough slice", "3 oz burrata", "1 cup heirloom tomatoes", "1 tbsp pistachios", "Basil", "1 tsp olive oil", "1 tsp balsamic glaze"], "steps": ["Toast sourdough.", "Tear burrata over bread and add seasoned tomatoes.", "Finish with basil, pistachios, olive oil and balsamic."], "nutrition": {"cal": 440, "protein": 18, "carbs": 42, "fat": 24, "fiber": 5}, "image": "assets/sandwiches/plates/mediterranean-burrata-garden-tartine.jpg", "pairing": "Arugula salad, grapes, melon, or vegetable soup.", "compass": "Acid: tomato/balsamic · Salt: burrata · Crunch: pistachio/toast", "paths": {"simple": "Tomato and mozzarella.", "elevated": "Add pesto.", "divine": "Add prosciutto and figs."}}, {"n": 17, "slug": "prosciutto-fig-burrata-tartine", "title": "Prosciutto Fig & Burrata Tartine", "purpose": "Italy · Lunch · Open-faced · Cold", "chapter": "open", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 large grilled sourdough slice", "2.5 oz burrata", "2 oz prosciutto", "2 fresh figs, quartered", "Arugula", "1 tsp balsamic glaze", "Black pepper"], "steps": ["Spread burrata over warm grilled bread.", "Drape prosciutto and arrange figs.", "Add arugula, balsamic and pepper."], "nutrition": {"cal": 475, "protein": 21, "carbs": 48, "fat": 23, "fiber": 5}, "image": "assets/sandwiches/plates/prosciutto-fig-burrata-tartine.jpg", "pairing": "Simple greens, pear slices, or sparkling citrus water.", "compass": "Acid: balsamic · Salt: prosciutto · Sweet: fig · Peppery: arugula", "paths": {"simple": "Prosciutto and mozzarella.", "elevated": "Add figs and greens.", "divine": "Add pistachio pesto and aged balsamic."}}, {"n": 18, "slug": "avocado-lox-everything-tartine", "title": "Avocado Lox Everything Tartine", "purpose": "American/Jewish deli-inspired · Breakfast/lunch · Open-faced · Cold", "chapter": "open", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 large sourdough slice", "1/2 avocado", "3 oz lox", "Cucumber ribbons", "1 tbsp capers", "Pickled red onion", "Dill", "Everything seasoning", "Lemon"], "steps": ["Mash avocado with lemon and spread on toast.", "Layer lox and cucumber.", "Finish with capers, onion, dill and everything seasoning."], "nutrition": {"cal": 430, "protein": 21, "carbs": 39, "fat": 23, "fiber": 9}, "image": "assets/sandwiches/plates/avocado-lox-everything-tartine.jpg", "pairing": "Tomato salad, berries, grapefruit, or melon.", "compass": "Acid: lemon/capers/onion · Salt: lox · Crunch: cucumber/toast", "paths": {"simple": "Avocado and lox.", "elevated": "Add cucumber and capers.", "divine": "Add jammy egg and salmon roe."}}, {"n": 19, "slug": "parisian-jambon-beurre", "title": "Parisian Jambon-Beurre", "purpose": "France · Lunch · Cold baguette", "chapter": "cafe", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1/2 baguette", "3 oz high-quality ham", "1.5 tbsp cultured butter", "1 oz Gruyère, optional", "Cornichons, optional"], "steps": ["Split baguette without cutting fully through.", "Spread generously but evenly with softened butter.", "Layer ham; add Gruyère and cornichons if desired."], "nutrition": {"cal": 520, "protein": 27, "carbs": 58, "fat": 20, "fiber": 3}, "image": "assets/sandwiches/plates/parisian-jambon-beurre.jpg", "pairing": "Green salad, cornichons, radishes, or grapes.", "compass": "Acid: cornichons · Salt: ham · Richness: butter · Crunch: baguette", "paths": {"simple": "Ham and butter only.", "elevated": "Add Gruyère.", "divine": "Add shaved truffle and peppery greens."}}, {"n": 20, "slug": "provencal-chicken-baguette", "title": "Provençal Chicken Baguette", "purpose": "France · Lunch · Cold baguette", "chapter": "cafe", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1/2 baguette", "4 oz lemon-herb chicken", "1/3 cup roasted peppers", "1 oz goat cheese", "Arugula", "1 tbsp basil aioli"], "steps": ["Spread baguette with basil aioli.", "Layer sliced chicken, peppers and goat cheese.", "Add arugula and squeeze of lemon; close and press lightly."], "nutrition": {"cal": 545, "protein": 43, "carbs": 57, "fat": 16, "fiber": 5}, "image": "assets/sandwiches/plates/provencal-chicken-baguette.jpg", "pairing": "Niçoise-style green beans, salad, or melon.", "compass": "Acid: lemon/pepper · Salt: goat cheese · Freshness: arugula", "paths": {"simple": "Chicken, tomato and greens.", "elevated": "Add goat cheese and peppers.", "divine": "Add olive tapenade and artichokes."}}, {"n": 21, "slug": "pan-bagnat-cote-dazur", "title": "Pan Bagnat Côte d'Azur", "purpose": "France · Lunch · Pressed cold sandwich", "chapter": "cafe", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 crusty round roll", "4 oz tuna in olive oil, drained", "1 hard-boiled egg", "Tomato and cucumber slices", "2 tbsp olives", "Basil", "1 tbsp olive oil", "Lemon zest and juice"], "steps": ["Split roll and drizzle interior with olive oil and lemon.", "Layer tuna, egg, vegetables, olives and basil.", "Wrap tightly and press 20–30 minutes before slicing."], "nutrition": {"cal": 575, "protein": 32, "carbs": 54, "fat": 26, "fiber": 7}, "image": "assets/sandwiches/plates/pan-bagnat-cote-dazur.jpg", "pairing": "Fresh fruit, tomato salad, or a small cup of vegetable soup.", "compass": "Acid: lemon/tomato · Salt: olives/tuna · Freshness: basil/cucumber", "paths": {"simple": "Use tuna, tomato and egg.", "elevated": "Add anchovy and peppers.", "divine": "Use premium oil-packed tuna and niçoise olives."}}, {"n": 22, "slug": "spanish-jamon-manchego-bocadillo", "title": "Spanish Jamón Manchego Bocadillo", "purpose": "Spain · Lunch · Cold baguette", "chapter": "cafe", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1/2 baguette", "3 oz jamón serrano", "1.5 oz Manchego", "1 ripe tomato", "1 tsp olive oil", "Arugula"], "steps": ["Rub cut baguette with ripe tomato.", "Drizzle lightly with olive oil.", "Layer jamón, Manchego and arugula."], "nutrition": {"cal": 510, "protein": 28, "carbs": 55, "fat": 19, "fiber": 4}, "image": "assets/sandwiches/plates/spanish-jamon-manchego-bocadillo.jpg", "pairing": "Marinated olives, orange salad, or simple greens.", "compass": "Acid: tomato · Salt: jamón/Manchego · Crunch: baguette", "paths": {"simple": "Jamón and tomato bread.", "elevated": "Add Manchego.", "divine": "Add piquillo peppers and membrillo."}}, {"n": 23, "slug": "spanish-tortilla-bocadillo", "title": "Spanish Tortilla Bocadillo", "purpose": "Spain · Lunch · Hot/cold baguette", "chapter": "cafe", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1/2 baguette", "1 generous wedge tortilla española", "1/3 cup roasted peppers", "1 tbsp garlic aioli", "Tomato slices"], "steps": ["Toast baguette lightly if desired.", "Spread with garlic aioli.", "Add tortilla, peppers and tomato; press gently."], "nutrition": {"cal": 565, "protein": 22, "carbs": 68, "fat": 23, "fiber": 6}, "image": "assets/sandwiches/plates/spanish-tortilla-bocadillo.jpg", "pairing": "Tomato-cucumber salad, fruit, or olives.", "compass": "Acid: tomato/pepper · Richness: tortilla/aioli · Crunch: bread", "paths": {"simple": "Tortilla and bread only.", "elevated": "Add peppers and aioli.", "divine": "Add jamón and smoked paprika."}}, {"n": 24, "slug": "german-schnitzel-brotchen", "title": "German Schnitzel Brötchen", "purpose": "Germany · Lunch/dinner · Hot sandwich", "chapter": "cafe", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 crusty roll", "1 4-oz thin chicken or pork cutlet", "1/3 cup panko", "1 egg for breading", "Lettuce", "Cucumber", "1 tbsp mustard-herb sauce", "Lemon"], "steps": ["Bread cutlet and pan-cook until crisp and cooked through.", "Toast roll and spread with mustard-herb sauce.", "Add lettuce, cucumber and schnitzel; squeeze lemon over cutlet."], "nutrition": {"cal": 590, "protein": 38, "carbs": 60, "fat": 23, "fiber": 5}, "image": "assets/sandwiches/plates/german-schnitzel-brotchen.jpg", "pairing": "German potato salad, cucumber salad, fries, or apple slaw.", "compass": "Acid: lemon/mustard · Crunch: schnitzel/cucumber · Freshness: lettuce", "paths": {"simple": "Use store-bought cooked schnitzel.", "elevated": "Add pickles.", "divine": "Add Emmental and cabbage slaw."}}, {"n": 25, "slug": "german-black-forest-melt", "title": "German Black Forest Melt", "purpose": "Germany · Lunch · Pressed hot sandwich", "chapter": "cafe", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["2 slices seeded rye", "3 oz Black Forest ham", "2 oz Emmental", "1/3 cup sauerkraut, squeezed dry", "1/4 apple, thinly sliced", "1 tbsp whole-grain mustard"], "steps": ["Spread rye with mustard.", "Layer ham, Emmental, sauerkraut and apple.", "Griddle until crisp and melted."], "nutrition": {"cal": 560, "protein": 31, "carbs": 50, "fat": 27, "fiber": 6}, "image": "assets/sandwiches/plates/german-black-forest-melt.jpg", "pairing": "Pickles, cabbage salad, or roasted potatoes.", "compass": "Acid: sauerkraut/mustard · Salt: ham · Crunch/sweet: apple", "paths": {"simple": "Ham, Swiss and mustard.", "elevated": "Add sauerkraut.", "divine": "Add caramelized onion and apple mostarda."}}, {"n": 26, "slug": "parma-panino", "title": "Parma Panino", "purpose": "Italy · Lunch · Pressed panini", "chapter": "panini", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 ciabatta roll", "3 oz prosciutto di Parma", "2 oz mozzarella", "Tomato slices", "Arugula", "1 tbsp pesto"], "steps": ["Spread ciabatta with pesto.", "Layer prosciutto, mozzarella and tomato.", "Press until crisp; open briefly to add arugula."], "nutrition": {"cal": 540, "protein": 28, "carbs": 51, "fat": 25, "fiber": 4}, "image": "assets/sandwiches/plates/parma-panino.jpg", "pairing": "Arugula salad, grapes, melon, or vegetable soup.", "compass": "Acid: tomato · Salt: prosciutto · Herb: pesto · Freshness: arugula", "paths": {"simple": "Prosciutto and mozzarella.", "elevated": "Add tomato and pesto.", "divine": "Add burrata and balsamic after pressing."}}, {"n": 27, "slug": "tuscan-chicken-panino", "title": "Tuscan Chicken Panino", "purpose": "Italy · Lunch/dinner · Pressed panini", "chapter": "panini", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 focaccia portion", "4 oz rosemary chicken", "1/3 cup roasted tomatoes", "1.5 oz fontina", "1 cup spinach", "1 tbsp basil aioli"], "steps": ["Spread focaccia with basil aioli.", "Layer chicken, tomato, fontina and spinach.", "Press until hot, crisp and melted."], "nutrition": {"cal": 575, "protein": 46, "carbs": 52, "fat": 21, "fiber": 5}, "image": "assets/sandwiches/plates/tuscan-chicken-panino.jpg", "pairing": "Mixed greens, minestrone, or fruit.", "compass": "Acid: tomato · Salt: fontina · Herb: rosemary/basil · Crunch: focaccia", "paths": {"simple": "Chicken and mozzarella.", "elevated": "Add roasted tomatoes.", "divine": "Add artichokes and truffle aioli."}}, {"n": 28, "slug": "caprese-pesto-press", "title": "Caprese Pesto Press", "purpose": "Italy · Lunch · Pressed panini", "chapter": "panini", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 focaccia portion", "3 oz fresh mozzarella", "1 large tomato, sliced", "1.5 tbsp pesto", "Fresh basil", "1 tsp balsamic glaze"], "steps": ["Spread focaccia with pesto.", "Layer mozzarella, tomato and basil.", "Press until crisp; finish with balsamic glaze."], "nutrition": {"cal": 500, "protein": 22, "carbs": 52, "fat": 23, "fiber": 5}, "image": "assets/sandwiches/plates/caprese-pesto-press.jpg", "pairing": "Tomato soup, arugula salad, or peaches.", "compass": "Acid: tomato/balsamic · Cream: mozzarella · Herb: basil", "paths": {"simple": "Tomato and mozzarella.", "elevated": "Add pesto.", "divine": "Add prosciutto and roasted peppers."}}, {"n": 29, "slug": "mortadella-pistachio-panino", "title": "Mortadella Pistachio Panino", "purpose": "Italy · Lunch · Hot/cold panino", "chapter": "panini", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 focaccia portion", "3 oz mortadella", "2 oz stracciatella", "1 tbsp pistachio pesto", "Arugula", "Lemon zest"], "steps": ["Warm focaccia lightly.", "Spread with pistachio pesto and stracciatella.", "Fold in mortadella; add arugula and lemon zest."], "nutrition": {"cal": 610, "protein": 27, "carbs": 52, "fat": 34, "fiber": 4}, "image": "assets/sandwiches/plates/mortadella-pistachio-panino.jpg", "pairing": "Fennel-orange salad, grapes, or marinated vegetables.", "compass": "Acid: lemon · Salt: mortadella · Crunch: pistachio · Freshness: arugula", "paths": {"simple": "Mortadella and mozzarella.", "elevated": "Add pistachio pesto.", "divine": "Use burrata/stracciatella and preserved lemon."}}, {"n": 30, "slug": "chicken-parmigiana-panino", "title": "Chicken Parmigiana Panino", "purpose": "Italian-American · Dinner · Pressed hot sandwich", "chapter": "panini", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 ciabatta roll", "1 4-oz panko-Parmesan chicken cutlet", "1/3 cup tomato sauce", "2 oz mozzarella", "Basil", "1 tbsp grated Parmesan"], "steps": ["Cook breaded chicken until crisp and done.", "Top with sauce and mozzarella until melted.", "Place in toasted ciabatta with basil and Parmesan."], "nutrition": {"cal": 650, "protein": 48, "carbs": 65, "fat": 23, "fiber": 6}, "image": "assets/sandwiches/plates/chicken-parmigiana-panino.jpg", "pairing": "Arugula salad, roasted broccoli, or a small portion of fries.", "compass": "Acid: tomato · Salt: Parmesan · Crunch: cutlet/bread · Herb: basil", "paths": {"simple": "Use grilled chicken instead of breaded.", "elevated": "Add roasted peppers.", "divine": "Add burrata and spicy Calabrian chile."}}, {"n": 31, "slug": "truffle-mushroom-fontina-press", "title": "Truffle Mushroom Fontina Press", "purpose": "Italy-inspired · Lunch/dinner · Pressed panini", "chapter": "panini", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 ciabatta roll", "1.5 cups mixed mushrooms", "2 oz fontina", "1/3 cup caramelized onion", "Arugula", "1 tsp truffle-Dijon spread"], "steps": ["Brown mushrooms deeply and season.", "Spread bread with truffle-Dijon; add mushrooms, onion and fontina.", "Press until melted; add arugula before serving."], "nutrition": {"cal": 535, "protein": 22, "carbs": 50, "fat": 28, "fiber": 6}, "image": "assets/sandwiches/plates/truffle-mushroom-fontina-press.jpg", "pairing": "Lemon-dressed greens, tomato soup, or pear.", "compass": "Acid: Dijon/lemon salad · Umami: mushrooms · Crunch: pressed bread", "paths": {"simple": "Mushroom and Swiss.", "elevated": "Add caramelized onion.", "divine": "Add porcini, truffle and taleggio."}}, {"n": 32, "slug": "italian-steak-gorgonzola-panino", "title": "Italian Steak & Gorgonzola Panino", "purpose": "Italy-inspired · Dinner · Pressed panini", "chapter": "panini", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 ciabatta roll", "4 oz sliced steak", "1.5 oz Gorgonzola dolce", "1/3 cup caramelized onion", "Arugula", "1 tsp balsamic glaze"], "steps": ["Season and sear steak; rest and slice thinly.", "Layer steak, Gorgonzola and onion in ciabatta.", "Press briefly; add arugula and balsamic."], "nutrition": {"cal": 675, "protein": 45, "carbs": 54, "fat": 31, "fiber": 5}, "image": "assets/sandwiches/plates/italian-steak-gorgonzola-panino.jpg", "pairing": "Simple salad, roasted peppers, or herb fries.", "compass": "Acid: balsamic · Salt: blue cheese · Peppery: arugula · Crunch: bread", "paths": {"simple": "Steak and provolone.", "elevated": "Add onion.", "divine": "Use Gorgonzola, fig and balsamic."}}, {"n": 33, "slug": "brazilian-picanha-sandwich", "title": "Brazilian Picanha Sandwich", "purpose": "Brazil · Lunch/dinner · Hot sandwich", "chapter": "latin", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 pão francês or crusty roll", "5 oz sliced picanha", "2 oz queijo coalho or mozzarella", "1/3 cup tomato-onion vinaigrette", "1 tbsp chimichurri"], "steps": ["Sear picanha to desired doneness and rest.", "Toast roll and melt cheese onto steak.", "Top with vinaigrette and chimichurri."], "nutrition": {"cal": 650, "protein": 46, "carbs": 56, "fat": 27, "fiber": 5}, "image": "assets/sandwiches/plates/brazilian-picanha-sandwich.jpg", "pairing": "Yuca fries, green salad, pineapple, or tomato salad.", "compass": "Acid: vinaigrette · Salt: cheese/steak · Herb: chimichurri · Crunch: roll", "paths": {"simple": "Steak, tomato and bread.", "elevated": "Add cheese.", "divine": "Add fried egg and crispy onions."}}, {"n": 34, "slug": "brazilian-chicken-catupiry-press", "title": "Brazilian Chicken Catupiry Press", "purpose": "Brazil · Lunch · Pressed hot sandwich", "chapter": "latin", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 crusty roll", "4 oz shredded chicken", "2 oz Catupiry-style creamy cheese", "Tomato slices", "2 tbsp corn", "Parsley", "Black pepper"], "steps": ["Warm chicken with tomato and corn.", "Spread roll with creamy cheese and fill with chicken mixture.", "Press until crisp and hot; finish with parsley."], "nutrition": {"cal": 575, "protein": 42, "carbs": 57, "fat": 20, "fiber": 5}, "image": "assets/sandwiches/plates/brazilian-chicken-catupiry-press.jpg", "pairing": "Green salad, tropical fruit, or baked fries.", "compass": "Acid: tomato · Cream: cheese · Sweet crunch: corn · Freshness: parsley", "paths": {"simple": "Chicken and mozzarella.", "elevated": "Use Catupiry-style cheese.", "divine": "Add hearts of palm and hot sauce."}}, {"n": 35, "slug": "argentine-chimichurri-choripan", "title": "Argentine Chimichurri Choripán", "purpose": "Argentina · Lunch/dinner · Hot sandwich", "chapter": "latin", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 crusty roll", "1 grilled chorizo sausage", "2 tbsp chimichurri", "2 tbsp tomato-onion salsa", "Optional pickled peppers"], "steps": ["Grill sausage until cooked and deeply browned.", "Split lengthwise and place in toasted roll.", "Spoon over chimichurri and salsa."], "nutrition": {"cal": 690, "protein": 27, "carbs": 52, "fat": 42, "fiber": 4}, "image": "assets/sandwiches/plates/argentine-chimichurri-choripan.jpg", "pairing": "Tomato salad, grilled vegetables, fries, or citrus.", "compass": "Acid: vinegar chimichurri · Salt: sausage · Freshness: herbs/tomato", "paths": {"simple": "Sausage and chimichurri.", "elevated": "Add salsa criolla.", "divine": "Add provolone and pickled peppers."}}, {"n": 36, "slug": "mexican-chicken-milanesa-cemita", "title": "Mexican Chicken Milanesa Cemita", "purpose": "Mexico · Lunch/dinner · Hot sandwich", "chapter": "latin", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 sesame cemita or sturdy roll", "1 4-oz crispy chicken cutlet", "1/3 avocado", "2 oz Oaxaca cheese", "Pickled red onion", "Chipotle sauce", "Papalo or cilantro"], "steps": ["Cook chicken cutlet until crisp.", "Toast roll and layer avocado, chicken and Oaxaca cheese.", "Finish with onion, chipotle and herbs."], "nutrition": {"cal": 720, "protein": 47, "carbs": 70, "fat": 29, "fiber": 10}, "image": "assets/sandwiches/plates/mexican-chicken-milanesa-cemita.jpg", "pairing": "Jicama-lime salad, fruit, corn salad, or baked fries.", "compass": "Acid: pickled onion/lime · Heat: chipotle · Cream: avocado · Crunch: cutlet", "paths": {"simple": "Chicken, avocado and cheese.", "elevated": "Add chipotle and pickles.", "divine": "Add papalo, sesame roll and smoky salsa."}}, {"n": 37, "slug": "carne-asada-torta", "title": "Carne Asada Torta", "purpose": "Mexico · Lunch/dinner · Hot torta", "chapter": "latin", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 bolillo", "4 oz carne asada", "1/3 cup refried beans", "1/3 avocado", "1.5 oz cheese", "Pickled jalapeño", "Lettuce", "1 tbsp lime crema"], "steps": ["Toast bolillo and spread with beans.", "Add hot sliced steak and cheese.", "Finish with avocado, lettuce, jalapeño and lime crema."], "nutrition": {"cal": 710, "protein": 45, "carbs": 70, "fat": 28, "fiber": 13}, "image": "assets/sandwiches/plates/carne-asada-torta.jpg", "pairing": "Cabbage slaw, grilled corn, fruit, or baked tortilla chips.", "compass": "Acid: lime/jalapeño · Cream: avocado · Salt: cheese · Crunch: bread/lettuce", "paths": {"simple": "Steak and avocado.", "elevated": "Add beans and cheese.", "divine": "Add charred salsa and pickled onions."}}, {"n": 38, "slug": "baja-fish-taco", "title": "Baja Fish Taco", "purpose": "Mexico/Baja California · Lunch/dinner · Tacos", "chapter": "latin", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["3 corn tortillas", "4 oz crispy white fish", "1 cup shredded cabbage", "1/4 avocado", "1/3 cup pico de gallo", "2 tbsp lime crema", "Cilantro"], "steps": ["Cook fish until crisp and flaky.", "Warm tortillas.", "Fill with cabbage, fish, avocado and pico; drizzle with lime crema."], "nutrition": {"cal": 460, "protein": 30, "carbs": 48, "fat": 18, "fiber": 7}, "image": "assets/sandwiches/plates/baja-fish-taco.jpg", "pairing": "Black bean salad, watermelon, corn, or crunchy slaw.", "compass": "Acid: lime/pico · Crunch: cabbage/fish · Cream: avocado/crema", "paths": {"simple": "Use grilled fish.", "elevated": "Add crispy panko coating.", "divine": "Add mango salsa and jalapeño."}}, {"n": 39, "slug": "birria-style-chicken-taco", "title": "Birria-Style Chicken Taco", "purpose": "Mexico-inspired · Lunch/dinner · Tacos", "chapter": "latin", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["3 corn tortillas", "4 oz chile-braised shredded chicken", "2 oz Oaxaca cheese", "Diced onion", "Cilantro", "Lime", "1/3 cup light consommé for dipping"], "steps": ["Warm chicken in its chile broth.", "Fill tortillas with chicken and cheese; griddle until crisp.", "Serve with onion, cilantro, lime and consommé."], "nutrition": {"cal": 510, "protein": 36, "carbs": 42, "fat": 22, "fiber": 5}, "image": "assets/sandwiches/plates/birria-style-chicken-taco.jpg", "pairing": "Cabbage salad, cucumber-lime fruit, or grilled corn.", "compass": "Acid: lime · Salt: cheese/broth · Crunch: griddled tortilla · Freshness: herbs", "paths": {"simple": "Chicken tacos without consommé.", "elevated": "Add cheese and griddle.", "divine": "Add pickled onions and smoky consommé."}}, {"n": 40, "slug": "brazilian-steak-egg-breakfast-roll", "title": "Brazilian Steak & Egg Breakfast Roll", "purpose": "Brazil-inspired · Breakfast/lunch · Hot sandwich · Egg", "chapter": "latin", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 pão francês", "4 oz sliced steak", "1 fried egg", "1.5 oz mozzarella", "Tomato slices", "1 tbsp chimichurri"], "steps": ["Sear steak, rest and slice.", "Toast roll and melt cheese over steak.", "Add tomato, fried egg and chimichurri."], "nutrition": {"cal": 675, "protein": 50, "carbs": 52, "fat": 30, "fiber": 4}, "image": "assets/sandwiches/plates/brazilian-steak-egg-breakfast-roll.jpg", "pairing": "Papaya, pineapple, green salad, or breakfast potatoes.", "compass": "Acid: tomato/chimichurri · Salt: steak/cheese · Richness: egg", "paths": {"simple": "Steak and egg.", "elevated": "Add cheese.", "divine": "Add caramelized onion and hot sauce."}}, {"n": 41, "slug": "the-casta-imperial-burger", "title": "The Casta Imperial Burger", "purpose": "United States · Lunch/dinner · Burger", "chapter": "burgers", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 brioche bun", "6 oz 85/15 beef patty", "1.5 oz aged cheddar", "Caramelized onion", "Tomato", "Lettuce", "Pickles", "1 tbsp house sauce"], "steps": ["Smash or sear beef until deeply browned and safely cooked.", "Melt cheddar over patty.", "Toast bun and build with sauce, lettuce, tomato, burger, onion and pickles."], "nutrition": {"cal": 760, "protein": 44, "carbs": 49, "fat": 43, "fiber": 4}, "image": "assets/sandwiches/plates/the-casta-imperial-burger.jpg", "pairing": "Herb-roasted fries, chopped salad, coleslaw, or watermelon.", "compass": "Acid: pickles/tomato · Salt: cheddar · Crunch: lettuce/pickles · Richness: beef", "paths": {"simple": "Cheeseburger with pickles.", "elevated": "Add caramelized onion.", "divine": "Add bacon jam or truffle sauce."}}, {"n": 42, "slug": "french-bistro-burger", "title": "French Bistro Burger", "purpose": "France-inspired · Dinner · Burger", "chapter": "burgers", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 brioche bun", "6 oz beef patty", "2 oz Gruyère", "1/3 cup caramelized onion", "Arugula", "1 tbsp Dijon-peppercorn aioli"], "steps": ["Sear burger and melt Gruyère over top.", "Toast brioche.", "Build with aioli, arugula, burger and onions."], "nutrition": {"cal": 790, "protein": 46, "carbs": 48, "fat": 46, "fiber": 4}, "image": "assets/sandwiches/plates/french-bistro-burger.jpg", "pairing": "Pommes frites, frisée salad, or pear.", "compass": "Acid: Dijon · Salt: Gruyère · Peppery: arugula · Sweet: onion", "paths": {"simple": "Burger, Swiss and Dijon.", "elevated": "Add onions.", "divine": "Add mushroom duxelles and truffle."}}, {"n": 43, "slug": "mediterranean-lamb-burger", "title": "Mediterranean Lamb Burger", "purpose": "Greece/Mediterranean-inspired · Lunch/dinner · Burger", "chapter": "burgers", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 brioche or sesame bun", "5 oz lamb patty", "1.5 oz feta", "Cucumber", "Tomato", "Mint", "Arugula", "2 tbsp lemon-herb yogurt"], "steps": ["Season and cook lamb patty.", "Toast bun and spread with yogurt.", "Build with lamb, feta, cucumber, tomato, mint and arugula."], "nutrition": {"cal": 640, "protein": 37, "carbs": 47, "fat": 34, "fiber": 6}, "image": "assets/sandwiches/plates/mediterranean-lamb-burger.jpg", "pairing": "Greek salad, lemon potatoes, fruit, or cucumber salad.", "compass": "Acid: lemon/tomato · Salt: feta · Freshness: mint/cucumber · Crunch: greens", "paths": {"simple": "Lamb, feta and yogurt.", "elevated": "Add cucumber and tomato.", "divine": "Add roasted pepper and olive relish."}}, {"n": 44, "slug": "brazilian-picanha-burger", "title": "Brazilian Picanha Burger", "purpose": "Brazil-inspired · Lunch/dinner · Burger", "chapter": "burgers", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 brioche bun", "6 oz picanha-style beef patty", "2 oz queijo coalho or mozzarella", "Grilled onion", "Tomato vinaigrette", "1 tbsp chimichurri"], "steps": ["Cook patty and grill onion.", "Melt cheese over burger.", "Build on toasted bun with vinaigrette and chimichurri."], "nutrition": {"cal": 745, "protein": 45, "carbs": 49, "fat": 41, "fiber": 4}, "image": "assets/sandwiches/plates/brazilian-picanha-burger.jpg", "pairing": "Yuca fries, green salad, grilled pineapple, or slaw.", "compass": "Acid: vinaigrette · Salt: cheese · Herb: chimichurri · Char: onion/beef", "paths": {"simple": "Burger, cheese and tomato.", "elevated": "Add chimichurri.", "divine": "Add fried egg and crispy onions."}}, {"n": 45, "slug": "umami-mushroom-swiss-burger", "title": "Umami Mushroom Swiss Burger", "purpose": "United States · Lunch/dinner · Burger", "chapter": "burgers", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 brioche bun", "6 oz beef patty", "1.5 cups mushrooms", "2 oz Swiss", "Caramelized onion", "1 tbsp umami-Dijon aioli"], "steps": ["Brown mushrooms until deeply caramelized.", "Cook burger and melt Swiss on top.", "Build on toasted bun with aioli, onions and mushrooms."], "nutrition": {"cal": 735, "protein": 44, "carbs": 50, "fat": 39, "fiber": 5}, "image": "assets/sandwiches/plates/umami-mushroom-swiss-burger.jpg", "pairing": "Fries, arugula salad, pickles, or apple slaw.", "compass": "Acid: Dijon/pickles · Umami: mushroom/beef · Sweet: onion · Crunch: bun", "paths": {"simple": "Burger and Swiss.", "elevated": "Add mushrooms.", "divine": "Add truffle and crispy shallots."}}, {"n": 46, "slug": "vietnamese-lemongrass-chicken-banh-mi", "title": "Vietnamese Lemongrass Chicken Bánh Mì", "purpose": "Vietnam · Lunch · Cold/hot sandwich", "chapter": "icons", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 Vietnamese-style baguette", "4 oz lemongrass chicken", "1/2 cup pickled carrot-daikon", "Cucumber spears", "Cilantro", "Jalapeño", "1 tbsp lime mayo"], "steps": ["Cook marinated lemongrass chicken and slice.", "Warm baguette and spread with lime mayo.", "Fill with chicken, pickles, cucumber, cilantro and jalapeño."], "nutrition": {"cal": 560, "protein": 40, "carbs": 65, "fat": 16, "fiber": 6}, "image": "assets/sandwiches/plates/vietnamese-lemongrass-chicken-banh-mi.jpg", "pairing": "Mango, cucumber salad, fresh fruit, or light broth.", "compass": "Acid: pickles/lime · Heat: jalapeño · Crunch: baguette/cucumber · Freshness: cilantro", "paths": {"simple": "Chicken, cucumber and pickles.", "elevated": "Add pâté-style mushroom spread.", "divine": "Add charred chicken skin and extra herbs."}}, {"n": 47, "slug": "japanese-crispy-chicken-katsu-sando", "title": "Japanese Crispy Chicken Katsu Sando", "purpose": "Japan · Lunch · Hot sandwich", "chapter": "icons", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["2 thick slices shokupan", "1 4-oz chicken cutlet", "1/2 cup panko", "1 cup shredded cabbage", "1 tbsp Japanese-style mayo", "1.5 tbsp tonkatsu sauce"], "steps": ["Bread and cook chicken until crisp and safely cooked.", "Spread bread lightly with mayo and sauce.", "Add cabbage and cutlet; close, press gently and slice."], "nutrition": {"cal": 610, "protein": 39, "carbs": 62, "fat": 23, "fiber": 5}, "image": "assets/sandwiches/plates/japanese-crispy-chicken-katsu-sando.jpg", "pairing": "Cucumber salad, edamame, mandarin oranges, or cabbage slaw.", "compass": "Acid: tonkatsu sauce · Crunch: panko/cabbage · Softness: milk bread", "paths": {"simple": "Use grilled chicken.", "elevated": "Make full crispy katsu.", "divine": "Add mustard, pickles and sesame cabbage."}}, {"n": 48, "slug": "new-york-reuben", "title": "New York Reuben", "purpose": "United States · Lunch/dinner · Griddled hot sandwich", "chapter": "icons", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["2 slices rye", "5 oz corned beef", "2 oz Swiss", "1/2 cup sauerkraut, drained", "1.5 tbsp Russian dressing", "1 tsp butter"], "steps": ["Spread bread with dressing.", "Layer corned beef, Swiss and sauerkraut.", "Butter exterior and griddle until crisp and melted."], "nutrition": {"cal": 760, "protein": 39, "carbs": 55, "fat": 43, "fiber": 7}, "image": "assets/sandwiches/plates/new-york-reuben.jpg", "pairing": "Pickles, vinegar slaw, tomato soup, or fruit.", "compass": "Acid: sauerkraut/pickles · Salt: beef/Swiss · Crunch: rye", "paths": {"simple": "Use less beef and cheese.", "elevated": "Add extra kraut.", "divine": "Add house-made Russian dressing and caraway rye."}}, {"n": 49, "slug": "new-orleans-muffuletta", "title": "New Orleans Muffuletta", "purpose": "United States/New Orleans · Lunch/dinner · Cold/pressed sandwich", "chapter": "icons", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 sesame roll or muffuletta-style bread", "2 oz mortadella", "2 oz salami", "2 oz ham", "2 oz provolone", "1/3 cup olive salad"], "steps": ["Split bread and spoon olive salad over both sides.", "Layer meats and provolone.", "Close, wrap and press 20 minutes before cutting."], "nutrition": {"cal": 790, "protein": 35, "carbs": 58, "fat": 47, "fiber": 6}, "image": "assets/sandwiches/plates/new-orleans-muffuletta.jpg", "pairing": "Celery salad, citrus fruit, simple greens, or pickled vegetables.", "compass": "Acid/salt: olive salad · Richness: cured meats/cheese · Crunch: sesame bread", "paths": {"simple": "Use ham, salami and provolone.", "elevated": "Add olive salad.", "divine": "Add mortadella, giardiniera and aged provolone."}}, {"n": 50, "slug": "cuban-mojo-press", "title": "Cuban Mojo Press", "purpose": "Cuba/Cuban-American · Lunch/dinner · Pressed hot sandwich", "chapter": "icons", "intro": "", "servings": 1, "unit": "sandwiches", "prep": null, "cook": null, "ingredients": ["1 Cuban-style roll", "4 oz mojo pork", "2 oz ham", "2 oz Swiss", "Pickle slices", "1 tbsp yellow mustard", "1 tsp butter"], "steps": ["Spread bread with mustard.", "Layer pork, ham, Swiss and pickles.", "Butter exterior lightly and press until crisp and melted."], "nutrition": {"cal": 720, "protein": 46, "carbs": 62, "fat": 31, "fiber": 4}, "image": "assets/sandwiches/plates/cuban-mojo-press.jpg", "pairing": "Black bean salad, citrus slaw, baked plantains, or fruit.", "compass": "Acid: pickles/mojo citrus · Salt: ham/Swiss · Crunch: pressed bread", "paths": {"simple": "Use ham, Swiss and pickles.", "elevated": "Add mojo pork.", "divine": "Add garlicky mojo and extra pickle."}}], "recipesEs": {"the-divine-benedict": {"t": "El Benedict Divino", "p": "Café americano/francés · Desayuno · Abierto · Huevo", "i": "", "ing": ["1 muffin inglés partido, tostado", "2 rodajas de tocino canadiense", "2 huevos pochados", "1 taza de espinaca baby", "2 cucharadas de holandesa de limón y Dijon", "Cebollín, pimienta negra"], "st": ["Marchita la espinaca brevemente en una sartén.", "Calienta el tocino y colócalo sobre las mitades del muffin con la espinaca.", "Corona cada mitad con un huevo pochado y la holandesa; termina con cebollín y pimienta."]}, "nordic-salmon-benedict": {"t": "Benedict Nórdico de Salmón", "p": "Inspiración escandinava · Desayuno · Abierto · Huevo", "i": "", "ing": ["1 muffin inglés o panecillo de centeno, tostado", "3 oz de salmón ahumado", "1/2 aguacate, en rodajas", "2 huevos pochados", "2 cucharadas de holandesa de yogur con limón y eneldo", "1 cucharadita de alcaparras", "Eneldo"], "st": ["Coloca el aguacate y el salmón ahumado sobre el pan tostado.", "Agrega los huevos pochados.", "Vierte la salsa por encima y termina con alcaparras, eneldo y ralladura de limón."]}, "prosciutto-sunrise-benedict": {"t": "Benedict Amanecer de Prosciutto", "p": "Inspiración italiana · Desayuno · Abierto · Huevo", "i": "", "ing": ["2 mitades pequeñas de ciabatta, tostadas", "2 oz de prosciutto", "2 huevos pochados", "1 taza de rúcula", "2 cucharadas de holandesa de albahaca", "2 cucharadas de parmesano en láminas"], "st": ["Acomoda el prosciutto y la rúcula sobre la ciabatta.", "Agrega los huevos pochados y la holandesa de albahaca.", "Termina con parmesano y pimienta molida."]}, "goddess-avocado-egg-toast": {"t": "Tostada Diosa de Aguacate y Huevo", "p": "California/Mediterráneo · Desayuno · Abierto · Huevo", "i": "", "ing": ["2 rodajas de masa madre rústica", "1/2 aguacate", "2 huevos de yema cremosa", "1 oz de queso feta", "1/2 taza de brotes o rúcula", "Limón, hojuelas de chile, sal en escamas"], "st": ["Tuesta bien la masa madre.", "Machaca el aguacate con limón y sal; úntalo sobre la tostada.", "Corona con los huevos, el feta, las hojas verdes y el chile."]}, "brazilian-cafe-breakfast-sandwich": {"t": "Sándwich de Desayuno del Café Brasileño", "p": "Brasil · Desayuno · Sándwich caliente · Huevo", "i": "", "ing": ["1 panecillo estilo pão de queijo o pan crujiente", "2 huevos, revueltos suaves", "1.5 oz de queijo minas o mozzarella", "2 rodajas de tomate", "Perejil o cebollín", "1 cucharadita de manteca"], "st": ["Unta el pan con manteca y tuéstalo.", "Derrite el queso sobre los huevos revueltos suaves.", "Ármalo con tomate y hierbas; sirve caliente."]}, "german-bauernfruhstuck-sandwich": {"t": "Sándwich Alemán Bauernfrühstück", "p": "Alemania · Desayuno · Sándwich caliente · Huevo", "i": "", "ing": ["2 rodajas de centeno con semillas", "2 huevos", "3 oz de papa asada, en rodajas", "2 oz de jamón Selva Negra", "1 cucharada de crema de mostaza", "Cebollín", "1 cucharadita de manteca"], "st": ["Dora las rodajas de papa en una sartén.", "Cocina los huevos a tu gusto y calienta el jamón.", "Unta el centeno con la crema de mostaza; apila papa, jamón, huevos y cebollín."]}, "french-croque-madame": {"t": "Croque Madame Francés", "p": "Francia · Desayuno/almuerzo · Sándwich caliente · Huevo", "i": "", "ing": ["2 rodajas de pain de mie o brioche", "3 oz de jamón estilo francés", "2 oz de Gruyère", "2 cucharadas de bechamel ligera", "1 cucharadita de Dijon", "1 huevo frito"], "st": ["Unta el pan con Dijon y bechamel; agrega jamón y Gruyère.", "Dóralo en la plancha o al horno hasta que esté crocante y derretido.", "Corona con el huevo frito y pimienta negra."]}, "italian-breakfast-panino": {"t": "Panino Italiano de Desayuno", "p": "Italia · Desayuno · Panini prensado · Huevo", "i": "", "ing": ["1 cuadrado pequeño de focaccia", "2 huevos, revueltos", "2 oz de prosciutto", "1.5 oz de fontina", "2 rodajas de tomate", "1/2 taza de rúcula", "1 cucharada de pesto"], "st": ["Abre la focaccia y úntala con pesto.", "Coloca los huevos, el prosciutto, la fontina, el tomate y la rúcula.", "Prensa hasta que el pan esté crocante y el queso se derrita."]}, "mexican-sunrise-torta": {"t": "Torta Amanecer Mexicana", "p": "México · Desayuno · Torta caliente · Huevo", "i": "", "ing": ["1 pan bolillo", "2 huevos, revueltos", "1/3 taza de frijoles negros", "1/4 de aguacate", "1.5 oz de queso Oaxaca", "2 cucharadas de pico de gallo", "1 cucharada de crema de chipotle y lima"], "st": ["Tuesta el bolillo y úntalo con los frijoles.", "Agrega los huevos y el queso; calienta hasta derretir.", "Termina con aguacate, pico de gallo y crema."]}, "japanese-tamago-morning-sando": {"t": "Sando Matutino Japonés de Tamago", "p": "Japón · Desayuno · Sándwich frío · Huevo", "i": "", "ing": ["2 rodajas gruesas de pan de leche", "2 huevos duros", "1 cucharada de mayonesa estilo japonés", "1 cucharadita de Dijon", "1 cucharada de cebollín picado", "Pepino fino", "Pizca de sal y pimienta blanca"], "st": ["Machaca los huevos con la mayonesa, el Dijon, el cebollín, la sal y la pimienta.", "Coloca el pepino sobre el pan de leche y agrega el relleno de huevo.", "Recorta las cortezas si lo deseas y corta con un corte limpio."]}, "scandinavian-smoked-salmon-smrrebrd": {"t": "Smørrebrød Escandinavo de Salmón Ahumado", "p": "Inspiración danesa · Desayuno/almuerzo · Abierto · Frío", "i": "", "ing": ["1 rodaja grande de centeno oscuro", "1 cucharadita de manteca cultivada", "3 oz de salmón ahumado", "1/3 de pepino, en cintas", "1 cucharada de alcaparras", "Cebolla morada encurtida", "Eneldo", "1 huevo de cocción suave"], "st": ["Unta el centeno ligeramente con manteca.", "Acomoda el salmón, el pepino y el huevo en capas.", "Termina con alcaparras, cebolla, eneldo y limón."]}, "danish-roast-beef-smrrebrd": {"t": "Smørrebrød Danés de Roast Beef", "p": "Dinamarca · Almuerzo · Abierto · Frío", "i": "", "ing": ["1 rodaja de centeno oscuro", "4 oz de roast beef al punto", "1 cucharada de crema de rábano picante", "2 cucharadas de cebolla crocante", "2 pepinillos cornichon, en rodajas", "Berro"], "st": ["Unta el centeno con la crema de rábano picante.", "Dobla el roast beef generosamente sobre el pan.", "Corona con los pepinillos, la cebolla crocante y el berro."]}, "russian-salmon-egg-rye": {"t": "Centeno Ruso de Salmón y Huevo", "p": "Inspiración rusa · Desayuno/almuerzo · Abierto · Frío", "i": "", "ing": ["1 rodaja gruesa de centeno oscuro", "2 cucharadas de queso de granja o labneh", "2.5 oz de salmón ahumado", "1 huevo duro, en rodajas", "Pepino", "Eneldo", "Huevas de salmón, opcionales"], "st": ["Unta el centeno con el queso de granja.", "Coloca el salmón, el huevo y el pepino en capas.", "Termina con eneldo, limón y las huevas opcionales."]}, "russian-mushroom-toast": {"t": "Tostada Rusa de Hongos", "p": "Inspiración rusa · Almuerzo · Abierto · Caliente", "i": "", "ing": ["1 rodaja grande de centeno", "1.5 tazas de hongos mixtos", "1 cucharadita de manteca", "1 diente de ajo", "2 cucharadas de crema agria", "1 huevo suave", "Eneldo", "Cebolla caramelizada"], "st": ["Saltea los hongos con manteca, ajo y cebolla hasta que estén bien dorados.", "Apílalos sobre el centeno tostado y vierte la crema agria por encima.", "Agrega el huevo suave, eneldo, sal y pimienta."]}, "french-black-truffle-egg-tartine": {"t": "Tartina Francesa de Huevo y Trufa Negra", "p": "Francia · Desayuno/almuerzo · Abierto · Caliente", "i": "", "ing": ["1 rodaja gruesa de pan rústico", "2 huevos, revueltos suaves", "1 oz de Gruyère", "1 cucharada de chalote picado fino", "1 cucharadita de manteca", "Cebollín", "Pasta de trufa o trufa fresca a gusto"], "st": ["Tuesta el pan y saltea el chalote en manteca.", "Cocina los huevos a fuego lento hasta que estén cremosos; incorpora el Gruyère.", "Sirve sobre la tostada y termina con cebollín y un toque medido de trufa."]}, "mediterranean-burrata-garden-tartine": {"t": "Tartina Mediterránea de Burrata y Jardín", "p": "Italia/Mediterráneo · Almuerzo · Abierto · Frío", "i": "", "ing": ["1 rodaja grande de masa madre", "3 oz de burrata", "1 taza de tomates heirloom", "1 cucharada de pistachos", "Albahaca", "1 cucharadita de aceite de oliva", "1 cucharadita de glaseado balsámico"], "st": ["Tuesta la masa madre.", "Desgarra la burrata sobre el pan y agrega los tomates sazonados.", "Termina con albahaca, pistachos, aceite de oliva y balsámico."]}, "prosciutto-fig-burrata-tartine": {"t": "Tartina de Prosciutto, Higo y Burrata", "p": "Italia · Almuerzo · Abierto · Frío", "i": "", "ing": ["1 rodaja grande de masa madre a la parrilla", "2.5 oz de burrata", "2 oz de prosciutto", "2 higos frescos, en cuartos", "Rúcula", "1 cucharadita de glaseado balsámico", "Pimienta negra"], "st": ["Unta la burrata sobre el pan tibio a la parrilla.", "Coloca el prosciutto y acomoda los higos.", "Agrega rúcula, balsámico y pimienta."]}, "avocado-lox-everything-tartine": {"t": "Tartina de Aguacate, Lox y Everything", "p": "Inspiración deli americano/judío · Desayuno/almuerzo · Abierto · Frío", "i": "", "ing": ["1 rodaja grande de masa madre", "1/2 aguacate", "3 oz de lox", "Cintas de pepino", "1 cucharada de alcaparras", "Cebolla morada encurtida", "Eneldo", "Condimento everything", "Limón"], "st": ["Machaca el aguacate con limón y úntalo sobre la tostada.", "Coloca el lox y el pepino en capas.", "Termina con alcaparras, cebolla, eneldo y condimento everything."]}, "parisian-jambon-beurre": {"t": "Jambon-Beurre Parisino", "p": "Francia · Almuerzo · Baguette fría", "i": "", "ing": ["1/2 baguette", "3 oz de jamón de alta calidad", "1.5 cucharadas de manteca cultivada", "1 oz de Gruyère, opcional", "Pepinillos cornichon, opcionales"], "st": ["Abre la baguette sin cortarla del todo.", "Unta generosa y parejamente con la manteca blanda.", "Coloca el jamón; agrega Gruyère y pepinillos si lo deseas."]}, "provencal-chicken-baguette": {"t": "Baguette Provenzal de Pollo", "p": "Francia · Almuerzo · Baguette fría", "i": "", "ing": ["1/2 baguette", "4 oz de pollo al limón y hierbas", "1/3 taza de morrones asados", "1 oz de queso de cabra", "Rúcula", "1 cucharada de alioli de albahaca"], "st": ["Unta la baguette con el alioli de albahaca.", "Coloca el pollo en rodajas, los morrones y el queso de cabra.", "Agrega rúcula y unas gotas de limón; cierra y prensa ligeramente."]}, "pan-bagnat-cote-dazur": {"t": "Pan Bagnat Costa Azul", "p": "Francia · Almuerzo · Sándwich frío prensado", "i": "", "ing": ["1 pan redondo crujiente", "4 oz de atún en aceite de oliva, escurrido", "1 huevo duro", "Rodajas de tomate y pepino", "2 cucharadas de aceitunas", "Albahaca", "1 cucharada de aceite de oliva", "Ralladura y jugo de limón"], "st": ["Abre el pan y rocía el interior con aceite de oliva y limón.", "Coloca el atún, el huevo, las verduras, las aceitunas y la albahaca en capas.", "Envuelve bien y prensa de 20 a 30 minutos antes de cortar."]}, "spanish-jamon-manchego-bocadillo": {"t": "Bocadillo Español de Jamón y Manchego", "p": "España · Almuerzo · Baguette fría", "i": "", "ing": ["1/2 baguette", "3 oz de jamón serrano", "1.5 oz de Manchego", "1 tomate maduro", "1 cucharadita de aceite de oliva", "Rúcula"], "st": ["Frota la baguette cortada con el tomate maduro.", "Rocía ligeramente con aceite de oliva.", "Coloca el jamón, el Manchego y la rúcula en capas."]}, "spanish-tortilla-bocadillo": {"t": "Bocadillo Español de Tortilla", "p": "España · Almuerzo · Baguette caliente/fría", "i": "", "ing": ["1/2 baguette", "1 porción generosa de tortilla española", "1/3 taza de morrones asados", "1 cucharada de alioli de ajo", "Rodajas de tomate"], "st": ["Tuesta la baguette ligeramente si lo deseas.", "Úntala con el alioli de ajo.", "Agrega la tortilla, los morrones y el tomate; prensa con suavidad."]}, "german-schnitzel-brotchen": {"t": "Brötchen Alemán de Schnitzel", "p": "Alemania · Almuerzo/cena · Sándwich caliente", "i": "", "ing": ["1 pan crujiente", "1 milanesa fina de pollo o cerdo de 4 oz", "1/3 taza de panko", "1 huevo para empanar", "Lechuga", "Pepino", "1 cucharada de salsa de mostaza y hierbas", "Limón"], "st": ["Empana la milanesa y cocínala en sartén hasta que esté crocante y bien cocida.", "Tuesta el pan y úntalo con la salsa de mostaza y hierbas.", "Agrega lechuga, pepino y el schnitzel; exprime limón sobre la milanesa."]}, "german-black-forest-melt": {"t": "Melt Alemán Selva Negra", "p": "Alemania · Almuerzo · Sándwich caliente prensado", "i": "", "ing": ["2 rodajas de centeno con semillas", "3 oz de jamón Selva Negra", "2 oz de Emmental", "1/3 taza de chucrut, bien escurrido", "1/4 de manzana, en rodajas finas", "1 cucharada de mostaza integral"], "st": ["Unta el centeno con la mostaza.", "Coloca el jamón, el Emmental, el chucrut y la manzana en capas.", "Dora en la plancha hasta que esté crocante y derretido."]}, "parma-panino": {"t": "Panino de Parma", "p": "Italia · Almuerzo · Panini prensado", "i": "", "ing": ["1 pan ciabatta", "3 oz de prosciutto di Parma", "2 oz de mozzarella", "Rodajas de tomate", "Rúcula", "1 cucharada de pesto"], "st": ["Unta la ciabatta con pesto.", "Coloca el prosciutto, la mozzarella y el tomate en capas.", "Prensa hasta que esté crocante; ábrelo un momento para agregar la rúcula."]}, "tuscan-chicken-panino": {"t": "Panino Toscano de Pollo", "p": "Italia · Almuerzo/cena · Panini prensado", "i": "", "ing": ["1 porción de focaccia", "4 oz de pollo al romero", "1/3 taza de tomates asados", "1.5 oz de fontina", "1 taza de espinaca", "1 cucharada de alioli de albahaca"], "st": ["Unta la focaccia con el alioli de albahaca.", "Coloca el pollo, el tomate, la fontina y la espinaca en capas.", "Prensa hasta que esté caliente, crocante y derretido."]}, "caprese-pesto-press": {"t": "Press Caprese al Pesto", "p": "Italia · Almuerzo · Panini prensado", "i": "", "ing": ["1 porción de focaccia", "3 oz de mozzarella fresca", "1 tomate grande, en rodajas", "1.5 cucharadas de pesto", "Albahaca fresca", "1 cucharadita de glaseado balsámico"], "st": ["Unta la focaccia con pesto.", "Coloca la mozzarella, el tomate y la albahaca en capas.", "Prensa hasta que esté crocante; termina con el glaseado balsámico."]}, "mortadella-pistachio-panino": {"t": "Panino de Mortadela y Pistacho", "p": "Italia · Almuerzo · Panino caliente/frío", "i": "", "ing": ["1 porción de focaccia", "3 oz de mortadela", "2 oz de stracciatella", "1 cucharada de pesto de pistacho", "Rúcula", "Ralladura de limón"], "st": ["Calienta la focaccia ligeramente.", "Úntala con el pesto de pistacho y la stracciatella.", "Incorpora la mortadela doblada; agrega rúcula y ralladura de limón."]}, "chicken-parmigiana-panino": {"t": "Panino de Pollo a la Parmigiana", "p": "Italoamericano · Cena · Sándwich caliente prensado", "i": "", "ing": ["1 pan ciabatta", "1 milanesa de pollo con panko y parmesano de 4 oz", "1/3 taza de salsa de tomate", "2 oz de mozzarella", "Albahaca", "1 cucharada de parmesano rallado"], "st": ["Cocina el pollo empanado hasta que esté crocante y listo.", "Cúbrelo con la salsa y la mozzarella hasta derretir.", "Colócalo en la ciabatta tostada con albahaca y parmesano."]}, "truffle-mushroom-fontina-press": {"t": "Press de Hongos, Trufa y Fontina", "p": "Inspiración italiana · Almuerzo/cena · Panini prensado", "i": "", "ing": ["1 pan ciabatta", "1.5 tazas de hongos mixtos", "2 oz de fontina", "1/3 taza de cebolla caramelizada", "Rúcula", "1 cucharadita de untable de trufa y Dijon"], "st": ["Dora bien los hongos y sazónalos.", "Unta el pan con el untable de trufa y Dijon; agrega los hongos, la cebolla y la fontina.", "Prensa hasta derretir; agrega la rúcula antes de servir."]}, "italian-steak-gorgonzola-panino": {"t": "Panino Italiano de Carne y Gorgonzola", "p": "Inspiración italiana · Cena · Panini prensado", "i": "", "ing": ["1 pan ciabatta", "4 oz de carne en rodajas", "1.5 oz de Gorgonzola dolce", "1/3 taza de cebolla caramelizada", "Rúcula", "1 cucharadita de glaseado balsámico"], "st": ["Sazona y sella la carne; déjala reposar y córtala fina.", "Coloca la carne, el Gorgonzola y la cebolla en la ciabatta.", "Prensa brevemente; agrega rúcula y balsámico."]}, "brazilian-picanha-sandwich": {"t": "Sándwich Brasileño de Picanha", "p": "Brasil · Almuerzo/cena · Sándwich caliente", "i": "", "ing": ["1 pão francês o pan crujiente", "5 oz de picanha en rodajas", "2 oz de queijo coalho o mozzarella", "1/3 taza de vinagreta de tomate y cebolla", "1 cucharada de chimichurri"], "st": ["Sella la picanha al punto deseado y déjala reposar.", "Tuesta el pan y derrite el queso sobre la carne.", "Corona con la vinagreta y el chimichurri."]}, "brazilian-chicken-catupiry-press": {"t": "Press Brasileño de Pollo y Catupiry", "p": "Brasil · Almuerzo · Sándwich caliente prensado", "i": "", "ing": ["1 pan crujiente", "4 oz de pollo deshebrado", "2 oz de queso cremoso estilo Catupiry", "Rodajas de tomate", "2 cucharadas de choclo", "Perejil", "Pimienta negra"], "st": ["Calienta el pollo con el tomate y el choclo.", "Unta el pan con el queso cremoso y rellénalo con la mezcla de pollo.", "Prensa hasta que esté crocante y caliente; termina con perejil."]}, "argentine-chimichurri-choripan": {"t": "Choripán Argentino con Chimichurri", "p": "Argentina · Almuerzo/cena · Sándwich caliente", "i": "", "ing": ["1 pan crujiente", "1 chorizo a la parrilla", "2 cucharadas de chimichurri", "2 cucharadas de salsa de tomate y cebolla", "Morrones encurtidos, opcionales"], "st": ["Asa el chorizo hasta que esté cocido y bien dorado.", "Ábrelo a lo largo y colócalo en el pan tostado.", "Vierte el chimichurri y la salsa por encima."]}, "mexican-chicken-milanesa-cemita": {"t": "Cemita Mexicana de Milanesa de Pollo", "p": "México · Almuerzo/cena · Sándwich caliente", "i": "", "ing": ["1 cemita de sésamo o pan firme", "1 milanesa de pollo crocante de 4 oz", "1/3 de aguacate", "2 oz de queso Oaxaca", "Cebolla morada encurtida", "Salsa de chipotle", "Pápalo o cilantro"], "st": ["Cocina la milanesa de pollo hasta que esté crocante.", "Tuesta el pan y coloca el aguacate, el pollo y el queso Oaxaca en capas.", "Termina con la cebolla, el chipotle y las hierbas."]}, "carne-asada-torta": {"t": "Torta de Carne Asada", "p": "México · Almuerzo/cena · Torta caliente", "i": "", "ing": ["1 bolillo", "4 oz de carne asada", "1/3 taza de frijoles refritos", "1/3 de aguacate", "1.5 oz de queso", "Jalapeño encurtido", "Lechuga", "1 cucharada de crema de lima"], "st": ["Tuesta el bolillo y úntalo con los frijoles.", "Agrega la carne caliente en rodajas y el queso.", "Termina con aguacate, lechuga, jalapeño y crema de lima."]}, "baja-fish-taco": {"t": "Taco de Pescado Baja", "p": "México/Baja California · Almuerzo/cena · Tacos", "i": "", "ing": ["3 tortillas de maíz", "4 oz de pescado blanco crocante", "1 taza de repollo rallado", "1/4 de aguacate", "1/3 taza de pico de gallo", "2 cucharadas de crema de lima", "Cilantro"], "st": ["Cocina el pescado hasta que esté crocante y se deshaga en láminas.", "Calienta las tortillas.", "Rellena con repollo, pescado, aguacate y pico de gallo; rocía con la crema de lima."]}, "birria-style-chicken-taco": {"t": "Taco de Pollo Estilo Birria", "p": "Inspiración mexicana · Almuerzo/cena · Tacos", "i": "", "ing": ["3 tortillas de maíz", "4 oz de pollo deshebrado braseado en chile", "2 oz de queso Oaxaca", "Cebolla en cubitos", "Cilantro", "Lima", "1/3 taza de consomé ligero para mojar"], "st": ["Calienta el pollo en su caldo de chile.", "Rellena las tortillas con pollo y queso; dóralas en la plancha hasta que estén crocantes.", "Sirve con cebolla, cilantro, lima y el consomé."]}, "brazilian-steak-egg-breakfast-roll": {"t": "Pan Brasileño de Carne y Huevo para el Desayuno", "p": "Inspiración brasileña · Desayuno/almuerzo · Sándwich caliente · Huevo", "i": "", "ing": ["1 pão francês", "4 oz de carne en rodajas", "1 huevo frito", "1.5 oz de mozzarella", "Rodajas de tomate", "1 cucharada de chimichurri"], "st": ["Sella la carne, déjala reposar y córtala.", "Tuesta el pan y derrite el queso sobre la carne.", "Agrega el tomate, el huevo frito y el chimichurri."]}, "the-casta-imperial-burger": {"t": "La Hamburguesa Imperial Casta", "p": "Estados Unidos · Almuerzo/cena · Hamburguesa", "i": "", "ing": ["1 pan brioche", "6 oz de hamburguesa de carne 85/15", "1.5 oz de cheddar estacionado", "Cebolla caramelizada", "Tomate", "Lechuga", "Pepinillos", "1 cucharada de salsa de la casa"], "st": ["Aplasta o sella la carne hasta que esté bien dorada y cocida de forma segura.", "Derrite el cheddar sobre la hamburguesa.", "Tuesta el pan y ármala con la salsa, la lechuga, el tomate, la hamburguesa, la cebolla y los pepinillos."]}, "french-bistro-burger": {"t": "Hamburguesa Francesa de Bistró", "p": "Inspiración francesa · Cena · Hamburguesa", "i": "", "ing": ["1 pan brioche", "6 oz de hamburguesa de carne", "2 oz de Gruyère", "1/3 taza de cebolla caramelizada", "Rúcula", "1 cucharada de alioli de Dijon y pimienta"], "st": ["Sella la hamburguesa y derrite el Gruyère por encima.", "Tuesta el brioche.", "Ármala con el alioli, la rúcula, la hamburguesa y la cebolla."]}, "mediterranean-lamb-burger": {"t": "Hamburguesa Mediterránea de Cordero", "p": "Inspiración griega/mediterránea · Almuerzo/cena · Hamburguesa", "i": "", "ing": ["1 pan brioche o de sésamo", "5 oz de hamburguesa de cordero", "1.5 oz de feta", "Pepino", "Tomate", "Menta", "Rúcula", "2 cucharadas de yogur de limón y hierbas"], "st": ["Sazona y cocina la hamburguesa de cordero.", "Tuesta el pan y úntalo con el yogur.", "Ármala con el cordero, el feta, el pepino, el tomate, la menta y la rúcula."]}, "brazilian-picanha-burger": {"t": "Hamburguesa Brasileña de Picanha", "p": "Inspiración brasileña · Almuerzo/cena · Hamburguesa", "i": "", "ing": ["1 pan brioche", "6 oz de hamburguesa de carne estilo picanha", "2 oz de queijo coalho o mozzarella", "Cebolla a la parrilla", "Vinagreta de tomate", "1 cucharada de chimichurri"], "st": ["Cocina la hamburguesa y asa la cebolla.", "Derrite el queso sobre la hamburguesa.", "Ármala sobre el pan tostado con la vinagreta y el chimichurri."]}, "umami-mushroom-swiss-burger": {"t": "Hamburguesa Umami de Hongos y Suizo", "p": "Estados Unidos · Almuerzo/cena · Hamburguesa", "i": "", "ing": ["1 pan brioche", "6 oz de hamburguesa de carne", "1.5 tazas de hongos", "2 oz de queso suizo", "Cebolla caramelizada", "1 cucharada de alioli umami de Dijon"], "st": ["Dora los hongos hasta que estén bien caramelizados.", "Cocina la hamburguesa y derrite el queso suizo por encima.", "Ármala sobre el pan tostado con el alioli, la cebolla y los hongos."]}, "vietnamese-lemongrass-chicken-banh-mi": {"t": "Bánh Mì Vietnamita de Pollo y Lemongrass", "p": "Vietnam · Almuerzo · Sándwich frío/caliente", "i": "", "ing": ["1 baguette estilo vietnamita", "4 oz de pollo al lemongrass", "1/2 taza de zanahoria y daikon encurtidos", "Bastones de pepino", "Cilantro", "Jalapeño", "1 cucharada de mayonesa de lima"], "st": ["Cocina el pollo marinado al lemongrass y córtalo.", "Calienta la baguette y úntala con la mayonesa de lima.", "Rellena con el pollo, los encurtidos, el pepino, el cilantro y el jalapeño."]}, "japanese-crispy-chicken-katsu-sando": {"t": "Sando Japonés de Pollo Katsu Crocante", "p": "Japón · Almuerzo · Sándwich caliente", "i": "", "ing": ["2 rodajas gruesas de shokupan", "1 milanesa de pollo de 4 oz", "1/2 taza de panko", "1 taza de repollo rallado", "1 cucharada de mayonesa estilo japonés", "1.5 cucharadas de salsa tonkatsu"], "st": ["Empana y cocina el pollo hasta que esté crocante y cocido de forma segura.", "Unta el pan ligeramente con la mayonesa y la salsa.", "Agrega el repollo y la milanesa; cierra, prensa con suavidad y corta."]}, "new-york-reuben": {"t": "Reuben de Nueva York", "p": "Estados Unidos · Almuerzo/cena · Sándwich caliente a la plancha", "i": "", "ing": ["2 rodajas de centeno", "5 oz de corned beef", "2 oz de queso suizo", "1/2 taza de chucrut, escurrido", "1.5 cucharadas de aderezo ruso", "1 cucharadita de manteca"], "st": ["Unta el pan con el aderezo.", "Coloca el corned beef, el queso suizo y el chucrut en capas.", "Unta el exterior con manteca y dóralo en la plancha hasta que esté crocante y derretido."]}, "new-orleans-muffuletta": {"t": "Muffuletta de Nueva Orleans", "p": "Estados Unidos/Nueva Orleans · Almuerzo/cena · Sándwich frío/prensado", "i": "", "ing": ["1 pan de sésamo o pan estilo muffuletta", "2 oz de mortadela", "2 oz de salami", "2 oz de jamón", "2 oz de provolone", "1/3 taza de ensalada de aceitunas"], "st": ["Abre el pan y reparte la ensalada de aceitunas sobre ambos lados.", "Coloca los fiambres y el provolone en capas.", "Cierra, envuelve y prensa 20 minutos antes de cortar."]}, "cuban-mojo-press": {"t": "Press Cubano al Mojo", "p": "Cuba/cubanoamericano · Almuerzo/cena · Sándwich caliente prensado", "i": "", "ing": ["1 pan estilo cubano", "4 oz de cerdo al mojo", "2 oz de jamón", "2 oz de queso suizo", "Rodajas de pepinillo", "1 cucharada de mostaza amarilla", "1 cucharadita de manteca"], "st": ["Unta el pan con la mostaza.", "Coloca el cerdo, el jamón, el queso suizo y los pepinillos en capas.", "Unta el exterior ligeramente con manteca y prensa hasta que esté crocante y derretido."]}}, "groceryEs": {"|4 oz chicken cutlet": "Milanesa de Pollo de 4 Oz", "|4 oz crispy chicken cutlet": "Milanesa de Pollo Crocante de 4 Oz", "|4 oz panko parmesan chicken cutlet": "Milanesa de Pollo con Panko y Parmesano de 4 Oz", "|4 oz thin chicken or pork cutlet": "Milanesa Fina de Pollo o Cerdo de 4 Oz", "oz|85 15 beef patty": "Hamburguesa de Carne 85 15", "|apple": "Manzana", "cup|arugula": "Rúcula", "|arugula": "Rúcula", "|avocado": "Aguacate", "|baguette": "Baguette", "tsp|balsamic glaze": "Glaseado Balsámico", "|basil": "Albahaca", "tbsp|basil aioli": "Alioli de Albahaca", "tbsp|basil hollandaise": "Holandesa de Albahaca", "tbsp|bechamel": "Bechamel", "oz|beef patty": "Hamburguesa de Carne", "cup|black bean": "Frijoles Negros", "oz|black forest ham": "Jamón Selva Negra", "|black pepper": "Pimienta Negra", "|bolillo": "Bolillo", "|bolillo roll": "Pan Bolillo", "|brioche bun": "Pan Brioche", "|brioche or sesame bun": "Pan Brioche o de Sésamo", "oz|burrata": "Burrata", "tsp|butter": "Manteca", "cup|cabbage": "Repollo", "slice|canadian bacon": "Tocino Canadiense", "tsp|caper": "Alcaparras", "tbsp|caper": "Alcaparras", "oz|carne asada": "Carne Asada", "oz|catupiry style creamy cheese": "Queso Cremoso Estilo Catupiry", "oz|cheddar": "Cheddar", "oz|cheese": "Queso", "oz|chicken": "Pollo", "oz|chile braised shredded chicken": "Pollo Deshebrado Braseado en Chile", "|chili flake": "Hojuelas de Chile", "tbsp|chimichurri": "Chimichurri", "tbsp|chipotle lime crema": "Crema de Chipotle y Lima", "|chipotle sauce": "Salsa de Chipotle", "|chive": "Cebollín", "tbsp|chopped chive": "Cebollín Picado", "|chorizo sausage": "Chorizo", "|ciabatta halve": "Mitades de Ciabatta", "|ciabatta roll": "Pan Ciabatta", "|cilantro": "Cilantro", "cup|consomme for dipping": "Consomé para Mojar", "tbsp|corn": "Choclo", "|corn tortilla": "Tortillas de Maíz", "oz|corned beef": "Corned Beef", "|cornichon": "Pepinillos Cornichon", "slice|country sourdough": "Masa Madre Rústica", "|cuban style roll": "Pan Estilo Cubano", "|cucumber": "Pepino", "|cucumber ribbon": "Cintas de Pepino", "|cucumber spear": "Bastones de Pepino", "tsp|cultured butter": "Manteca Cultivada", "tbsp|cultured butter": "Manteca Cultivada", "slice|dark rye": "Centeno Oscuro", "|diced onion": "Cebolla en Cubitos", "tsp|dijon": "Dijon", "tbsp|dijon peppercorn aioli": "Alioli de Dijon y Pimienta", "|dill": "Eneldo", "|egg for breading": "Huevo para Empanar", "|egg": "Huevos", "oz|emmental": "Emmental", "|english muffin": "Muffin Inglés", "|english muffin or rye roll": "Muffin Inglés o Panecillo de Centeno", "|everything seasoning": "Condimento Everything", "tbsp|farmer s cheese or labneh": "Queso de Granja o Labneh", "oz|feta": "Feta", "|fig": "Higos", "|flaky salt": "Sal en Escamas", "|focaccia portion": "Porción de Focaccia", "|focaccia square": "Cuadrado de Focaccia", "oz|fontina": "Fontina", "oz|french style ham": "Jamón Estilo Francés", "tbsp|garlic aioli": "Alioli de Ajo", "|garlic clove": "Diente de Ajo", "oz|goat cheese": "Queso de Cabra", "oz|gorgonzola dolce": "Gorgonzola Dolce", "tbsp|grain mustard": "Mostaza Integral", "tbsp|grated parmesan": "Parmesano Rallado", "oz|gruyere": "Gruyère", "oz|ham": "Jamón", "|hard boiled egg": "Huevos Duros", "cup|heirloom tomato": "Tomates Heirloom", "oz|high quality ham": "Jamón de Alta Calidad", "tbsp|horseradish creme": "Crema de Rábano Picante", "tbsp|house sauce": "Salsa de la Casa", "|jalapeno": "Jalapeño", "oz|jamon serrano": "Jamón Serrano", "tbsp|japanese style mayo": "Mayonesa Estilo Japonés", "oz|lamb patty": "Hamburguesa de Cordero", "|lemon": "Limón", "tbsp|lemon dijon hollandaise": "Holandesa de Limón y Dijon", "tbsp|lemon dill yogurt hollandaise": "Holandesa de Yogur con Limón y Eneldo", "oz|lemon herb chicken": "Pollo al Limón y Hierbas", "tbsp|lemon herb yogurt": "Yogur de Limón y Hierbas", "|lemon zest": "Ralladura de Limón", "|lemon zest and juice": "Ralladura y Jugo de Limón", "oz|lemongrass chicken": "Pollo al Lemongrass", "|lettuce": "Lechuga", "|lime": "Lima", "tbsp|lime crema": "Crema de Lima", "tbsp|lime mayo": "Mayonesa de Lima", "oz|lox": "Lox", "oz|manchego": "Manchego", "tbsp|minced shallot": "Chalote Picado Fino", "|mint": "Menta", "oz|mojo pork": "Cerdo al Mojo", "oz|mortadella": "Mortadela", "oz|mozzarella": "Mozzarella", "cup|mushroom": "Hongos", "tbsp|mustard creme": "Crema de Mostaza", "tbsp|mustard herb sauce": "Salsa de Mostaza y Hierbas", "oz|oaxaca cheese": "Queso Oaxaca", "tsp|olive oil": "Aceite de Oliva", "tbsp|olive oil": "Aceite de Oliva", "cup|olive salad": "Ensalada de Aceitunas", "tbsp|olive": "Aceitunas", "|onion": "Cebolla", "cup|onion": "Cebolla", "tbsp|onion": "Cebollas", "slice|pain de mie or brioche": "Pain de Mie o Brioche", "cup|panko": "Panko", "|pao de queijo style bun or crusty roll": "Panecillo Estilo Pão de Queijo o Pan Crujiente", "|pao france": "Pão Francês", "|pao frances or crusty roll": "Pão Francês o Pan Crujiente", "|papalo or cilantro": "Pápalo o Cilantro", "|parsley": "Perejil", "|parsley or chive": "Perejil o Cebollín", "cup|pepper": "Morrones", "tbsp|pesto": "Pesto", "oz|picanha style beef patty": "Hamburguesa de Carne Estilo Picanha", "|pickle slice": "Rodajas de Pepinillo", "cup|pickled carrot daikon": "Zanahoria y Daikon Encurtidos", "|pickled jalapeno": "Jalapeño Encurtido", "|pickled pepper": "Morrones Encurtidos", "|pickled red onion": "Cebolla Morada Encurtida", "|pickle": "Pepinillos", "tbsp|pico de gallo": "Pico de Gallo", "cup|pico de gallo": "Pico de Gallo", "tbsp|pistachio pesto": "Pesto de Pistacho", "tbsp|pistachio": "Pistachos", "oz|potato": "Papa", "oz|prosciutto": "Prosciutto", "oz|prosciutto di parma": "Prosciutto di Parma", "oz|provolone": "Provolone", "oz|queijo coalho or mozzarella": "Queijo Coalho o Mozzarella", "oz|queijo minas or mozzarella": "Queijo Minas o Mozzarella", "oz|rare roast beef": "Roast Beef al Punto", "cup|refried bean": "Frijoles Refritos", "|roll": "Pan", "oz|rosemary chicken": "Pollo al Romero", "|round roll": "Pan Redondo", "tbsp|russian dressing": "Aderezo Ruso", "slice|rye": "Centeno", "oz|salami": "Salami", "|salmon roe": "Huevas de Salmón", "pinch|salt and white pepper": "Sal y Pimienta Blanca", "cup|sauerkraut": "Chucrut", "slice|seeded rye": "Centeno con Semillas", "|sesame cemita or sturdy roll": "Cemita de Sésamo o Pan Firme", "|sesame roll or muffuletta style bread": "Pan de Sésamo o Pan Estilo Muffuletta", "tbsp|shaved parmesan": "Parmesano en Láminas", "|slice country bread": "Rodaja de Pan Rústico", "|slice dark rye": "Rodaja de Centeno Oscuro", "|slice rye": "Rodaja de Centeno", "oz|sliced picanha": "Picanha en Rodajas", "oz|sliced steak": "Carne en Rodajas", "|slices milk bread": "Rodajas de Pan de Leche", "|slices shokupan": "Rodajas de Shokupan", "oz|smoked salmon": "Salmón Ahumado", "tbsp|sour cream": "Crema Agria", "|sourdough slice": "Rodaja de Masa Madre", "cup|spinach": "Espinaca", "cup|sprouts or arugula": "Brotes o Rúcula", "oz|stracciatella": "Stracciatella", "oz|swiss": "Queso Suizo", "|tomato": "Tomate", "|tomato and cucumber slice": "Rodajas de Tomate y Pepino", "tbsp|tomato onion salsa": "Salsa de Tomate y Cebolla", "cup|tomato onion vinaigrette": "Vinagreta de Tomate y Cebolla", "cup|tomato sauce": "Salsa de Tomate", "|tomato slice": "Rodajas de Tomate", "|tomato vinaigrette": "Vinagreta de Tomate", "cup|tomato": "Tomates", "tbsp|tonkatsu sauce": "Salsa Tonkatsu", "tsp|truffle dijon spread": "Untable de Trufa y Dijon", "|truffle paste or fresh truffle to taste": "Pasta de Trufa o Trufa Fresca a Gusto", "oz|tuna in olive oil": "Atún en Aceite de Oliva", "tbsp|umami dijon aioli": "Alioli Umami de Dijon", "|vietnamese style baguette": "Baguette Estilo Vietnamita", "|watercress": "Berro", "|wedge tortilla espanola": "Porción de Tortilla Española", "oz|white fish": "Pescado Blanco", "tbsp|yellow mustard": "Mostaza Amarilla"}, "uiEn": {"aNote": "A note", "addToMarket": "Add to market", "addedMsg": "Added to the market. Matching groceries are totaled together.", "allRecipes": "All recipes", "alreadyMsg": "These ingredients are already on the market list.", "back": "Back", "backToPlate": "Back to the plate", "basket": "Basket", "bookPageLabel": "The book", "browseCollection": "Browse the collection", "buyBook": "BUY THIS BOOK", "buyNote": "Payment opens as soon as Stripe is connected. Thank you for your patience.", "calUnit": "cal", "checkPrefix": "Check", "checkedWord": "checked", "clearAll": "Clear all", "clearChecked": "Clear checked", "collectionEmpty": "Nothing on the table matches.", "collectionIntro": "Search by name or ingredient. Filter by chapter. Save the plates you want at the table this week.", "collectionKicker": "The collection", "collectionLink": "Collection", "collectionPageLabel": "Recipes", "collectionTitle": "Recipes", "compass": "The balance compass", "contentsPageLabel": "Contents", "cookThis": "Cook this", "copied": "List copied.", "copyFailed": "Copy did not work. Press and hold the list to copy it by hand.", "copyList": "Copy list", "dlContents": "Contents", "dlHtml": "HTML edition", "dlIngredients": "Ingredients", "dlMethod": "Method", "dlNutrition": "Nutrition", "dlPerServing": "per serving", "dlServings": "Servings", "dlTxt": "Text edition", "download": "Download", "downloadBook": "Download the book", "emailList": "Email my list", "emailSubject": "My grocery list from The Divine Table IV", "fewerServings": "Fewer servings", "filterAll": "All", "filterSaved": "Saved", "forward": "Forward", "ingredients": "Ingredients", "lessPrefix": "Less", "marketAllChecked": "Everything is checked.", "marketEmpty": "Your market is empty. Open a sandwich and press Add to market. The same grocery from another plate is added to the amount you already have.", "marketFrom": "from", "marketKicker": "Grocery list", "marketMatching": "Matching items are added together.", "marketPageLabel": "Market", "marketRecipeMany": "recipes", "marketRecipeOne": "recipe", "marketStill": "still to buy.", "marketSummaryMany": "groceries", "marketSummaryOne": "grocery", "marketTitle": "Market", "marketUnits": {}, "menuMarket": "Market", "menuSaved": "Saved", "morePrefix": "More", "moreServings": "More servings", "navBook": "The Book", "navContents": "Contents", "navEffect": "The Casta Effect", "navRecipes": "Recipes", "nextStep": "Next step", "notInBook": "This plate is not in the book.", "nutCal": "Cal", "nutCarbs": "Carbs", "nutFat": "Fat", "nutFiber": "Fiber", "nutProtein": "Protein", "openRecipes": "Open the recipes", "pairsWith": "Pairs beautifully with", "pathDivine": "Divine", "pathElevated": "Elevated", "pathSimple": "Simple", "perServing": "Per sandwich", "plateIt": "Plate it", "previous": "Previous", "proteinWord": "protein", "quantitiesCombined": "quantities combined", "returnCollection": "Return to the collection", "save": "Save", "saveRecipe": "Save recipe", "savedBtn": "Saved", "savedEmpty": "Nothing saved yet. Open a recipe and press the heart.", "savedKicker": "Keep close", "savedPageLabel": "Saved", "savedTitle": "Saved", "searchLabel": "Search recipes", "searchPlaceholder": "Search by name or ingredient", "sendTitle": "Send this list to yourself", "serveTitle": "Serve like a goddess", "stillToBuy": "still to buy", "tabBook": "Book", "tabMarket": "Market", "tabSaved": "Saved", "textList": "Text my list", "threePaths": "Three paths", "unitNames": {"sandwiches": ["sandwich", "sandwiches"]}, "unsaveRecipe": "Unsave recipe", "viewContents": "View contents"}, "uiEs": {"aNote": "Una nota", "addToMarket": "Agregar al mercado", "addedMsg": "Agregado al mercado. Los ingredientes iguales se suman.", "allRecipes": "Todas las recetas", "alreadyMsg": "Estos ingredientes ya están en la lista del mercado.", "back": "Atrás", "backToPlate": "Volver al plato", "basket": "Canasta", "bookPageLabel": "El libro", "browseCollection": "Ver la colección", "buyBook": "COMPRAR ESTE LIBRO", "buyNote": "El pago se abrirá en cuanto Stripe esté conectado. Gracias por tu paciencia.", "calUnit": "cal", "checkPrefix": "Marcar", "checkedWord": "marcados", "clearAll": "Borrar todo", "clearChecked": "Borrar marcados", "collectionEmpty": "Nada en la mesa coincide.", "collectionIntro": "Busca por nombre o ingrediente. Filtra por capítulo. Guarda los platos que quieres en tu mesa esta semana.", "collectionKicker": "La colección", "collectionLink": "Colección", "collectionPageLabel": "Recetas", "collectionTitle": "Recetas", "compass": "La brújula del equilibrio", "contentsPageLabel": "Índice", "cookThis": "A cocinar", "copied": "Lista copiada.", "copyFailed": "No se pudo copiar. Mantén presionada la lista para copiarla a mano.", "copyList": "Copiar la lista", "dlContents": "Índice", "dlHtml": "Edición HTML", "dlIngredients": "Ingredientes", "dlMethod": "Preparación", "dlNutrition": "Nutrición", "dlPerServing": "por porción", "dlServings": "Porciones", "dlTxt": "Edición de texto", "download": "Descargar", "downloadBook": "Descargar el libro", "emailList": "Enviar por correo", "emailSubject": "Mi lista de compras de The Divine Table IV", "fewerServings": "Menos porciones", "filterAll": "Todas", "filterSaved": "Guardados", "forward": "Adelante", "ingredients": "Ingredientes", "lessPrefix": "Menos", "marketAllChecked": "Todo está marcado.", "marketEmpty": "Tu mercado está vacío. Abre un sándwich y toca Agregar al mercado. El mismo ingrediente de otro plato se suma a la cantidad que ya tienes.", "marketFrom": "de", "marketKicker": "Lista de compras", "marketMatching": "Los ingredientes iguales se suman.", "marketPageLabel": "Mercado", "marketRecipeMany": "recetas", "marketRecipeOne": "receta", "marketStill": "quedan por comprar.", "marketSummaryMany": "ingredientes", "marketSummaryOne": "ingrediente", "marketTitle": "Mercado", "marketUnits": {"bunch": ["manojo", "manojos"], "can": ["lata", "latas"], "clove": ["diente", "dientes"], "cup": ["taza", "tazas"], "fillet": ["filete", "filetes"], "g": ["g", "g"], "handful": ["puñado", "puñados"], "head": ["cabeza", "cabezas"], "kg": ["kg", "kg"], "lb": ["libra", "libras"], "ml": ["ml", "ml"], "oz": ["onza", "onzas"], "piece": ["pieza", "piezas"], "pinch": ["pizca", "pizcas"], "slice": ["rodaja", "rodajas"], "sprig": ["ramita", "ramitas"], "stalk": ["tallo", "tallos"], "tbsp": ["cucharada", "cucharadas"], "tsp": ["cucharadita", "cucharaditas"]}, "menuMarket": "Mercado", "menuSaved": "Guardados", "morePrefix": "Más", "moreServings": "Más porciones", "navBook": "El Libro", "navContents": "Índice", "navEffect": "The Casta Effect", "navRecipes": "Recetas", "nextStep": "Siguiente paso", "notInBook": "Este plato no está en el libro.", "nutCal": "Cal", "nutCarbs": "Carbohidratos", "nutFat": "Grasa", "nutFiber": "Fibra", "nutProtein": "Proteína", "openRecipes": "Abrir las recetas", "pairsWith": "Acompaña de maravilla con", "pathDivine": "Divino", "pathElevated": "Elevado", "pathSimple": "Simple", "perServing": "Por sándwich", "plateIt": "A emplatar", "previous": "Anterior", "proteinWord": "de proteína", "quantitiesCombined": "cantidades combinadas", "returnCollection": "Volver a la colección", "save": "Guardar", "saveRecipe": "Guardar receta", "savedBtn": "Guardado", "savedEmpty": "Aún no has guardado nada. Abre una receta y toca el corazón.", "savedKicker": "Tenlos cerca", "savedPageLabel": "Guardados", "savedTitle": "Guardados", "searchLabel": "Buscar recetas", "searchPlaceholder": "Busca por nombre o ingrediente", "sendTitle": "Envíate esta lista", "serveTitle": "Sirve como una diosa", "stillToBuy": "por comprar", "tabBook": "Libro", "tabMarket": "Mercado", "tabSaved": "Guardados", "textList": "Enviar por mensaje", "threePaths": "Tres caminos", "unitNames": {"sandwiches": ["sándwich", "sándwiches"]}, "unsaveRecipe": "Quitar de guardados", "viewContents": "Ver el índice"}};
+var Z={"½":1/2,"⅓":1/3,"⅔":2/3,"¼":1/4,"¾":3/4,"⅛":1/8,"⅜":3/8,"⅝":5/8,"⅞":7/8},Ge=[[1/8,`⅛`],[1/4,`¼`],[1/3,`⅓`],[3/8,`⅜`],[1/2,`½`],[5/8,`⅝`],[2/3,`⅔`],[3/4,`¾`],[7/8,`⅞`]],Ke=String.raw`(?:\d+[½⅓⅔¼¾⅛]|\d+\s+\d+/\d+|\d+/\d+|[½⅓⅔¼¾⅛]|\d+(?:\.\d+)?)`,qe=RegExp(`^(${Ke})(?:\\s*[–-]\\s*(${Ke}))?(.*)$`),Je=new Set(`toasted.sliced.chopped.minced.diced.peeled.seeded.drained.softened.melted.halved.quartered.grated.shaved.zested.juiced.beaten.whisked.pressed.smashed.rinsed.crumbled.torn.optional.warmed.divided.garnish.thinly.roughly.squeezed.dry.patted.room.temperature.taste.softly.lightly.plus.more.for.serving.cut.into.strips.pieces.ribbon.ribboned.scrambled.poached.fried.roasted.grilled.sauteed.braised.shredded.crispy.caramelized.boiled.jammy.melted.toasted`.split(`.`)),Ye=new Set(`split.thick.large.small.thin.ripe.generous.crusty.fresh.baby.mixed.whole.light.aged.extra.plain.soft.softly.poached.scrambled.fried.boiled.hard-boiled.jammy.roasted.grilled.toasted.sauteed.sautéed.braised.shredded.crispy.caramelized.warm.cold.high-quality.optional`.split(`.`)),Xe=new Set([`asparagus`,`hummus`,`swiss`,`citrus`,`molasses`,`couscous`,`oats`,`greens`]),Ze={tablespoon:`tbsp`,tablespoons:`tbsp`,tbsp:`tbsp`,teaspoon:`tsp`,teaspoons:`tsp`,tsp:`tsp`,cup:`cup`,cups:`cup`,ounce:`oz`,ounces:`oz`,oz:`oz`,pound:`lb`,pounds:`lb`,lb:`lb`,lbs:`lb`,gram:`g`,grams:`g`,g:`g`,kg:`kg`,ml:`ml`,slice:`slice`,slices:`slice`,clove:`clove`,cloves:`clove`,can:`can`,cans:`can`,bunch:`bunch`,bunches:`bunch`,sprig:`sprig`,sprigs:`sprig`,piece:`piece`,pieces:`piece`,head:`head`,heads:`head`,stalk:`stalk`,stalks:`stalk`,fillet:`fillet`,fillets:`fillet`,pinch:`pinch`,pinches:`pinch`,handful:`handful`,handfuls:`handful`},Qe=RegExp(`^(${Object.keys(Ze).sort((e,t)=>t.length-e.length).join(`|`)})\\b\\.?\\s*`,`i`),$e=new Set([`tbsp`,`tsp`,`oz`,`g`,`kg`,`ml`,`lb`]),et={slice:`slices`,cup:`cups`,clove:`cloves`,can:`cans`,bunch:`bunches`,sprig:`sprigs`,piece:`pieces`,head:`heads`,stalk:`stalks`,fillet:`fillets`,pinch:`pinches`,handful:`handfuls`};function Q(e){let t=e.match(/^(\d+)([½⅓⅔¼¾⅛])$/);if(t)return Number(t[1])+(Z[t[2]]??0);if(e in Z)return Z[e]??0;let n=e.match(/^(\d+)\s+(\d+)\/(\d+)$/);if(n)return Number(n[1])+Number(n[2])/Number(n[3]);let r=e.match(/^(\d+)\/(\d+)$/);return r?Number(r[1])/Number(r[2]):Number(e)}function tt(e){if(!Number.isFinite(e)||e<=0)return`0`;let t=Math.floor(e+1e-8),n=e-t,r={d:1,s:``};for(let[e,t]of Ge){let i=Math.abs(n-e);i<r.d&&(r={d:i,s:t})}return r.d<.045&&r.s?t?`${t}${r.s}`:r.s:Math.abs(e-Math.round(e))<.06?String(Math.round(e)):String(Math.round(e*10)/10)}function nt(e,t){if(!Number.isFinite(t)||Math.abs(t-1)<.001)return e;let n=e.match(qe);if(!n?.[1])return e;let r=tt(Q(n[1])*t),i=n[3]??``;if(n[2]){let a=tt(Q(n[2])*t);return`${r}${e.includes(`–`)?`–`:`-`}${a}${i}`}return`${r}${i}`}function rt(e){let t=e.trim().match(qe);if(!t?.[1])return{qty:null,rest:e.trim()};let n=Q(t[1]),r=(t[3]??``).replace(/^\s+/,``);return t[2]?{qty:Math.max(n,Q(t[2])),rest:r}:{qty:n,rest:r}}function it(e){return e.normalize(`NFD`).replace(/\p{M}/gu,``).toLowerCase().replace(/&/g,` and `).replace(/[^a-z0-9\s]/g,` `).replace(/\s+/g,` `).trim()}function at(e){let t=e.split(` `).filter(Boolean);if(!t.length)return e;let n=t[t.length-1];if(Xe.has(n))return t.join(` `);let r=n;return r.endsWith(`oes`)?r=r.slice(0,-2):r.endsWith(`ies`)&&r.length>4?r=`${r.slice(0,-3)}y`:r.endsWith(`s`)&&!r.endsWith(`ss`)&&r.length>3&&(r=r.slice(0,-1)),t[t.length-1]=r,t.join(` `)}function ot(e){let t=e.split(` `).filter(Boolean);for(;t.length>1&&Ye.has(t[0]);)t.shift();return t.join(` `)}function st(e){let t=it(e).split(` `).filter(Boolean);return!t.length||t.every(e=>Je.has(e))}function ct(e){let t=e.match(Qe);return!t?.[1]||t[0]==null?{unit:``,name:e.trim()}:{unit:Ze[t[1].toLowerCase()]??t[1].toLowerCase(),name:e.slice(t[0].length).trim()}}function lt(e){return e.replace(/\b([a-z])/g,e=>e.toUpperCase())}function ut(e){let t=e.split(`,`).map(e=>e.trim()).filter(Boolean),n=[];return t.forEach((e,t)=>{if(st(e))return;let r=t===0||/^\d|[½⅓⅔¼¾⅛]/.test(e)?rt(e):{qty:null,rest:e},{unit:i,name:a}=ct(r.rest),o=ot(it(a)),s=at(o);s&&!st(s)&&n.push({key:`${i}|${s}`,name:lt(o),unit:i,qty:r.qty})}),n}function $(e){return Math.round(e*1e3)/1e3}function dt(e){let t=e.parts.map(e=>e.qty).filter(e=>e!=null),n=t.length?t.reduce((e,t)=>e+t,0):null;return n==null?e.extra>0?e.extra:null:$(n+e.extra)}function ft(e,t){return e.flatMap(e=>e.parts.filter(e=>e.slug===t).map(t=>`${e.key}:${t.qty??``}`)).sort().join(`|`)}function pt(e,t,n,r,i=Date.now()){let a=new Map;for(let e of r)for(let t of ut(e)){let e=a.get(t.key);if(!e){a.set(t.key,{...t});continue}e.qty!=null&&t.qty!=null?e.qty=$(e.qty+t.qty):e.qty??=t.qty}let o=ft(e,t),s=e.map(e=>({...e,extra:e.extra??0,parts:(e.parts??[]).filter(e=>e.slug!==t)})).filter(e=>e.parts.length>0||e.extra>0);for(let e of a.values()){let r=s.find(t=>t.key===e.key),a={slug:t,title:n,qty:e.qty};if(r){r.parts.push(a),r.checked=!1;continue}s.push({id:`${e.key}-${i}-${s.length}`,key:e.key,name:e.name,unit:e.unit,checked:!1,extra:0,parts:[a]})}return s.sort((e,t)=>e.name.localeCompare(t.name)),{basket:s,added:o===ft(s,t)?0:a.size}}function mt(e,t){return e?$e.has(e)?e:t>1&&et[e]?et[e]:e:``}function ht(e){let t=dt(e);if(t==null)return e.name;let n=tt(t),r=mt(e.unit,t);return r?`${n} ${r} ${e.name}`:`${n} ${e.name}`}function gt(e,t){let n=e.unit===`tsp`||e.unit===`tbsp`||e.unit===`cup`?.5:1,r=e.parts.map(e=>e.qty).filter(e=>e!=null),i=r.length?r.reduce((e,t)=>e+t,0):0,a=dt(e)??i,o=Math.max(n,$((a||n)+t*n));return{...e,extra:$(o-i),checked:!1}}
+/* ================= App ================= */
+var lang = "en";
+var savedSlugs = [];
+var basket = [];
+var menuOpen = false;
+var route = { name: "home", slug: null };
+var collState = { q: "", chapter: null, savedOnly: false };
+var recipeView = { slug: null, servings: 0, msg: "" };
+var cookView = { slug: null, step: 0 };
+
+function esc(s){ return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+function qs(sel){ return document.querySelector(sel); }
+function UI(){ return lang==="es" ? DATA.uiEs : DATA.uiEn; }
+function SITE(){ return lang==="es" ? DATA.siteEs : DATA.siteEn; }
+function CHAPS(){ return lang==="es" ? DATA.chEs : DATA.chEn; }
+function pad2(n){ return String(n).padStart(2,"0"); }
+function recipeEn(slug){ for (var i=0;i<DATA.recipes.length;i++) if (DATA.recipes[i].slug===slug) return DATA.recipes[i]; return null; }
+function R(slug){
+  var r = recipeEn(slug); if (!r) return null;
+  if (lang==="en") return r;
+  var t = DATA.recipesEs[slug] || {};
+  return { n:r.n, slug:r.slug, chapter:r.chapter, servings:r.servings, unit:r.unit, nutrition:r.nutrition, image:r.image,
+    title: t.t||r.title, purpose: t.p||r.purpose, intro: t.i||"", ingredients: t.ing||r.ingredients, steps: t.st||r.steps,
+    pairing:"", compass:"", paths:{simple:"",elevated:"",divine:""} };
+}
+function chapterOf(id){ var cs=CHAPS(); for (var i=0;i<cs.length;i++) if (cs[i].id===id) return cs[i]; return null; }
+function unitWord(r, count){ var pair = UI().unitNames[r.unit] || [r.unit, r.unit+"s"]; return count===1 ? pair[0] : pair[1]; }
+function isSaved(slug){ return savedSlugs.indexOf(slug)>=0; }
+function marketOpenCount(){ var n=0; for (var i=0;i<basket.length;i++) if(!basket[i].checked) n++; return n; }
+
+var ICON_HEART = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>';
+var ICON_HEART_SM = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>';
+var ICON_BAG = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>';
+var ICON_BOOK = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>';
+var ICON_MENU = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" style="width:24px;height:24px"><path d="M4 12h16"/><path d="M4 18h16"/><path d="M4 6h16"/></svg>';
+var ICON_X = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" style="width:24px;height:24px"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>';
+var ICON_DL = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>';
+function arrowLeft(sz){ return '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" style="width:'+sz+'px;height:'+sz+'px"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>'; }
+function arrowRight(sz){ return '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" style="width:'+sz+'px;height:'+sz+'px"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>'; }
+var ICON_MINUS = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" style="width:16px;height:16px"><path d="M5 12h14"/></svg>';
+var ICON_PLUS = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" style="width:16px;height:16px"><path d="M5 12h14"/><path d="M12 5v14"/></svg>';
+
+function go(path){ if (("#"+path) === location.hash) { render(); } else { location.hash = "#"+path; } }
+function parseRoute(){
+  var h = location.hash.replace(/^#/,"") || "/";
+  var m;
+  if (h==="/") return {name:"home"};
+  if (h==="/contents") return {name:"contents"};
+  if (h==="/collection") return {name:"collection"};
+  if (h==="/saved") return {name:"saved"};
+  if (h==="/market") return {name:"market"};
+  if (h==="/the-casta-effect") return {name:"effect"};
+  if (h==="/note") return {name:"note"};
+  m = h.match(/^\/recipes\/([a-z0-9-]+)$/); if (m) return {name:"recipe", slug:m[1]};
+  m = h.match(/^\/cook\/([a-z0-9-]+)$/); if (m) return {name:"cook", slug:m[1]};
+  return {name:"home"};
+}
+function currentPath(){
+  switch(route.name){
+    case "home": return "/";
+    case "contents": return "/contents";
+    case "collection": return "/collection";
+    case "saved": return "/saved";
+    case "market": return "/market";
+    case "effect": return "/the-casta-effect";
+    case "note": return "/note";
+    case "recipe": return "/recipes/"+route.slug;
+    case "cook": return "/recipes/"+route.slug;
+  }
+  return "/";
+}
+function PAGES(){
+  var ui=UI(), s=SITE(), list=[
+    {href:"/", label:ui.bookPageLabel, image:s.pageImages.book},
+    {href:"/contents", label:ui.contentsPageLabel, image:s.pageImages.contents},
+    {href:"/collection", label:ui.collectionPageLabel, image:s.pageImages.recipes}
+  ];
+  for (var i=0;i<DATA.recipes.length;i++){ var r=R(DATA.recipes[i].slug); list.push({href:"/recipes/"+r.slug, label:r.title, image:r.image}); }
+  list.push({href:"/saved", label:ui.savedPageLabel, image:s.pageImages.saved});
+  list.push({href:"/market", label:ui.marketPageLabel, image:s.pageImages.market});
+  list.push({href:"/the-casta-effect", label:ui.navEffect, image:s.pageImages.effect});
+  list.push({href:"/note", label:ui.aNote, image:s.pageImages.note});
+  return list;
+}
+function backForward(){
+  var pages=PAGES(), path=currentPath(), idx=-1;
+  for (var i=0;i<pages.length;i++) if (pages[i].href===path) { idx=i; break; }
+  return { back: idx>0?pages[idx-1]:null, forward: (idx>=0 && idx<pages.length-1)?pages[idx+1]:null };
+}
+function navActive(to){
+  var p=currentPath();
+  if (to==="/") return p==="/";
+  if (to==="/collection") return p==="/collection" || p.indexOf("/recipes")===0;
+  return p===to || p.indexOf(to+"/")===0;
+}
+function badgeHtml(n){ return n>0 ? '<span class="badge">'+(n>99?"99":n)+'</span>' : ''; }
+
+function renderShell(){
+  var ui=UI(), s=SITE(), bf=backForward(), mc=marketOpenCount(), sc=savedSlugs.length;
+  var navItems=[["/",ui.navBook],["/contents",ui.navContents],["/collection",ui.navRecipes],["/the-casta-effect",ui.navEffect]];
+  var navHtml = navItems.map(function(it){
+    return '<a href="#'+it[0]+'" class="'+(navActive(it[0])?"on":"")+'">'+esc(it[1])+'</a>';
+  }).join("");
+  var arrowBar =
+    (bf.back ? '<a class="nav-arrow live" href="#'+bf.back.href+'" aria-label="'+esc(ui.back)+'">'+arrowLeft(24)+'<span class="na-label">'+esc(ui.back)+'</span></a>'
+             : '<span class="nav-arrow">'+arrowLeft(24)+'<span class="na-label">'+esc(ui.back)+'</span></span>') +
+    (bf.forward ? '<a class="nav-arrow live" href="#'+bf.forward.href+'" aria-label="'+esc(ui.forward)+'"><span class="na-label">'+esc(ui.forward)+'</span>'+arrowRight(24)+'</a>'
+             : '<span class="nav-arrow"><span class="na-label">'+esc(ui.forward)+'</span>'+arrowRight(24)+'</span>');
+  var pill = '<div class="lang-pill" role="group" aria-label="Language / Idioma">' +
+    '<button type="button" class="'+(lang==="en"?"on":"")+'" onclick="setLang(\'en\')" aria-pressed="'+(lang==="en")+'">EN</button>' +
+    '<button type="button" class="'+(lang==="es"?"on":"")+'" onclick="setLang(\'es\')" aria-pressed="'+(lang==="es")+'">ES</button></div>';
+  var header =
+  '<header class="topbar"><div class="topbar-in">' +
+    '<a class="brand" href="#/"><span class="b-series">'+esc(s.series)+'</span><span class="b-title">'+esc(s.title)+'</span></a>' +
+    '<nav class="mainnav">'+navHtml+'</nav>' +
+    '<div class="head-icons">' +
+      '<a href="#/saved" aria-label="'+esc(ui.savedPageLabel)+'"><span class="badge-wrap">'+ICON_HEART+badgeHtml(sc)+'</span></a>' +
+      '<a href="#/market" aria-label="'+esc(ui.marketPageLabel)+'"><span class="badge-wrap">'+ICON_BAG+badgeHtml(mc)+'</span></a>' +
+    '</div>' + pill +
+    '<button type="button" class="dl-pill" onclick="openDownloads()" aria-label="'+esc(ui.downloadBook)+'">'+ICON_DL+esc(ui.download)+'</button>' +
+    '<button type="button" class="menu-btn" aria-label="'+(menuOpen?"Close menu":"Open menu")+'" aria-expanded="'+menuOpen+'" onclick="toggleMenu()">'+(menuOpen?ICON_X:ICON_MENU)+'</button>' +
+  '</div><div class="subbar"><div class="subbar-in">'+arrowBar+'</div></div></header>';
+  var menu = "";
+  if (menuOpen){
+    menu = '<div class="mobile-menu"><nav>' +
+      navItems.map(function(it){ return '<a class="mm-link" href="#'+it[0]+'" onclick="closeMenu()">'+esc(it[1])+'</a>'; }).join("") +
+      '<a class="mm-link" href="#/saved" onclick="closeMenu()">'+esc(ui.menuSaved)+'</a>' +
+      '<a class="mm-link" href="#/market" onclick="closeMenu()">'+esc(ui.menuMarket)+(mc>0?' · '+mc:'')+'</a>' +
+      '<button type="button" class="mm-dl" onclick="closeMenu();openDownloads()">'+ICON_DL+esc(ui.downloadBook)+'</button>' +
+    '</nav></div>';
+  }
+  qs("#shell").innerHTML = header + menu;
+  var footCell = function(page, dir){
+    if (!page) return '<div class="foot-cell"></div>';
+    var fwd = dir==="forward";
+    var txt = '<span class="foot-txt"><span class="foot-dir">'+(fwd?"":arrowLeft(14))+esc(fwd?ui.forward:ui.back)+(fwd?arrowRight(14):"")+'</span><span class="foot-name">'+esc(page.label)+'</span></span>';
+    var img = '<img class="foot-img" src="'+esc(page.image)+'" alt="" loading="lazy" />';
+    return '<div class="foot-cell"><a class="foot-link'+(fwd?" fwd":"")+'" href="#'+page.href+'" aria-label="'+esc(fwd?ui.forward:ui.back)+'">'+(fwd?txt+img:img+txt)+'</a></div>';
+  };
+  var footer = '<footer class="bookfoot"><div class="foot-grid">'+footCell(bf.back,"back")+footCell(bf.forward,"forward")+'</div>' +
+    '<a class="site-link" href="'+esc(s.siteUrl)+'" target="_blank" rel="noopener">'+esc(s.siteUrl)+'</a></footer>';
+  var tab = function(href, icon, label, on, badge){
+    return '<a href="#'+href+'" class="'+(on?"on":"")+'" '+(on?'aria-current="page"':"")+'><span class="badge-wrap">'+icon+badge+'</span><span class="t-label">'+esc(label)+'</span></a>';
+  };
+  var tabs = '<nav class="tabbar"><div class="tabbar-in">' +
+    tab("/", ICON_BOOK, ui.tabBook, route.name==="home", "") +
+    tab("/saved", ICON_HEART, ui.tabSaved, route.name==="saved", badgeHtml(sc)) +
+    tab("/market", ICON_BAG, ui.tabMarket, route.name==="market", badgeHtml(mc)) +
+  '</div></nav>';
+  qs("#below").innerHTML = footer + tabs;
+}
+
+function purposePills(p){
+  var parts = String(p||"").split("·").map(function(x){return x.trim();}).filter(Boolean);
+  if (!parts.length) return "";
+  return '<ul class="pills">'+parts.map(function(x){ return '<li class="pill-gold">'+esc(x)+'</li>'; }).join("")+'</ul>';
+}
+function cardMeta(r){
+  var u=UI();
+  if (r.nutrition && r.nutrition.cal>0) return r.nutrition.cal+" "+u.calUnit+" · "+r.nutrition.protein+"g "+u.proteinWord+" · "+r.servings+" "+unitWord(r, r.servings);
+  return r.servings+" "+unitWord(r, r.servings);
+}
+function cardHtml(r){
+  var saved = isSaved(r.slug);
+  return '<article class="card">' +
+    '<a href="#/recipes/'+r.slug+'"><div class="thumb"><img src="'+esc(r.image)+'" alt="'+esc(r.title)+'" loading="lazy" /><span class="pill-gold num">'+pad2(r.n)+'</span></div></a>' +
+    '<button type="button" class="heart'+(saved?" saved":"")+'" aria-label="'+esc(saved?UI().unsaveRecipe:UI().saveRecipe)+'" onclick="toggleSave(\''+r.slug+'\')">'+ICON_HEART_SM+'</button>' +
+    '<div class="card-body">'+purposePills(r.purpose)+'<h3><a href="#/recipes/'+r.slug+'">'+esc(r.title)+'</a></h3>' +
+    '<p class="card-meta">'+esc(cardMeta(r))+'</p></div></article>';
+}
+
+/* ---------- Pages ---------- */
+function pageHome(){
+  var ui=UI(), s=SITE();
+  var first = DATA.recipes.slice(0,6).map(function(x){ return cardHtml(R(x.slug)); }).join("");
+  return '' +
+  '<section class="hero"><img class="bg" src="'+esc(s.coverImage)+'" alt="" /><div class="shade"></div>' +
+    '<div class="hero-in"><div class="hero-card">' +
+      '<p class="kicker" style="color:var(--gold-soft)">'+esc(s.series)+'</p>' +
+      '<h1>'+esc(s.titleLines[0])+'<br/>'+esc(s.titleLines[1])+'</h1>' +
+      '<div class="gold-rule"></div>' +
+      '<p class="hero-sub">'+esc(s.subtitle)+'</p>' +
+      '<p class="hero-byline">'+esc(s.byline)+'</p>' +
+    '</div></div></section>' +
+  '<section class="philo"><div class="philo-grid">' +
+    '<div class="philo-img"><img src="'+esc(s.introImage)+'" alt="'+esc(s.introAlt)+'" loading="lazy" /></div>' +
+    '<div class="philo-txt"><p class="kicker">'+esc(s.pathKicker)+'</p><h2>'+esc(s.pathHeadline)+'</h2><div class="gold-rule"></div>' +
+    '<p class="philo-body">'+esc(s.pathBody)+'</p><p class="philo-sign">'+esc(s.pathSignoff)+'</p></div>' +
+  '</div></section>' +
+  '<section style="margin:0 auto;max-width:72rem;padding:5rem 1rem">' +
+    '<div class="sec-head"><div><p class="kicker">'+esc(s.collectionKicker)+'</p><h2>'+esc(s.collectionTitle)+'</h2></div>' +
+    '<a class="btn-outline-dark" href="#/contents">'+esc(ui.viewContents)+'</a></div>' +
+    '<div class="cards" style="margin-top:2.5rem">'+first+'</div>' +
+  '</section>' +
+  '<section class="closing" style="background-image:url('+esc(s.marbleImage)+')">' +
+    '<div class="row"><span class="rule"></span><p class="std">'+esc(s.livingStandard)+'</p><span class="rule"></span></div>' +
+    '<p class="mark">'+esc(s.effectMark)+'</p>' +
+    '<blockquote>&ldquo;'+esc(s.quote)+'&rdquo;</blockquote>' +
+    '<p class="close-lines">'+esc(s.closeLines[0])+'<br/>'+esc(s.closeLines[1])+'</p>' +
+  '</section>';
+}
+function pageContents(){
+  var ui=UI(), s=SITE();
+  var secs = CHAPS().map(function(ch){
+    var items = DATA.recipes.filter(function(r){ return r.chapter===ch.id; }).map(function(r0){
+      var r=R(r0.slug);
+      return '<li><a href="#/recipes/'+r.slug+'"><span class="cn">'+pad2(r.n)+'</span><span class="ct">'+esc(r.title)+'</span></a></li>';
+    }).join("");
+    return '<section style="margin-top:3rem"><div class="chap-head"><h2>'+esc(ch.name)+'</h2><span>'+esc(ch.range)+'</span></div><ol class="contents-list">'+items+'</ol></section>';
+  }).join("");
+  return '<div class="wrap-3xl"><p class="kicker">'+esc(s.contentsKicker)+'</p>' +
+    '<h1 class="page-title">'+esc(s.contentsTitle)+'</h1><div class="gold-rule" style="margin-top:1.25rem"></div>' +
+    '<p style="margin-top:1.5rem;max-width:36rem;line-height:1.7">'+esc(s.contentsIntro)+'</p>' +
+    '<div style="margin-top:1rem">'+secs+'</div>' +
+    '<figure class="contents-fig"><img src="'+esc(s.noteImage)+'" alt="'+esc(s.contentsNoteAlt)+'" loading="lazy" /></figure></div>';
+}
+function collGridHtml(){
+  var q = collState.q.trim().toLowerCase();
+  var list = DATA.recipes.filter(function(r0){
+    var r = R(r0.slug);
+    if (collState.chapter && r.chapter!==collState.chapter) return false;
+    if (collState.savedOnly && !isSaved(r.slug)) return false;
+    if (!q) return true;
+    var en = recipeEn(r.slug);
+    var hay = [r.title, r.purpose, r.intro, en.title, en.purpose].concat(r.ingredients).concat(en.ingredients).join(" ").toLowerCase();
+    return hay.indexOf(q)>=0;
+  });
+  if (!list.length) return '<p class="collection-empty">'+esc(UI().collectionEmpty)+'</p>';
+  return '<div class="cards" style="margin-top:2.5rem">'+list.map(function(r0){ return cardHtml(R(r0.slug)); }).join("")+'</div>';
+}
+function pageCollection(){
+  var ui=UI();
+  var chips = '<button type="button" class="chip-btn'+(!collState.chapter?" on":"")+'" onclick="setChapter(null)">'+esc(ui.filterAll)+' '+DATA.recipes.length+'</button>' +
+    CHAPS().map(function(ch){ return '<button type="button" class="chip-btn'+(collState.chapter===ch.id?" on":"")+'" onclick="setChapter(\''+ch.id+'\')">'+esc(ch.name)+'</button>'; }).join("") +
+    '<button type="button" class="chip-btn'+(collState.savedOnly?" on":"")+'" onclick="toggleSavedFilter()">'+esc(ui.filterSaved)+'</button>';
+  return '<div class="wrap-6xl"><p class="kicker">'+esc(ui.collectionKicker)+'</p>' +
+    '<h1 class="page-title">'+esc(ui.collectionTitle)+'</h1>' +
+    '<p style="margin-top:.75rem;max-width:36rem;color:var(--muted);line-height:1.6">'+esc(ui.collectionIntro)+'</p>' +
+    '<div style="margin-top:2rem"><label><span class="sr-only">'+esc(ui.searchLabel)+'</span>' +
+    '<input id="collSearch" class="search-input" type="text" value="'+esc(collState.q)+'" placeholder="'+esc(ui.searchPlaceholder)+'" oninput="onSearch(this.value)" /></label>' +
+    '<div class="filter-row">'+chips+'</div></div>' +
+    '<div id="collGrid">'+collGridHtml()+'</div></div>';
+}
+function pageRecipe(slug){
+  var ui=UI(), s=SITE(), r=R(slug);
+  if (!r) return '<div class="wrap-3xl" style="padding-top:5rem;padding-bottom:5rem"><h1 style="font-family:var(--font-display);font-size:2.25rem">'+esc(ui.notInBook)+'</h1><a href="#/collection" style="display:inline-flex;min-height:44px;align-items:center;margin-top:1.5rem;color:var(--gold)">'+esc(ui.returnCollection)+'</a></div>';
+  if (recipeView.slug!==slug){ recipeView={slug:slug, servings:r.servings, msg:""}; }
+  var servings = recipeView.servings;
+  var factor = servings / r.servings;
+  var en = recipeEn(slug);
+  var ingLines = (lang==="es" ? r.ingredients : en.ingredients).map(function(line){ return nt(line, factor); });
+  var saved = isSaved(slug);
+  var nut = "";
+  if (r.nutrition && r.nutrition.cal>0){
+    var rows = [[ui.nutCal, r.nutrition.cal],[ui.nutProtein, r.nutrition.protein+"g"],[ui.nutCarbs, r.nutrition.carbs+"g"],[ui.nutFat, r.nutrition.fat+"g"],[ui.nutFiber, r.nutrition.fiber+"g"]];
+    nut = '<div class="nutrition"><p style="font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)">'+esc(s.series)+'</p><dl>' +
+      rows.map(function(x){ return '<div><dt>'+esc(x[0])+'</dt><dd>'+esc(x[1])+'</dd></div>'; }).join("") +
+      '</dl><p class="per">'+esc(ui.perServing)+'</p></div>';
+  }
+  var extra = "";
+  var enExtra = en.pairing || en.compass || (en.paths && en.paths.simple);
+  if (enExtra){
+    var blocks = "";
+    if (en.pairing) blocks += '<div><h2>'+esc(ui.pairsWith)+'</h2><p>'+esc(en.pairing)+'</p></div>';
+    if (en.compass) blocks += '<div><h2>'+esc(ui.compass)+'</h2><p>'+esc(en.compass)+'</p></div>';
+    if (en.paths && en.paths.simple) blocks += '<div><h2>'+esc(ui.threePaths)+'</h2><dl style="margin-top:.75rem;display:flex;flex-direction:column;gap:.75rem">' +
+      [[ui.pathSimple,en.paths.simple],[ui.pathElevated,en.paths.elevated],[ui.pathDivine,en.paths.divine]].map(function(x){ return '<div><dt>'+esc(x[0])+'</dt><dd>'+esc(x[1])+'</dd></div>'; }).join("")+'</dl></div>';
+    extra = '<div class="extra-box">'+blocks+'</div>';
+  }
+  return '<article>' +
+    '<div class="recipe-hero"><div class="frame"><img src="'+esc(r.image)+'" alt="'+esc(r.title)+'" /></div></div>' +
+    '<div class="recipe-body">' +
+      '<p class="kicker">'+pad2(r.n)+' · '+esc((chapterOf(r.chapter)||{}).name||"")+'</p>' +
+      '<h1>'+esc(r.title)+'</h1>' +
+      '<div style="margin-top:1rem">'+purposePills(r.purpose)+'</div>' +
+      (r.intro ? '<p class="recipe-intro">'+esc(r.intro)+'</p>' : '') +
+      '<div class="recipe-actions">' +
+        '<a class="pill-gold" href="#/cook/'+r.slug+'">'+esc(ui.cookThis)+'</a>' +
+        '<button type="button" class="pill-gold" onclick="addToMarketFromRecipe()">'+esc(ui.addToMarket)+'</button>' +
+        '<button type="button" class="pill-gold" onclick="toggleSave(\''+r.slug+'\')">'+esc(saved?ui.savedBtn:ui.save)+'</button>' +
+      '</div>' +
+      (recipeView.msg ? '<p class="added-msg" role="status">'+esc(recipeView.msg)+'</p>' : '') +
+      '<div class="ing-head"><h2>'+esc(ui.ingredients)+'</h2>' +
+        '<div class="stepper"><button type="button" aria-label="'+esc(ui.fewerServings)+'" onclick="bumpServings(-1)">&minus;</button>' +
+        '<span class="sv">'+servings+' '+esc(unitWord(r, servings))+'</span>' +
+        '<button type="button" aria-label="'+esc(ui.moreServings)+'" onclick="bumpServings(1)">+</button></div></div>' +
+      '<ul class="ing-list">'+ingLines.map(function(line){ return '<li>'+esc(line)+'</li>'; }).join("")+'</ul>' +
+      '<ol class="steps-list">'+r.steps.map(function(st,i){ return '<li><span class="sn">'+pad2(i+1)+'</span><p>'+esc(st)+'</p></li>'; }).join("")+'</ol>' +
+      nut + extra +
+      '<div class="serve-box"><h2>'+esc(ui.serveTitle)+'</h2><p>'+esc(SITE().serveNote)+'</p></div>' +
+    '</div></article>';
+}
+function pageCook(slug){
+  var ui=UI(), r=R(slug);
+  if (!r) return '<div class="wrap-3xl" style="padding-top:5rem;padding-bottom:5rem"><p style="font-family:var(--font-display);font-size:1.875rem">'+esc(ui.notInBook)+'</p><a href="#/collection" style="display:inline-flex;min-height:44px;align-items:center;margin-top:1rem;color:var(--gold)">'+esc(ui.collectionLink)+'</a></div>';
+  if (cookView.slug!==slug){ cookView={slug:slug, step:0}; }
+  var step = Math.min(cookView.step, r.steps.length-1);
+  var last = step>=r.steps.length-1;
+  return '<div class="cook"><header>' +
+    '<a class="back-link" href="#/recipes/'+r.slug+'">'+esc(ui.backToPlate)+'</a>' +
+    '<p class="count">'+pad2(step+1)+' / '+pad2(r.steps.length)+'</p></header>' +
+    '<div class="frame"><img src="'+esc(r.image)+'" alt="'+esc(r.title)+'" /></div>' +
+    '<div class="inner"><div><p class="ct-title">'+esc(r.title)+'</p>' +
+    '<p class="ct-step">'+esc(r.steps[step])+'</p>' +
+    '<div class="ct-actions">' +
+      '<button type="button" class="pill-gold" '+(step===0?"disabled":"")+' onclick="cookStep(-1)">'+esc(ui.previous)+'</button>' +
+      (last ? '<a class="pill-gold" href="#/recipes/'+r.slug+'">'+esc(ui.plateIt)+'</a>'
+            : '<button type="button" class="pill-gold" onclick="cookStep(1)">'+esc(ui.nextStep)+'</button>') +
+    '</div></div></div></div>';
+}
+function pageSaved(){
+  var ui=UI();
+  var list = DATA.recipes.filter(function(r){ return isSaved(r.slug); });
+  return '<div class="wrap-6xl"><p class="kicker">'+esc(ui.savedKicker)+'</p>' +
+    '<h1 class="page-title">'+esc(ui.savedTitle)+'</h1>' +
+    (list.length===0
+      ? '<p style="margin-top:1.5rem;max-width:28rem;font-size:1.125rem;color:var(--muted);line-height:1.6">'+esc(ui.savedEmpty)+'</p>'
+      : '<div class="saved-grid">'+list.map(function(r0){ return cardHtml(R(r0.slug)); }).join("")+'</div>') +
+    '<a href="#/collection" style="display:inline-flex;min-height:44px;align-items:center;margin-top:2.5rem;font-size:.875rem;color:var(--gold)">'+esc(ui.allRecipes)+'</a></div>';
+}
+function fmtItem(item){
+  if (lang==="en") return ht(item);
+  var name = DATA.groceryEs[item.key] || item.name;
+  var total = dt(item);
+  if (total==null) return name;
+  var num = tt(total);
+  var pair = UI().marketUnits[item.unit];
+  if (pair) return num+" "+(total>1?pair[1]:pair[0])+" "+name;
+  return num+" "+name;
+}
+function listText(){
+  var ui=UI(), s=SITE();
+  var lines = [s.title+" · "+ui.marketKicker, ""];
+  for (var i=0;i<basket.length;i++) lines.push("• "+fmtItem(basket[i]));
+  return lines.join("\n");
+}
+function pageMarket(){
+  var ui=UI();
+  var head = '<div class="wrap-3xl"><p class="kicker" style="margin-top:.5rem">'+esc(ui.marketKicker)+'</p>' +
+    '<div class="market-head"><h1 class="page-title" style="margin-top:0">'+esc(ui.marketTitle)+'</h1>' +
+    (basket.length>0 ? '<div class="market-tools"><button type="button" onclick="clearChecked()">'+esc(ui.clearChecked)+'</button><button type="button" onclick="clearMarket()">'+esc(ui.clearAll)+'</button></div>' : '') +
+    '</div>';
+  if (basket.length===0){
+    return head + '<p class="market-empty">'+esc(ui.marketEmpty)+'</p>' +
+      '<a href="#/collection" style="display:inline-flex;min-height:44px;align-items:center;margin-top:2.5rem;font-size:.875rem;color:var(--gold)">'+esc(ui.browseCollection)+'</a></div>';
+  }
+  var srcSet = {};
+  basket.forEach(function(it){ (it.parts||[]).forEach(function(p){ srcSet[p.slug]=1; }); });
+  var nsrc = Object.keys(srcSet).length;
+  var open = marketOpenCount();
+  var summary = basket.length+" "+(basket.length===1?ui.marketSummaryOne:ui.marketSummaryMany)+" "+ui.marketFrom+" "+nsrc+" "+(nsrc===1?ui.marketRecipeOne:ui.marketRecipeMany)+". "+ui.marketMatching+" "+(open===0?ui.marketAllChecked:open+" "+ui.marketStill);
+  var items = basket.map(function(it){
+    var parts = (it.parts||[]).map(function(p, idx){
+      var t = R(p.slug); return (idx>0?" · ":"")+'<a href="#/recipes/'+p.slug+'">'+esc(t?t.title:p.title)+'</a>';
+    }).join("");
+    return '<li><div class="market-row">' +
+      '<label class="market-check"><input type="checkbox" '+(it.checked?"checked":"")+' onchange="toggleMarketItem(\''+it.id+'\')" aria-label="'+esc(ui.checkPrefix+" "+fmtItem(it))+'" /></label>' +
+      '<div class="market-item"><p class="market-name'+(it.checked?" done":"")+'">'+esc(fmtItem(it))+'</p><p class="market-parts">'+parts+'</p></div>' +
+      '<div class="market-bump"><button type="button" aria-label="'+esc(ui.lessPrefix+" "+fmtItem(it))+'" onclick="bumpMarketItem(\''+it.id+'\',-1)">'+ICON_MINUS+'</button>' +
+      '<button type="button" aria-label="'+esc(ui.morePrefix+" "+fmtItem(it))+'" onclick="bumpMarketItem(\''+it.id+'\',1)">'+ICON_PLUS+'</button></div>' +
+    '</div></li>';
+  }).join("");
+  return head +
+    '<p class="market-summary">'+esc(summary)+'</p>' +
+    '<ul class="market-list">'+items+'</ul>' +
+    '<div class="basket-foot"><div><p class="kicker">'+esc(ui.basket)+'</p><p class="basket-num">'+open+'</p><p class="basket-sub">'+esc(ui.stillToBuy)+'</p></div>' +
+    '<p class="basket-right">'+(basket.length-open)+' '+esc(ui.checkedWord)+'<br/>'+esc(ui.quantitiesCombined)+'</p></div>' +
+    '<div class="send-panel"><h2>'+esc(ui.sendTitle)+'</h2><div class="send-actions">' +
+      '<button type="button" class="pill-gold" onclick="emailList()">'+esc(ui.emailList)+'</button>' +
+      '<button type="button" class="pill-gold" onclick="textList()">'+esc(ui.textList)+'</button>' +
+      '<button type="button" class="pill-gold" onclick="copyList()">'+esc(ui.copyList)+'</button>' +
+    '</div><p class="send-msg" id="sendMsg" role="status"></p></div>' +
+    '<a href="#/collection" style="display:inline-flex;min-height:44px;align-items:center;margin-top:2.5rem;font-size:.875rem;color:var(--gold)">'+esc(ui.browseCollection)+'</a></div>';
+}
+function pageEffect(){
+  var s=SITE();
+  var bmsAlt = s.pillars.map(function(p){ return p.name+": "+p.line; }).join(" ");
+  return '<section class="casta-pages">' +
+    '<figure><img src="assets/images/casta-effect.jpg" alt="'+esc(s.series+" — "+s.effectHero[0]+" "+s.effectHero[1])+'" /></figure>' +
+    '<figure><img src="assets/images/body-mind-soul.jpg" alt="'+esc(bmsAlt)+'" loading="lazy" /></figure>' +
+    '<figure><img src="assets/images/author-note.jpg" alt="'+esc(s.effectNoteAlt)+'" loading="lazy" /></figure></section>';
+}
+function pageNote(){
+  var s=SITE();
+  return '<article class="note-page"><img src="'+esc(s.noteImage)+'" alt="'+esc(s.notePageAlt)+'" /></article>';
+}
+
+/* ---------- Actions ---------- */
+function toggleMenu(){ menuOpen=!menuOpen; renderShell(); }
+function closeMenu(){ if(menuOpen){ menuOpen=false; renderShell(); } }
+function setLang(l){ if (l!==lang){ lang=l; document.documentElement.lang = (l==="es"?"es":"en"); syncDlLabels(); render(); } }
+function toggleSave(slug){
+  var i = savedSlugs.indexOf(slug);
+  if (i>=0) savedSlugs.splice(i,1); else savedSlugs.push(slug);
+  render();
+}
+function setChapter(id){ collState.chapter=id; render(); var el=qs("#collSearch"); if(el){ el.focus(); } }
+function toggleSavedFilter(){ collState.savedOnly=!collState.savedOnly; render(); }
+function onSearch(v){ collState.q=v; var g=qs("#collGrid"); if (g) g.innerHTML=collGridHtml(); }
+function bumpServings(d){
+  var r=R(recipeView.slug); if(!r) return;
+  recipeView.servings = Math.max(1, Math.min(r.servings*4, recipeView.servings+d));
+  render();
+}
+function addToMarketFromRecipe(){
+  var en = recipeEn(recipeView.slug); if(!en) return;
+  var factor = recipeView.servings / en.servings;
+  var lines = en.ingredients.map(function(line){ return nt(line, factor); });
+  var res = pt(basket, en.slug, en.title, lines);
+  basket = res.basket;
+  recipeView.msg = res.added ? UI().addedMsg : UI().alreadyMsg;
+  render();
+}
+function toggleMarketItem(id){ basket = basket.map(function(it){ return it.id===id ? Object.assign({}, it, {checked:!it.checked}) : it; }); render(); }
+function bumpMarketItem(id, d){ basket = basket.map(function(it){ return it.id===id ? gt(it, d) : it; }); render(); }
+function clearChecked(){ basket = basket.filter(function(it){ return !it.checked; }); render(); }
+function clearMarket(){ basket = []; render(); }
+function cookStep(d){ var r=R(cookView.slug); if(!r) return; cookView.step = Math.max(0, Math.min(r.steps.length-1, cookView.step+d)); render(); }
+function buyBook(){
+  if (STRIPE_PAYMENT_LINK){ window.open(STRIPE_PAYMENT_LINK, "_blank", "noopener"); return; }
+  var n = qs("#buyNote"); if (n) n.hidden = false;
+}
+function followLink(url){ var a=document.createElement("a"); a.href=url; document.body.appendChild(a); a.click(); document.body.removeChild(a); }
+function emailList(){ followLink("mailto:?subject="+encodeURIComponent(UI().emailSubject)+"&body="+encodeURIComponent(listText())); }
+function textList(){ followLink("sms:?&body="+encodeURIComponent(listText())); }
+function copyList(){
+  var ui=UI(), done=function(ok){ var m=qs("#sendMsg"); if(m) m.textContent = ok?ui.copied:ui.copyFailed; };
+  if (navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(listText()).then(function(){ done(true); }, function(){ fallbackCopy(done); });
+  } else { fallbackCopy(done); }
+}
+function fallbackCopy(done){
+  try {
+    var ta=document.createElement("textarea");
+    ta.value=listText(); ta.style.position="fixed"; ta.style.opacity="0";
+    document.body.appendChild(ta); ta.select();
+    var ok=document.execCommand("copy");
+    document.body.removeChild(ta); done(!!ok);
+  } catch(e){ done(false); }
+}
+
+/* ---------- Downloads ---------- */
+function openDownloads(){ qs("#dlSheet").classList.add("open"); }
+function closeDownloads(){ qs("#dlSheet").classList.remove("open"); }
+function syncDlLabels(){ var ui=UI(); qs("#dlTitle").textContent=ui.downloadBook; qs("#dlHtml").textContent=ui.dlHtml; qs("#dlTxt").textContent=ui.dlTxt; }
+function saveFile(name, content, type){
+  var blob = new Blob([content], {type:type});
+  var url = URL.createObjectURL(blob);
+  var a = document.createElement("a");
+  a.href=url; a.download=name;
+  document.body.appendChild(a); a.click();
+  document.body.removeChild(a);
+  setTimeout(function(){ URL.revokeObjectURL(url); }, 4000);
+}
+function bookFileBase(){ return lang==="es" ? "The-Divine-Table-Book-IV-ES" : "The-Divine-Table-Book-IV"; }
+function recipeTextBlock(r, ui){
+  var lines = [];
+  lines.push(pad2(r.n)+" · "+r.title);
+  lines.push(r.purpose);
+  if (r.intro) lines.push(r.intro);
+  lines.push(ui.dlServings+": "+r.servings+" "+unitWord(r, r.servings));
+  lines.push("");
+  lines.push(ui.dlIngredients);
+  r.ingredients.forEach(function(x){ lines.push("- "+x); });
+  lines.push("");
+  lines.push(ui.dlMethod);
+  r.steps.forEach(function(x,i){ lines.push((i+1)+". "+x); });
+  if (r.nutrition && r.nutrition.cal>0){
+    lines.push("");
+    lines.push(ui.dlNutrition+": "+r.nutrition.cal+" "+ui.calUnit+" · "+r.nutrition.protein+"g "+ui.nutProtein+" · "+r.nutrition.carbs+"g "+ui.nutCarbs+" · "+r.nutrition.fat+"g "+ui.nutFat+" · "+r.nutrition.fiber+"g "+ui.nutFiber+" ("+ui.dlPerServing+")");
+  }
+  return lines.join("\n");
+}
+function bookText(){
+  var ui=UI(), s=SITE(), out=[];
+  out.push(s.series.toUpperCase());
+  out.push(s.title);
+  out.push(s.subtitle);
+  out.push(s.byline);
+  out.push("");
+  out.push(ui.dlContents);
+  DATA.recipes.forEach(function(r0){ var r=R(r0.slug); out.push(pad2(r.n)+"  "+r.title); });
+  CHAPS().forEach(function(ch){
+    out.push("");
+    out.push("========================================");
+    out.push(ch.name+"  ("+ch.range+")");
+    out.push(ch.line);
+    out.push("========================================");
+    DATA.recipes.filter(function(r){ return r.chapter===ch.id; }).forEach(function(r0){
+      out.push("");
+      out.push(recipeTextBlock(R(r0.slug), ui));
+    });
+  });
+  out.push("");
+  out.push(s.effectSignoff);
+  out.push(s.siteUrl);
+  return out.join("\n");
+}
+function bookHtml(){
+  var ui=UI(), s=SITE();
+  var toc = DATA.recipes.map(function(r0){ var r=R(r0.slug); return '<li><span>'+pad2(r.n)+'</span> '+esc(r.title)+'</li>'; }).join("");
+  var body = CHAPS().map(function(ch){
+    var rs = DATA.recipes.filter(function(r){ return r.chapter===ch.id; }).map(function(r0){
+      var r=R(r0.slug);
+      var nut = (r.nutrition && r.nutrition.cal>0) ? '<p class="nut">'+r.nutrition.cal+' '+esc(ui.calUnit)+' · '+r.nutrition.protein+'g '+esc(ui.nutProtein)+' · '+r.nutrition.carbs+'g '+esc(ui.nutCarbs)+' · '+r.nutrition.fat+'g '+esc(ui.nutFat)+' · '+r.nutrition.fiber+'g '+esc(ui.nutFiber)+' ('+esc(ui.dlPerServing)+')</p>' : '';
+      return '<article><h3>'+pad2(r.n)+' · '+esc(r.title)+'</h3><p class="pur">'+esc(r.purpose)+'</p>' +
+        (r.intro?'<p>'+esc(r.intro)+'</p>':'') +
+        '<p class="sv">'+esc(ui.dlServings)+': '+r.servings+' '+esc(unitWord(r, r.servings))+'</p>' +
+        '<h4>'+esc(ui.dlIngredients)+'</h4><ul>'+r.ingredients.map(function(x){ return '<li>'+esc(x)+'</li>'; }).join("")+'</ul>' +
+        '<h4>'+esc(ui.dlMethod)+'</h4><ol>'+r.steps.map(function(x){ return '<li>'+esc(x)+'</li>'; }).join("")+'</ol>'+nut+'</article>';
+    }).join("");
+    return '<section><h2>'+esc(ch.name)+' <small>'+esc(ch.range)+'</small></h2><p class="line">'+esc(ch.line)+'</p>'+rs+'</section>';
+  }).join("");
+  return '<!doctype html>\n<html lang="'+(lang==="es"?"es":"en")+'"><head><meta charset="utf-8" /><title>'+esc(s.title)+'</title>' +
+    '<style>body{font-family:Georgia,serif;background:#f6f0e6;color:#1c1814;max-width:44rem;margin:0 auto;padding:2.5rem 1.25rem;line-height:1.65}' +
+    'h1{font-size:2.8rem;line-height:1.05;margin:.4rem 0}h2{font-size:2rem;margin-top:3rem;border-bottom:1px solid #a6853a;padding-bottom:.4rem}' +
+    'h3{font-size:1.5rem;margin-top:2.2rem}.kick{letter-spacing:.28em;text-transform:uppercase;color:#a6853a;font-size:.7rem}' +
+    '.pur{color:#7a6f62;font-style:italic}.sv{color:#7a6f62}h4{margin:1rem 0 .3rem;letter-spacing:.12em;text-transform:uppercase;font-size:.75rem;color:#a6853a}' +
+    'ul,ol{margin:.3rem 0 0 1.2rem;padding:0}.toc{list-style:none;margin-left:0}.toc span{color:#a6853a;margin-right:.6rem}.nut{color:#7a6f62;font-size:.9rem}</style></head><body>' +
+    '<p class="kick">'+esc(s.series)+'</p><h1>'+esc(s.title)+'</h1><p class="pur">'+esc(s.subtitle)+'</p><p>'+esc(s.byline)+'</p>' +
+    '<h2>'+esc(ui.dlContents)+'</h2><ul class="toc">'+toc+'</ul>' + body +
+    '<p style="margin-top:3rem">'+esc(s.effectSignoff)+'<br/><a href="'+esc(s.siteUrl)+'">'+esc(s.siteUrl)+'</a></p></body></html>';
+}
+function downloadHtml(){ saveFile(bookFileBase()+".html", bookHtml(), "text/html"); closeDownloads(); }
+function downloadTxt(){ saveFile(bookFileBase()+".txt", bookText(), "text/plain"); closeDownloads(); }
+
+/* ---------- Render ---------- */
+function render(){
+  route = parseRoute();
+  menuOpen = false;
+  renderShell();
+  var html = "";
+  switch(route.name){
+    case "home": html = pageHome(); break;
+    case "contents": html = pageContents(); break;
+    case "collection": html = pageCollection(); break;
+    case "recipe": html = pageRecipe(route.slug); break;
+    case "cook": html = pageCook(route.slug); break;
+    case "saved": html = pageSaved(); break;
+    case "market": html = pageMarket(); break;
+    case "effect": html = pageEffect(); break;
+    case "note": html = pageNote(); break;
+    default: html = pageHome();
+  }
+  qs("#app").innerHTML = html;
+}
+window.addEventListener("hashchange", function(){ render(); window.scrollTo(0,0); });
+document.addEventListener("keydown", function(e){
+  if (route.name==="cook"){
+    if (e.key==="ArrowRight") cookStep(1);
+    if (e.key==="ArrowLeft") cookStep(-1);
+  }
+  if (e.key==="Escape") closeDownloads();
+});
+qs("#dlScrim").addEventListener("click", closeDownloads);
+qs("#dlHtml").addEventListener("click", downloadHtml);
+qs("#dlTxt").addEventListener("click", downloadTxt);
+syncDlLabels();
+render();
+
+</script>
+</body>
+</html>
