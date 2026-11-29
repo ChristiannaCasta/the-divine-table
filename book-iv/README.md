@@ -2,4 +2,6 @@
 
 Line: Dream Path to the Sun
 
-Status: in design.
+The fourth book of the series.
+
+Status: in preparation. Its manuscript is still to come.
