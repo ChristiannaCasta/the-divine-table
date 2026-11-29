@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<title>The Divine Table V</title>
+<meta name="description" content="The Divine Table V by Christianna Casta, World Nectar." />
+<meta name="theme-color" content="#14110e" />
+<meta name="apple-mobile-web-app-title" content="The Divine Table V" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2314110e'/%3E%3Cpath d='M32 14c-3.2-3.4-7.6-4.6-13-4.4v40c5.4-.2 9.8 1 13 4.4 3.2-3.4 7.6-4.6 13-4.4v-40c-5.4-.2-9.8 1-13 4.4z' fill='none' stroke='%23c4a35a' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M32 14v40' stroke='%23c4a35a' stroke-width='3'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Outfit:wght@300;400;500;600&display=swap" />
+<style>
+:root{
+  --ivory:#f6f0e6; --paper:#fbf7f0; --cream:#efe6d6; --ink:#1c1814;
+  --muted:#7a6f62; --line:#d9cdb8; --rule:#d9cdb8; --gold:#a6853a;
+  --gold-bright:#c4a35a; --gold-soft:#c4a35a; --espresso:#14110e;
+  --font-display:"Cormorant Garamond","Iowan Old Style",Georgia,serif;
+  --font-sans:"Outfit",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--ivory);color:var(--ink);font-family:var(--font-sans);font-weight:300;line-height:1.5;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;background:none;border:0;cursor:pointer;color:inherit}
+.font-display{font-family:var(--font-display)}
+.kicker{font-family:var(--font-sans);letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-size:.68rem;font-weight:500;line-height:1.6}
+.gold-rule{background:var(--gold);width:3.5rem;height:1px}
+.pill-gold{color:#1c1612;background:rgba(201,162,77,.38);border:1px solid rgba(201,162,77,.55);border-radius:9999px;backdrop-filter:blur(8px)}
+.chip-btn{min-height:44px;border-radius:9999px;border:1px solid rgba(201,162,77,.4);background:rgba(201,162,77,.2);padding:.4rem 1rem;font-size:.72rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.chip-btn.on{border-color:rgba(201,162,77,.7);background:rgba(201,162,77,.45);color:var(--espresso)}
+.btn-gold{display:inline-flex;min-height:44px;align-items:center;justify-content:center;gap:.5rem;border-radius:.375rem;border:1px solid #8a6d2f;background-color:#c9a24d;background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.07) 0 2px,rgba(0,0,0,.03) 2px 4px),linear-gradient(135deg,#e6cb7d 0%,#c9a855 30%,#a6853a 52%,#d3b26a 78%,#93702c 100%);box-shadow:inset 0 1px 0 rgba(255,246,214,.65),inset 0 -1px 0 rgba(90,66,18,.35),0 1px 2px rgba(20,17,14,.18);padding:.5rem 1.25rem;font-size:.875rem;font-weight:600;letter-spacing:.04em;color:#241a08}
+.btn-gold:hover{filter:brightness(1.06)}
+.dl-pill{display:inline-flex;min-height:40px;flex-shrink:0;align-items:center;justify-content:center;gap:.45rem;border-radius:9999px;border:1px solid #8a6d2f;background-color:#c9a24d;background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.07) 0 2px,rgba(0,0,0,.03) 2px 4px),linear-gradient(135deg,#e6cb7d 0%,#c9a855 30%,#a6853a 52%,#d3b26a 78%,#93702c 100%);box-shadow:inset 0 1px 0 rgba(255,246,214,.65),inset 0 -1px 0 rgba(90,66,18,.35),0 1px 2px rgba(20,17,14,.18);padding:.45rem .95rem;font-size:.82rem;font-weight:600;letter-spacing:.05em;color:#241a08;white-space:nowrap}
+.dl-pill:hover{filter:brightness(1.06)}
+.dl-pill svg{width:15px;height:15px}
+.btn-outline-light{display:inline-flex;min-height:44px;align-items:center;justify-content:center;gap:.5rem;border-radius:.375rem;border:1px solid rgba(246,240,230,.3);padding:.5rem 1.25rem;font-size:.875rem;font-weight:500;letter-spacing:.04em;color:var(--ivory)}
+.btn-outline-light:hover{border-color:var(--gold-soft);color:var(--gold-soft)}
+.btn-outline-dark{display:inline-flex;min-height:44px;align-items:center;justify-content:center;border-radius:.375rem;border:1px solid rgba(28,24,20,.8);padding:.5rem 1.25rem;font-size:.875rem;font-weight:500;color:var(--ink)}
+.btn-outline-dark:hover{border-color:var(--gold);color:var(--gold)}
+/* Header */
+header.topbar{position:sticky;top:0;z-index:40;border-bottom:1px solid rgba(217,205,184,.8);background:rgba(246,240,230,.92);backdrop-filter:blur(12px)}
+.topbar-in{margin:0 auto;display:flex;height:4rem;width:100%;align-items:center;gap:1rem;padding:0 1rem}
+@media(min-width:640px){.topbar-in{height:4.25rem;padding:0 1.5rem}}
+.brand{display:flex;flex-shrink:0;flex-direction:column;line-height:1}
+.brand .b-series{white-space:nowrap;font-size:.62rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.brand .b-title{white-space:nowrap;font-family:var(--font-display);font-size:1.05rem;line-height:1.25;color:#7d5f27}
+@media(min-width:640px){.brand .b-series{font-size:.68rem;letter-spacing:.22em}.brand .b-title{font-size:1.25rem}}
+nav.mainnav{display:none;min-width:0;flex:1;align-items:center;justify-content:center;gap:1rem}
+@media(min-width:768px){nav.mainnav{display:flex}}
+@media(min-width:1024px){nav.mainnav{gap:1.5rem}}
+@media(min-width:1280px){nav.mainnav{gap:2rem}}
+nav.mainnav a, nav.mainnav button.navlink{white-space:nowrap;font-size:.68rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:#7d6c42;min-height:44px;display:inline-flex;align-items:center}
+@media(min-width:1024px){nav.mainnav a,nav.mainnav button.navlink{letter-spacing:.16em}}
+nav.mainnav a:hover,nav.mainnav button.navlink:hover{color:#7d5f27}
+nav.mainnav a.on{color:var(--gold)}
+.head-icons{margin-left:auto;display:none;flex-shrink:0;align-items:center;gap:1rem}
+@media(min-width:768px){.head-icons{display:flex}}
+.head-icons a{color:#a6853a;position:relative;display:inline-flex;min-height:44px;min-width:44px;align-items:center;justify-content:center}
+.head-icons a:hover{color:#7d5f27}
+.badge{position:absolute;top:-2px;right:-2px;display:inline-flex;min-width:1rem;align-items:center;justify-content:center;border-radius:9999px;background:var(--gold);padding:0 .25rem;font-size:.75rem;line-height:1rem;font-weight:500;color:var(--espresso);font-variant-numeric:tabular-nums}
+.badge-wrap{position:relative;display:inline-flex}
+.lang-pill{margin-left:auto;display:inline-flex;flex-shrink:0;align-items:center;border:1px solid rgba(166,133,58,.6);border-radius:9999px;overflow:hidden;background:#f2e5c3}
+@media(min-width:768px){.lang-pill{margin-left:0}}
+.lang-pill button{min-height:36px;min-width:40px;padding:.2rem .55rem;font-size:.68rem;font-weight:600;letter-spacing:.12em;color:#5c4a1e}
+.lang-pill button.on{background-color:#b28c3e;background-image:linear-gradient(135deg,#d9b968 0%,#b28c3e 55%,#93702c 100%);color:#241a08}
+.menu-btn{margin-left:.25rem;display:inline-flex;width:2.75rem;height:2.75rem;flex-shrink:0;align-items:center;justify-content:center;color:#a6853a}
+.menu-btn:hover{color:#7d5f27}
+@media(min-width:768px){.menu-btn{display:none}}
+.subbar{border-top:1px solid rgba(217,205,184,.7)}
+.subbar-in{margin:0 auto;display:flex;height:3rem;width:100%;align-items:center;justify-content:space-between;padding:0 1rem}
+@media(min-width:640px){.subbar-in{padding:0 1.5rem}}
+.nav-arrow{display:inline-flex;height:2.75rem;align-items:center;gap:.5rem;color:var(--rule)}
+.nav-arrow.live{color:var(--gold)}
+.nav-arrow.live:hover{color:var(--ink)}
+.nav-arrow .na-label{font-family:var(--font-display);font-size:1.125rem;font-style:italic;letter-spacing:.02em}
+.mobile-menu{position:fixed;left:0;right:0;top:7rem;bottom:0;z-index:30;overflow-y:auto;background:var(--ivory);padding:1.5rem 2rem}
+@media(min-width:640px){.mobile-menu{top:7.25rem}}
+.mobile-menu nav{margin:0 auto;display:flex;max-width:28rem;flex-direction:column}
+.mobile-menu a.mm-link{border-bottom:1px solid rgba(217,205,184,.8);padding:1rem 0;font-family:var(--font-display);font-size:1.875rem;color:#7d5f27}
+.mobile-menu .mm-dl{display:inline-flex;align-items:center;gap:.6rem;margin-top:1.25rem;align-self:flex-start;min-height:48px;border-radius:9999px;border:1px solid #8a6d2f;background-color:#c9a24d;background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.07) 0 2px,rgba(0,0,0,.03) 2px 4px),linear-gradient(135deg,#e6cb7d 0%,#c9a855 30%,#a6853a 52%,#d3b26a 78%,#93702c 100%);box-shadow:inset 0 1px 0 rgba(255,246,214,.65),inset 0 -1px 0 rgba(90,66,18,.35),0 1px 2px rgba(20,17,14,.18);padding:.65rem 1.4rem;font-size:1rem;font-weight:600;color:#241a08}
+.mobile-menu .mm-dl:hover{filter:brightness(1.06)}
+/* Footer carousel */
+footer.bookfoot{margin-top:1rem;border-top:1px solid var(--rule);background:var(--paper);padding-bottom:7rem}
+.foot-grid{display:grid;grid-template-columns:1fr 1fr}
+.foot-cell{min-height:6rem}
+.foot-link{display:flex;align-items:center;gap:1rem;padding:2rem 1.25rem;height:100%}
+@media(min-width:640px){.foot-link{padding:2rem}}
+.foot-link.fwd{justify-content:flex-end}
+.foot-txt{display:flex;min-width:0;flex-direction:column;gap:.125rem}
+.foot-link.fwd .foot-txt{align-items:flex-end;text-align:right}
+.foot-dir{display:inline-flex;align-items:center;gap:.25rem;font-family:var(--font-display);font-size:1rem;font-style:italic;color:var(--gold)}
+@media(min-width:640px){.foot-dir{font-size:1.125rem}}
+.foot-name{font-family:var(--font-display);font-size:1.2rem;line-height:1.15;color:var(--ink);overflow-wrap:break-word}
+@media(min-width:640px){.foot-name{font-size:1.5rem}}
+.foot-link:hover .foot-name{color:var(--gold)}
+.foot-img{height:4rem;width:6rem;flex-shrink:0;border-radius:1rem;object-fit:cover;box-shadow:0 1px 3px rgba(20,17,14,.25)}
+@media(min-width:640px){.foot-img{height:5rem;width:7rem}}
+.site-link{display:block;padding:1.5rem 1rem;text-align:center;font-size:.72rem;letter-spacing:.22em;color:var(--gold);min-height:44px}
+/* Bottom tabs */
+nav.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:50;border-top:1px solid var(--rule);background:rgba(246,240,230,.96);backdrop-filter:blur(12px)}
+.tabbar-in{margin:0 auto;display:flex;max-width:32rem;align-items:stretch;justify-content:space-around;padding:.375rem 1.5rem max(.4rem, env(safe-area-inset-bottom))}
+.tabbar a{display:flex;min-height:44px;min-width:4rem;flex-direction:column;align-items:center;justify-content:center;gap:.125rem;color:var(--muted)}
+.tabbar a.on{color:var(--ink)}
+.tabbar .t-label{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase}
+/* Pages */
+.wrap-3xl{margin:0 auto;max-width:48rem;padding:3rem 1.25rem}
+.wrap-6xl{margin:0 auto;max-width:72rem;padding:3rem 1rem}
+@media(min-width:640px){.wrap-6xl{padding:3rem 1.5rem}}
+h1.page-title{margin-top:.75rem;font-family:var(--font-display);font-size:3rem;line-height:1.05;color:var(--ink);font-weight:500}
+/* Hero */
+.hero{position:relative;min-height:calc(100dvh - 7rem);overflow:hidden;background:var(--espresso)}
+@media(min-width:640px){.hero{min-height:calc(100dvh - 7.25rem)}}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:12% 8%}
+@media(min-width:768px){.hero img.bg{object-position:18% 6%}}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(to top,var(--espresso),rgba(20,17,14,.25),transparent)}
+@media(min-width:768px){.hero .shade{background:linear-gradient(to right,transparent,rgba(20,17,14,.15),rgba(20,17,14,.75))}}
+.hero-in{position:relative;margin:0 auto;display:flex;min-height:calc(100dvh - 7rem);max-width:72rem;flex-direction:column;justify-content:flex-end;padding:4rem 1.5rem}
+@media(min-width:640px){.hero-in{min-height:calc(100dvh - 7.25rem)}}
+@media(min-width:768px){.hero-in{flex-direction:row;align-items:center;justify-content:flex-end;padding-bottom:2rem}}
+.hero-card{width:100%;max-width:32rem;text-align:center}
+@media(min-width:768px){.hero-card{text-align:left}}
+.hero-card h1{margin-top:1.25rem;font-family:var(--font-display);font-size:3rem;line-height:.92;color:var(--ivory);font-weight:500}
+@media(min-width:640px){.hero-card h1{font-size:4.5rem}}
+.hero-card .gold-rule{margin:1.5rem auto;background:var(--gold-soft)}
+@media(min-width:768px){.hero-card .gold-rule{margin-left:0}}
+.hero-sub{font-family:var(--font-display);font-size:1.125rem;color:rgba(246,240,230,.85);font-style:italic}
+@media(min-width:640px){.hero-sub{font-size:1.25rem}}
+.hero-byline{margin-top:1rem;font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:rgba(246,240,230,.7)}
+.hero-price{margin-top:1.5rem;font-family:var(--font-display);font-size:2rem;color:var(--gold-soft)}
+.hero-actions{margin-top:1.25rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.75rem}
+@media(min-width:768px){.hero-actions{justify-content:flex-start}}
+.buy-note{margin-top:1rem;max-width:26rem;font-size:.9rem;line-height:1.55;color:rgba(246,240,230,.92)}
+@media(min-width:768px){.buy-note{margin-left:0}}
+.hero-card .buy-note{margin-left:auto;margin-right:auto}
+@media(min-width:768px){.hero-card .buy-note{margin-left:0}}
+/* Philosophy */
+.philo{border-bottom:1px solid var(--rule)}
+.philo-grid{display:grid}
+@media(min-width:768px){.philo-grid{grid-template-columns:1fr 1fr}}
+.philo-img{position:relative;min-height:18rem}
+@media(min-width:768px){.philo-img{min-height:36rem}}
+.philo-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.philo-txt{display:flex;flex-direction:column;justify-content:center;background:var(--paper);padding:4rem 1.5rem}
+@media(min-width:640px){.philo-txt{padding:4rem 3rem}}
+@media(min-width:1024px){.philo-txt{padding:4rem 4rem}}
+.philo-txt h2{margin-top:1rem;max-width:28rem;font-family:var(--font-display);font-size:2.25rem;line-height:1.05;color:var(--ink);font-weight:500}
+@media(min-width:640px){.philo-txt h2{font-size:3rem}}
+.philo-txt .gold-rule{margin:1.5rem 0}
+.philo-body{max-width:28rem;font-size:1rem;line-height:1.7;color:var(--ink)}
+.philo-sign{margin-top:2rem;max-width:24rem;font-size:.72rem;line-height:1.7;letter-spacing:.18em;text-transform:uppercase;color:var(--ink)}
+/* Cards */
+.cards{display:grid;gap:1.5rem}
+@media(min-width:640px){.cards{grid-template-columns:1fr 1fr}}
+@media(min-width:1024px){.cards{grid-template-columns:1fr 1fr 1fr}}
+.card{position:relative;display:flex;flex-direction:column;background:var(--paper)}
+.card .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--cream)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease-out}
+.card:hover .thumb img{transform:scale(1.04)}
+.card .num{position:absolute;top:.75rem;left:.75rem;padding:.25rem .5rem;font-family:var(--font-display);font-size:.875rem}
+.card .heart{position:absolute;top:.75rem;right:.75rem;display:inline-flex;width:2.5rem;height:2.5rem;align-items:center;justify-content:center;background:rgba(251,247,240,.92);color:var(--ink);z-index:2}
+.card .heart:hover{color:var(--gold)}
+.card .heart.saved{color:var(--gold)}
+.card .heart.saved svg{fill:var(--gold)}
+.card-body{display:flex;flex:1;flex-direction:column;gap:.5rem;padding:1rem}
+.card-body h3{font-family:var(--font-display);font-size:1.5rem;line-height:1.2;color:var(--ink);font-weight:500}
+.card-body h3 a:hover{color:var(--gold)}
+.pills{display:flex;flex-wrap:wrap;gap:.375rem;list-style:none}
+.pills li{padding:.25rem .625rem;font-size:.75rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase}
+.card-meta{margin-top:auto;padding-top:.5rem;font-size:.75rem;letter-spacing:.03em;color:var(--muted)}
+/* Section head */
+.sec-head{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:1.5rem}
+@media(min-width:640px){.sec-head{flex-direction:row;align-items:flex-end}}
+.sec-head h2{margin-top:.75rem;font-family:var(--font-display);font-size:2.25rem;color:var(--ink);font-weight:500}
+@media(min-width:640px){.sec-head h2{font-size:3rem}}
+/* Closing quote */
+.closing{background:#000;background-size:cover;background-position:center;padding:4rem 1.5rem;text-align:center;color:#e6d3ae}
+@media(min-width:640px){.closing{padding:5rem 1.5rem}}
+.closing .row{margin:0 auto;display:flex;max-width:48rem;align-items:center;justify-content:center;gap:1rem}
+@media(min-width:640px){.closing .row{gap:1.5rem}}
+.closing .rule{height:1px;width:2rem;flex-shrink:0;background:rgba(230,211,174,.75)}
+@media(min-width:640px){.closing .rule{width:5rem}}
+.closing .std{font-size:.68rem;line-height:1;letter-spacing:.22em}
+@media(min-width:640px){.closing .std{font-size:.875rem;letter-spacing:.34em}}
+.closing .mark{margin-top:.75rem;font-size:.62rem;letter-spacing:.42em}
+.closing blockquote{margin:2rem auto 0;max-width:42rem;font-family:var(--font-display);font-size:1.5rem;line-height:1.35;color:#f4ecdf;font-style:italic}
+@media(min-width:640px){.closing blockquote{margin-top:2.5rem;font-size:1.875rem}}
+.closing .close-lines{margin-top:2rem;font-size:.62rem;line-height:1.7;letter-spacing:.32em}
+/* Contents */
+.chap-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--line);padding-bottom:.5rem}
+.chap-head h2{font-family:var(--font-display);font-size:1.875rem;color:var(--ink);font-weight:500}
+.chap-head span{font-family:var(--font-display);color:var(--gold);font-variant-numeric:tabular-nums}
+.contents-list{list-style:none;margin-top:.25rem}
+.contents-list a{display:flex;align-items:baseline;gap:1.25rem;border-bottom:1px solid rgba(217,205,184,.7);padding:.875rem 0;min-height:44px}
+.contents-list .cn{width:2rem;flex-shrink:0;font-family:var(--font-display);font-size:1.125rem;color:var(--gold);font-variant-numeric:tabular-nums}
+.contents-list .ct{font-family:var(--font-display);font-size:1.65rem;line-height:1.2;color:var(--ink)}
+.contents-list a:hover .ct{color:var(--gold)}
+/* Recipe page */
+.recipe-hero{margin:0 auto;max-width:48rem}
+.recipe-hero .frame{aspect-ratio:4/5;overflow:hidden;background:var(--cream)}
+@media(min-width:640px){.recipe-hero .frame{aspect-ratio:16/10}}
+.recipe-hero img{width:100%;height:100%;object-fit:cover}
+.recipe-body{margin:0 auto;max-width:48rem;padding:2rem 1.25rem}
+.recipe-body h1{margin-top:.75rem;font-family:var(--font-display);font-size:3rem;line-height:1.1;color:var(--ink);font-weight:500}
+.recipe-intro{margin-top:1.5rem;line-height:1.7;color:var(--ink)}
+.recipe-actions{margin-top:2rem;display:flex;flex-wrap:wrap;gap:.75rem}
+.recipe-actions .pill-gold{display:inline-flex;min-height:44px;align-items:center;padding:.5rem 1.25rem;font-size:.875rem;color:#1c1612}
+button.pill-gold:hover{border-color:var(--gold)}
+.added-msg{margin-top:.75rem;font-size:.875rem;color:var(--muted)}
+.ing-head{margin-top:2.5rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--line);padding-bottom:1rem}
+.ing-head h2{font-family:var(--font-display);font-size:2.25rem;font-style:italic;color:var(--ink);font-weight:500}
+.stepper{display:inline-flex;height:3rem;align-items:center;border-radius:9999px;border:1px solid #e4dccb;background:#fbf7f0;padding:0 .25rem;box-shadow:0 1px 3px rgba(20,17,14,.12)}
+.stepper button{display:inline-flex;width:2.75rem;height:2.75rem;align-items:center;justify-content:center;border-radius:9999px;font-size:1.125rem;color:var(--ink)}
+.stepper .sv{min-width:7.5rem;padding:0 .25rem;text-align:center;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);font-variant-numeric:tabular-nums}
+.ing-list{list-style:none;margin-top:1rem}
+.ing-list li{border-bottom:1px solid rgba(217,205,184,.7);padding:.5rem 0;color:var(--ink)}
+.steps-list{list-style:none;margin-top:2.5rem;display:flex;flex-direction:column;gap:1rem}
+.steps-list li{display:flex;gap:1rem}
+.steps-list .sn{font-family:var(--font-display);font-size:1.25rem;color:var(--gold);font-variant-numeric:tabular-nums}
+.steps-list p{line-height:1.7;color:var(--ink)}
+.nutrition{margin-top:2.5rem;border-top:1px solid var(--line);padding-top:1.5rem}
+.nutrition dl{margin-top:1.5rem;display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(min-width:640px){.nutrition dl{grid-template-columns:repeat(5,1fr)}}
+.nutrition dt{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.nutrition dd{font-family:var(--font-display);font-size:1.875rem;color:var(--ink);font-variant-numeric:tabular-nums}
+.nutrition .per{margin-top:.5rem;font-size:.875rem;color:var(--muted)}
+.extra-box{margin-top:2.5rem;background:var(--paper);padding:1.5rem;display:flex;flex-direction:column;gap:2rem}
+.extra-box h2{font-family:var(--font-display);font-size:1.5rem;color:var(--ink);font-weight:500}
+.extra-box p{margin-top:.5rem;line-height:1.7;color:var(--ink)}
+.extra-box dt{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.extra-box dd{color:var(--ink);margin-top:.25rem}
+.serve-box{margin-top:2.5rem;background:var(--paper);padding:1.5rem}
+.serve-box h2{font-family:var(--font-display);font-size:1.5rem;color:var(--ink);font-weight:500}
+.serve-box p{margin-top:.5rem;font-size:.875rem;line-height:1.7;color:var(--muted)}
+/* Cook mode */
+.cook{background:var(--ink);color:#f6f0e6;min-height:100dvh}
+.cook header{position:static;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 1.25rem}
+.cook .back-link{display:inline-flex;min-height:44px;align-items:center;font-size:.875rem;color:var(--gold-bright)}
+.cook .count{font-size:.875rem;color:var(--gold-bright);font-variant-numeric:tabular-nums}
+.cook .frame{margin:0 auto;max-width:48rem;aspect-ratio:16/10;overflow:hidden}
+.cook .frame img{width:100%;height:100%;object-fit:cover}
+.cook .inner{margin:0 auto;display:grid;max-width:48rem;gap:2rem;padding:2rem 1.25rem 4rem}
+.cook .ct-title{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-bright)}
+.cook .ct-step{margin-top:1.5rem;font-family:var(--font-display);font-size:2.25rem;line-height:1.3}
+@media(min-width:640px){.cook .ct-step{font-size:3rem}}
+.cook .ct-actions{margin-top:2.5rem;display:flex;flex-wrap:wrap;gap:.75rem}
+.cook .ct-actions .pill-gold{display:inline-flex;min-height:48px;align-items:center;padding:.5rem 1.5rem;font-size:.875rem}
+.cook .ct-actions button:disabled{opacity:.4}
+/* Saved */
+.saved-grid{margin-top:2.5rem;display:grid;gap:0 2.5rem}
+@media(min-width:1024px){.saved-grid{grid-template-columns:1fr 1fr}}
+/* Market */
+.market-head{margin-top:.75rem;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem}
+.market-tools{display:flex;gap:.5rem}
+.market-tools button{min-height:44px;padding:.25rem .75rem;font-size:.875rem;color:var(--muted)}
+.market-tools button:hover{color:var(--ink)}
+.market-empty{margin-top:2rem;max-width:28rem;font-size:1.125rem;line-height:1.6;color:var(--muted)}
+.market-summary{margin-top:1rem;max-width:36rem;color:var(--muted);line-height:1.6}
+.market-list{list-style:none;margin-top:2rem}
+.market-list li{border-bottom:1px solid var(--line);padding:1rem 0}
+.market-row{display:flex;align-items:flex-start;gap:.75rem}
+.market-check{margin-top:.25rem;display:flex;width:2.75rem;height:2.75rem;cursor:pointer;align-items:center;justify-content:center;flex-shrink:0}
+.market-check input{width:1.25rem;height:1.25rem;accent-color:var(--gold)}
+.market-item{flex:1;min-width:0}
+.market-name{font-family:var(--font-display);font-size:1.5rem;line-height:1.25;color:var(--ink)}
+.market-name.done{color:var(--muted);text-decoration:line-through}
+.market-parts{margin-top:.25rem;font-size:.875rem;color:var(--muted);line-height:1.6}
+.market-parts a:hover{color:var(--gold)}
+.market-bump{display:flex;align-items:center}
+.market-bump button{display:inline-flex;width:2.75rem;height:2.75rem;align-items:center;justify-content:center;color:var(--ink)}
+.market-bump button:hover{color:var(--gold)}
+.basket-foot{margin-top:2rem;display:flex;align-items:flex-end;justify-content:space-between;border-top:1px solid var(--rule);padding-top:1.25rem}
+.basket-num{margin-top:.5rem;font-family:var(--font-display);font-size:2.25rem;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1}
+.basket-sub{font-size:.875rem;color:var(--muted)}
+.basket-right{text-align:right;font-size:.875rem;color:var(--muted);line-height:1.6}
+.send-panel{margin-top:2.5rem;background:var(--paper);border:1px solid var(--line);padding:1.5rem}
+.send-panel h2{font-family:var(--font-display);font-size:1.75rem;color:var(--ink);font-weight:500}
+.send-actions{margin-top:1rem;display:flex;flex-wrap:wrap;gap:.75rem}
+.send-actions .pill-gold{display:inline-flex;min-height:44px;align-items:center;padding:.5rem 1.25rem;font-size:.875rem}
+.send-msg{margin-top:.75rem;font-size:.875rem;color:var(--muted)}
+/* Collection */
+.search-input{width:100%;border:0;border-bottom:1px solid var(--rule);background:transparent;padding:.75rem 0;font-size:1.125rem;color:var(--ink);outline:none;font-family:var(--font-sans);font-weight:300}
+.search-input:focus{border-color:var(--gold)}
+.search-input::placeholder{color:var(--muted)}
+.filter-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.collection-empty{margin-top:2.5rem;font-family:var(--font-display);font-size:1.875rem;color:var(--ink)}
+/* Effect page */
+.effect-hero{position:relative;min-height:26rem;overflow:hidden;background:var(--espresso)}
+@media(min-width:640px){.effect-hero{min-height:32rem}}
+.effect-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%;opacity:.5}
+.effect-hero .shade{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(20,17,14,.5),rgba(20,17,14,.75),var(--espresso))}
+.effect-hero-in{position:relative;margin:0 auto;display:flex;min-height:26rem;max-width:48rem;flex-direction:column;align-items:center;justify-content:center;padding:5rem 1.5rem;text-align:center}
+@media(min-width:640px){.effect-hero-in{min-height:32rem}}
+.effect-hero-in h1{margin-top:1.25rem;font-family:var(--font-display);font-size:3rem;line-height:.95;color:var(--ivory);font-weight:500}
+@media(min-width:640px){.effect-hero-in h1{font-size:4.5rem}}
+.effect-body{margin:0 auto;max-width:48rem;padding:4rem 1.5rem}
+.effect-intro{font-family:var(--font-display);font-size:1.5rem;line-height:1.55;color:var(--ink);font-style:italic}
+@media(min-width:640px){.effect-intro{font-size:1.7rem}}
+.effect-body .gold-rule{margin:2.5rem 0}
+.pillars{list-style:none;display:flex;flex-direction:column;gap:2rem}
+.pillars p{margin-top:.75rem;max-width:36rem;font-size:1rem;line-height:1.7;color:var(--ink)}
+.effect-sign{margin-top:3.5rem;font-family:var(--font-display);font-size:1.5rem;color:var(--ink);font-style:italic}
+.effect-credit{margin-top:1rem;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.effect-fig{margin:3.5rem -1.5rem 0}
+@media(min-width:640px){.effect-fig{margin-left:0;margin-right:0}}
+.effect-fig img{width:100%}
+.casta-pages{display:grid;background:var(--ivory)}
+.casta-pages figure{margin:0;padding:2.5rem 1rem;display:flex;align-items:flex-start;justify-content:center;border-bottom:1px solid var(--rule)}
+.casta-pages img{display:block;width:100%;max-width:30rem;height:auto;border:1px solid rgba(166,133,58,.35);box-shadow:0 18px 44px rgba(80,60,25,.22)}
+/* Note page */
+.note-page{background:var(--ivory)}
+.note-page img{margin:0 auto;width:100%;max-width:48rem}
+.contents-fig{margin:4rem -1.25rem 0}
+@media(min-width:640px){.contents-fig{margin-left:0;margin-right:0}}
+.contents-fig img{width:100%}
+/* Download sheet */
+.dl-sheet{position:fixed;inset:0;z-index:60;display:none}
+.dl-sheet.open{display:block}
+.dl-sheet .scrim{position:absolute;inset:0;background:rgba(20,17,14,.45)}
+.dl-panel{position:absolute;left:0;right:0;bottom:0;background:var(--paper);border-top:1px solid var(--rule);padding:1.5rem 1.5rem max(1.5rem, env(safe-area-inset-bottom));text-align:center}
+.dl-panel h2{font-family:var(--font-display);font-size:1.75rem;color:var(--ink);font-weight:500}
+.dl-panel .row{margin-top:1rem;display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:639px){.topbar-in{gap:.55rem;padding:0 .75rem}.brand{min-width:0;max-width:7.5rem}.brand .b-series{white-space:normal;font-size:.56rem;letter-spacing:.14em}.brand .b-title{white-space:normal;font-size:.95rem;line-height:1.15}.lang-pill button{min-width:34px;padding:.2rem .45rem}.dl-pill{min-height:38px;padding:.4rem .7rem;font-size:.76rem}.menu-btn{width:2.5rem;height:2.5rem;margin-left:0}}
+</style>
+</head>
+<body>
+<div id="shell"></div>
+<main id="app"></main>
+<div id="below"></div>
+<div class="dl-sheet" id="dlSheet" role="dialog" aria-modal="true">
+  <div class="scrim" id="dlScrim"></div>
+  <div class="dl-panel">
+    <h2 id="dlTitle">Download the book</h2>
+    <div class="row">
+      <button type="button" class="btn-gold" id="dlHtml">HTML edition</button>
+      <button type="button" class="btn-gold" id="dlTxt">Text edition</button>
+    </div>
+  </div>
+</div>
+<script>
+"use strict";
+var STRIPE_PAYMENT_LINK = "";
+var DATA = {"siteEn":{"series":"The Casta Effect","title":"The Divine Table V","titleLines":["The Divine","Table V"],"subtitle":"World Nectar","byline":"Christianna Casta","description":"The Divine Table V by Christianna Casta, World Nectar.","themeColor":"#14110e","siteUrl":"https://thecastaeffect.com","coverImage":"assets/images/cover.jpg","introImage":"assets/images/intro.jpg","introAlt":"Mediterranean villa terrace with lemons, olive branches and the sea","marbleImage":"assets/images/marble-quote.jpg","noteImage":"assets/images/christianna-note-v4.jpg","contentsNoteAlt":"A note from Christianna Casta. Food is a universal love language. The world is a beautiful table. Every culture, every ingredient, every flavor tells a story, of people, place, healing and connection. With love, Christianna Casta, founder of The Casta Effect. A healthier happier you knows no borders. Different places. Same divine energy. Food brings us home. Nourish today. Explore tomorrow.","effectNoteAlt":"A note from Christianna Casta, founder of The Casta Effect. Food is a universal love language. A healthier happier you knows no borders.","notePageAlt":"A note from Christianna Casta. Food is a universal love language. The world is a beautiful table. A healthier happier you knows no borders. Different places. Same divine energy. Food brings us home. Nourish today. Explore tomorrow. Christianna Casta, founder of The Casta Effect.","pathKicker":"The path","pathHeadline":"The world as a table.","pathBody":"A collection built around a simple idea: the most memorable food and drinks in the world often begin with fresh ingredients, a few confident flavors, and a ritual worth repeating. The recipes are intentionally approachable; the drinks are entirely non-alcoholic.","pathSignoff":"World Nectar · The Divine Table V","collectionKicker":"Thirty plates, then the nectar atlas","collectionTitle":"From the collection","contentsKicker":"World Nectar","contentsTitle":"Contents","contentsIntro":"A collection built around a simple idea: the most memorable food and drinks in the world often begin with fresh ingredients, a few confident flavors, and a ritual worth repeating. The recipes are intentionally approachable; the drinks are entirely non-alcoholic. Palmaïa drinks are original Casta Effect home versions, not the resort’s formulas.","livingStandard":"A HIGHER STANDARD OF LIVING","effectMark":"THE CASTA EFFECT","quote":"Let food be thy medicine, and let medicine be delicious.","closeLines":["NOURISH TODAY","RADIATE TOMORROW"],"effectHero":["Fuel. Radiate.","Live longer."],"effectIntro":"This book was written as a path, not a diet. Thirty easy plates from the world table, thirty non-alcoholic nectars, and the Palmaïa collection. Fresh ingredients, a few confident flavors, and a ritual worth repeating. These are original Casta Effect interpretations.","effectSignoff":"Nourish today. Radiate tomorrow.","effectCredit":"Christianna Casta · The Divine Table V","pillars":[{"name":"Food","line":"Nourishment without deprivation. Whole ingredients, treated with care, plated with intention."},{"name":"Body","line":"Protein, healthy fats, fiber and plants, the architecture of strength, glow and sustained energy."},{"name":"Mind","line":"A calm ritual in the kitchen. Meals that restore rather than overwhelm."},{"name":"Soul","line":"Honor the temple. Return to your power. Let the table be a higher way of living."}],"serveNote":"Use warm white plates or clear glasses. Finish with fresh herbs or citrus, and leave negative space so the plate looks intentional rather than crowded.","pageImages":{"book":"assets/sandwiches/cover.jpg","contents":"assets/sandwiches/dawn.jpg","recipes":"assets/sandwiches/stack.jpg","saved":"assets/sandwiches/garden.jpg","market":"assets/sandwiches/passage.jpg","effect":"assets/sandwiches/sea.jpg","note":"assets/images/intro.jpg"}},"siteEs":{"series":"The Casta Effect","title":"The Divine Table V","titleLines":["The Divine","Table V"],"subtitle":"Néctar del Mundo","byline":"Christianna Casta","description":"The Divine Table V por Christianna Casta · Néctar del Mundo.","themeColor":"#14110e","siteUrl":"https://thecastaeffect.com","coverImage":"assets/images/cover.jpg","introImage":"assets/images/intro.jpg","introAlt":"Terraza de una villa mediterránea con limones, ramas de olivo y el mar","marbleImage":"assets/images/marble-quote.jpg","noteImage":"assets/images/christianna-note-v4.jpg","contentsNoteAlt":"Una nota de Christianna Casta. La comida es un lenguaje universal del amor. El mundo es una mesa hermosa. Cada cultura, cada ingrediente, cada sabor cuenta una historia, de gente, lugar, sanación y conexión. Con amor, Christianna Casta, fundadora de The Casta Effect. Una versión de ti más sana y feliz no conoce fronteras. Lugares diferentes. La misma energía divina. La comida nos lleva a casa. Nutre hoy. Explora mañana.","effectNoteAlt":"Una nota de Christianna Casta, fundadora de The Casta Effect. La comida es un lenguaje universal del amor. Una versión de ti más sana y feliz no conoce fronteras.","notePageAlt":"Una nota de Christianna Casta. La comida es un lenguaje universal del amor. El mundo es una mesa hermosa. Una versión de ti más sana y feliz no conoce fronteras. Lugares diferentes. La misma energía divina. La comida nos lleva a casa. Nutre hoy. Explora mañana. Christianna Casta, fundadora de The Casta Effect.","pathKicker":"El camino","pathHeadline":"El mundo como una mesa.","pathBody":"Una colección construida alrededor de una idea simple: la comida y las bebidas más memorables del mundo suelen comenzar con ingredientes frescos, unos pocos sabores con confianza y un ritual que vale la pena repetir. Las recetas son intencionalmente accesibles; las bebidas son totalmente sin alcohol.","pathSignoff":"Néctar del Mundo · The Divine Table V","collectionKicker":"Treinta platos, y luego el atlas de néctares","collectionTitle":"De la colección","contentsKicker":"Néctar del Mundo","contentsTitle":"Índice","contentsIntro":"Una colección construida alrededor de una idea simple: la comida y las bebidas más memorables del mundo suelen comenzar con ingredientes frescos, unos pocos sabores con confianza y un ritual que vale la pena repetir. Las recetas son intencionalmente accesibles; las bebidas son totalmente sin alcohol. Las bebidas de Palmaïa son versiones caseras originales de The Casta Effect, no las fórmulas del resort.","livingStandard":"UN NIVEL DE VIDA MÁS ALTO","effectMark":"THE CASTA EFFECT","quote":"Que la comida sea tu medicina, y que la medicina sea deliciosa.","closeLines":["NUTRE HOY","IRRADIA MAÑANA"],"effectHero":["Nutre. Irradia.","Vive más."],"effectIntro":"Este libro fue escrito como un camino, no como una dieta. Treinta platos fáciles de la mesa del mundo, treinta néctares sin alcohol y la colección Palmaïa. Ingredientes frescos, unos pocos sabores con confianza y un ritual que vale la pena repetir. Estas son interpretaciones originales de The Casta Effect.","effectSignoff":"Nutre hoy. Irradia mañana.","effectCredit":"Christianna Casta · The Divine Table V","pillars":[{"line":"Nutrición sin privación. Ingredientes enteros, tratados con cuidado, servidos con intención.","name":"Comida"},{"line":"Proteína, grasas saludables, fibra y plantas, la arquitectura de la fuerza, el brillo y la energía sostenida.","name":"Cuerpo"},{"line":"Un ritual de calma en la cocina. Comidas que restauran en lugar de abrumar.","name":"Mente"},{"line":"Honra el templo. Vuelve a tu poder. Que la mesa sea una forma más elevada de vivir.","name":"Alma"}],"serveNote":"Usa platos blancos cálidos o vasos transparentes. Termina con hierbas frescas o cítricos, y deja espacio negativo para que el plato se vea intencional y no apretado.","pageImages":{"book":"assets/sandwiches/cover.jpg","contents":"assets/sandwiches/dawn.jpg","recipes":"assets/sandwiches/stack.jpg","saved":"assets/sandwiches/garden.jpg","market":"assets/sandwiches/passage.jpg","effect":"assets/sandwiches/sea.jpg","note":"assets/images/intro.jpg"}},"chEn":[{"id":"table","name":"Global Recipes","range":"01–30","line":"Thirty easy plates from the world table."},{"id":"nectar","name":"Nectar Atlas","range":"31–60","line":"Thirty non-alcoholic elixirs, refreshers and tonics."},{"id":"palmaia","name":"Palmaïa Nectars","range":"61–72","line":"Alcohol-free smoothies, juices, shots and botanical nectars."}],"chEs":[{"id":"table","line":"Treinta platos fáciles de la mesa del mundo.","name":"Recetas del Mundo","range":"01–30"},{"id":"nectar","line":"Treinta elixires, refrescos y tónicos sin alcohol.","name":"Atlas de Néctares","range":"31–60"},{"id":"palmaia","line":"Smoothies, jugos, shots y néctares botánicos sin alcohol.","name":"Néctares de Palmaïa","range":"61–72"}],"recipes":[{"n":1,"slug":"moqueca-express","title":"Moqueca Express","purpose":"Brazil · Seafood","chapter":"table","intro":"","servings":4,"unit":"serving","prep":null,"cook":null,"ingredients":["1 lb firm white fish or shrimp","1 red bell pepper, sliced","1 small onion, sliced","1 cup light coconut milk","1 cup crushed tomatoes","1 tbsp olive oil","1 lime","Cilantro, salt, pepper"],"steps":["Sauté onion and pepper in olive oil 4 minutes.","Add tomatoes and coconut milk; simmer 6 minutes.","Add seafood, cover and gently cook until done, 5–8 minutes. Finish with lime and cilantro."],"nutrition":{"cal":310,"protein":30,"carbs":14,"fat":15,"fiber":4},"image":"assets/images/nectar/moqueca-express.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":2,"slug":"pao-de-queijo-blender-bites","title":"Pão de Queijo Blender Bites","purpose":"Brazil · Bread","chapter":"table","intro":"","servings":6,"unit":"serving","prep":null,"cook":null,"ingredients":["1 cup tapioca flour","1/2 cup milk","1/3 cup olive oil","1 egg","3/4 cup grated Parmesan","Pinch salt"],"steps":["Blend everything until smooth.","Pour into a greased mini-muffin pan.","Bake at 400°F for 15–18 minutes until puffed and golden."],"nutrition":{"cal":255,"protein":7,"carbs":27,"fat":14,"fiber":1},"image":"assets/images/nectar/pao-de-queijo-blender-bites.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":3,"slug":"lemon-ricotta-pasta","title":"Lemon Ricotta Pasta","purpose":"Italy · Pasta","chapter":"table","intro":"","servings":4,"unit":"serving","prep":null,"cook":null,"ingredients":["10 oz spaghetti","1 cup ricotta","1 lemon, zest and juice","1/3 cup Parmesan","2 cups baby spinach","Black pepper","1/2 cup pasta water"],"steps":["Cook pasta; reserve water.","Stir ricotta, lemon and Parmesan together.","Toss hot pasta with ricotta mixture, spinach and enough pasta water to make it silky."],"nutrition":{"cal":455,"protein":20,"carbs":62,"fat":14,"fiber":4},"image":"assets/images/nectar/lemon-ricotta-pasta.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":4,"slug":"sheet-pan-caprese-chicken","title":"Sheet-Pan Caprese Chicken","purpose":"Italy · Chicken","chapter":"table","intro":"","servings":4,"unit":"serving","prep":null,"cook":null,"ingredients":["4 thin chicken breasts","2 cups cherry tomatoes","4 oz fresh mozzarella","Fresh basil","1 tbsp olive oil","Balsamic glaze","Salt and pepper"],"steps":["Roast seasoned chicken and tomatoes at 425°F for 15 minutes.","Top chicken with mozzarella; bake 3–5 minutes more.","Finish with basil and a light balsamic drizzle."],"nutrition":{"cal":360,"protein":45,"carbs":10,"fat":15,"fiber":2},"image":"assets/images/nectar/sheet-pan-caprese-chicken.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":5,"slug":"tortilla-espanola-shortcut","title":"Tortilla Española Shortcut","purpose":"Spain · Eggs","chapter":"table","intro":"","servings":4,"unit":"serving","prep":null,"cook":null,"ingredients":["1 lb Yukon Gold potatoes, thinly sliced","1 small onion, sliced","6 eggs","1 1/2 tbsp olive oil","Salt and pepper"],"steps":["Microwave potatoes with a splash of water until nearly tender.","Sauté onion and potatoes in olive oil.","Add beaten eggs and cook gently until almost set; broil briefly to finish the top."],"nutrition":{"cal":285,"protein":13,"carbs":28,"fat":14,"fiber":3},"image":"assets/images/nectar/tortilla-espanola-shortcut.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":6,"slug":"garlic-shrimp-tapas","title":"Garlic Shrimp Tapas","purpose":"Spain · Seafood","chapter":"table","intro":"","servings":4,"unit":"serving","prep":null,"cook":null,"ingredients":["1 lb shrimp","5 garlic cloves, sliced","1 1/2 tbsp olive oil","1/2 tsp smoked paprika","Pinch chili flakes","Parsley","Lemon"],"steps":["Warm oil and garlic until fragrant.","Add shrimp, paprika and chili; cook 2–3 minutes per side.","Finish with parsley and lemon."],"nutrition":{"cal":205,"protein":24,"carbs":5,"fat":10,"fiber":1},"image":"assets/images/nectar/garlic-shrimp-tapas.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":7,"slug":"chicken-souvlaki-bowls","title":"Chicken Souvlaki Bowls","purpose":"Greece · Chicken","chapter":"table","intro":"","servings":4,"unit":"serving","prep":null,"cook":null,"ingredients":["1 1/2 lb chicken breast, cubed","1 lemon","1 tbsp olive oil","1 tsp oregano","2 cups cooked rice or quinoa","Cucumber, tomato, red onion","Tzatziki"],"steps":["Toss chicken with lemon, oil and oregano.","Skewer or pan-sear until cooked through.","Serve over grains with vegetables and tzatziki."],"nutrition":{"cal":480,"protein":46,"carbs":48,"fat":12,"fiber":4},"image":"assets/images/nectar/chicken-souvlaki-bowls.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":8,"slug":"menemen","title":"Menemen","purpose":"Turkey · Eggs","chapter":"table","intro":"","servings":2,"unit":"serving","prep":null,"cook":null,"ingredients":["4 eggs","2 tomatoes, chopped","1 green pepper, chopped","1 tsp olive oil","1/2 tsp paprika","Parsley","Salt and pepper"],"steps":["Sauté pepper in olive oil.","Add tomatoes and cook until jammy.","Stir in eggs and cook softly; finish with parsley."],"nutrition":{"cal":220,"protein":14,"carbs":12,"fat":13,"fiber":3},"image":"assets/images/nectar/menemen.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":9,"slug":"apricot-chickpea-tagine","title":"Apricot Chickpea Tagine","purpose":"Morocco · Chickpeas","chapter":"table","intro":"","servings":4,"unit":"serving","prep":null,"cook":null,"ingredients":["2 cans chickpeas, drained","1 onion, diced","1 carrot, sliced","1 cup crushed tomatoes","1/2 cup dried apricots, chopped","1 tsp cumin","1 tsp cinnamon","2 cups broth","Cilantro"],"steps":["Sauté onion and carrot.","Add spices, chickpeas, tomatoes, apricots and broth.","Simmer 20 minutes until rich; finish with cilantro."],"nutrition":{"cal":390,"protein":16,"carbs":69,"fat":6,"fiber":15},"image":"assets/images/nectar/apricot-chickpea-tagine.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":10,"slug":"chermoula-salmon","title":"Chermoula Salmon","purpose":"Morocco · Salmon","chapter":"table","intro":"","servings":4,"unit":"serving","prep":null,"cook":null,"ingredients":["4 salmon fillets","1 cup cilantro and parsley","2 garlic cloves","1 lemon","1 tsp cumin","1 tsp paprika","1 tbsp olive oil"],"steps":["Blend herbs, garlic, lemon, spices and oil.","Spread over salmon.","Bake at 425°F for 10–12 minutes."],"nutrition":{"cal":365,"protein":35,"carbs":4,"fat":23,"fiber":1},"image":"assets/images/nectar/chermoula-salmon.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":11,"slug":"shakshuka","title":"Shakshuka","purpose":"Israel · Eggs","chapter":"table","intro":"","servings":4,"unit":"serving","prep":null,"cook":null,"ingredients":["6 eggs","1 can crushed tomatoes","1 red pepper, diced","1 onion, diced","1 tsp cumin","1 tsp paprika","Parsley or cilantro"],"steps":["Sauté onion and pepper.","Add tomatoes and spices; simmer 10 minutes.","Make wells, crack in eggs, cover and cook until whites set."],"nutrition":{"cal":235,"protein":13,"carbs":18,"fat":12,"fiber":4},"image":"assets/images/nectar/shakshuka.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":12,"slug":"sabich-inspired-pita","title":"Sabich-Inspired Pita","purpose":"Israel · Pita","chapter":"table","intro":"","servings":4,"unit":"serving","prep":null,"cook":null,"ingredients":["4 whole-wheat pitas","1 eggplant, cubed","4 hard-boiled eggs","1 cucumber, diced","1 tomato, diced","2 tbsp tahini","Lemon","Parsley"],"steps":["Roast eggplant at 425°F until browned.","Fill warm pitas with eggplant, egg, cucumber and tomato.","Drizzle with lemony tahini and parsley."],"nutrition":{"cal":410,"protein":17,"carbs":57,"fat":14,"fiber":11},"image":"assets/images/nectar/sabich-inspired-pita.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":13,"slug":"lemon-garlic-chicken-tawook","title":"Lemon Garlic Chicken Tawook","purpose":"Lebanon · Chicken","chapter":"table","intro":"","servings":4,"unit":"serving","prep":null,"cook":null,"ingredients":["1 1/2 lb chicken breast, cubed","1/3 cup Greek yogurt","1 lemon","3 garlic cloves","1 tsp paprika","1 tsp oregano"],"steps":["Mix yogurt, lemon, garlic and spices.","Marinate chicken 20 minutes.","Skewer or pan-sear until browned and cooked through."],"nutrition":{"cal":300,"protein":48,"carbs":7,"fat":8,"fiber":1},"image":"assets/images/nectar/lemon-garlic-chicken-tawook.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":14,"slug":"coconut-tomato-chicken-curry","title":"Coconut Tomato Chicken Curry","purpose":"India · Curry","chapter":"table","intro":"","servings":4,"unit":"serving","prep":null,"cook":null,"ingredients":["1 1/2 lb chicken breast, cubed","1 onion","1 tbsp curry powder","1 cup crushed tomatoes","3/4 cup light coconut milk","2 cups spinach","Cilantro"],"steps":["Sauté onion and curry powder.","Add chicken and brown lightly.","Add tomatoes and coconut milk; simmer 12 minutes. Stir in spinach."],"nutrition":{"cal":360,"protein":47,"carbs":15,"fat":12,"fiber":4},"image":"assets/images/nectar/coconut-tomato-chicken-curry.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":15,"slug":"masala-lentil-dal","title":"Masala Lentil Dal","purpose":"India · Lentils","chapter":"table","intro":"","servings":4,"unit":"serving","prep":null,"cook":null,"ingredients":["1 cup red lentils","1 can diced tomatoes","1 tsp cumin","1 tsp turmeric","1 tsp garam masala","3 cups broth","1 cup spinach","Lemon"],"steps":["Combine lentils, tomatoes, spices and broth.","Simmer 18–20 minutes until creamy.","Stir in spinach and finish with lemon."],"nutrition":{"cal":330,"protein":19,"carbs":55,"fat":5,"fiber":13},"image":"assets/images/nectar/masala-lentil-dal.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":16,"slug":"basil-chicken","title":"Basil Chicken","purpose":"Thailand · Chicken","chapter":"table","intro":"","servings":4,"unit":"serving","prep":null,"cook":null,"ingredients":["1 1/4 lb ground chicken","4 garlic cloves","1 red chili, optional","1 tbsp low-sodium soy sauce","1 tbsp fish sauce","1 tsp honey","2 cups Thai basil or regular basil"],"steps":["Brown chicken with garlic and chili.","Add soy, fish sauce and honey.","Fold in basil until just wilted."],"nutrition":{"cal":300,"protein":30,"carbs":8,"fat":16,"fiber":1},"image":"assets/images/nectar/basil-chicken.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":17,"slug":"coconut-lime-shrimp-soup","title":"Coconut Lime Shrimp Soup","purpose":"Thailand · Soup","chapter":"table","intro":"","servings":4,"unit":"serving","prep":null,"cook":null,"ingredients":["1 lb shrimp","4 cups broth","1 cup light coconut milk","1 stalk lemongrass or zest of 1 lime","1 tbsp grated ginger","8 oz mushrooms","1 lime","Cilantro"],"steps":["Simmer broth, coconut milk, ginger, lemongrass and mushrooms 8 minutes.","Add shrimp and cook 3–4 minutes.","Finish with lime and cilantro."],"nutrition":{"cal":245,"protein":26,"carbs":12,"fat":10,"fiber":2},"image":"assets/images/nectar/coconut-lime-shrimp-soup.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":18,"slug":"lemongrass-chicken-lettuce-cups","title":"Lemongrass Chicken Lettuce Cups","purpose":"Vietnam · Chicken","chapter":"table","intro":"","servings":4,"unit":"serving","prep":null,"cook":null,"ingredients":["1 1/4 lb ground chicken","1 tbsp minced lemongrass","2 garlic cloves","1 tbsp soy sauce","1 tsp honey","Butter lettuce","Cucumber and herbs"],"steps":["Brown chicken with lemongrass and garlic.","Season with soy and honey.","Spoon into lettuce cups with cucumber and herbs."],"nutrition":{"cal":275,"protein":29,"carbs":9,"fat":14,"fiber":2},"image":"assets/images/nectar/lemongrass-chicken-lettuce-cups.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":19,"slug":"miso-sesame-soba","title":"Miso Sesame Soba","purpose":"Japan · Noodles","chapter":"table","intro":"","servings":4,"unit":"serving","prep":null,"cook":null,"ingredients":["8 oz soba noodles","1 tbsp white miso","1 tbsp sesame oil","1 tbsp rice vinegar","1 tsp honey","1 cucumber, ribbons","2 scallions","Sesame seeds"],"steps":["Cook and rinse soba.","Whisk miso, sesame oil, vinegar and honey with 2 tbsp water.","Toss noodles with dressing, cucumber and scallions."],"nutrition":{"cal":300,"protein":10,"carbs":47,"fat":9,"fiber":5},"image":"assets/images/nectar/miso-sesame-soba.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":20,"slug":"gochujang-turkey-rice-bowls","title":"Gochujang Turkey Rice Bowls","purpose":"Korea · Turkey","chapter":"table","intro":"","servings":4,"unit":"serving","prep":null,"cook":null,"ingredients":["1 1/4 lb ground turkey","1 tbsp gochujang","1 tbsp soy sauce","1 tsp honey","2 cups cooked rice","Shredded carrots and cucumber","Scallions"],"steps":["Brown turkey.","Stir in gochujang, soy and honey.","Serve over rice with crisp vegetables."],"nutrition":{"cal":445,"protein":34,"carbs":52,"fat":11,"fiber":4},"image":"assets/images/nectar/gochujang-turkey-rice-bowls.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":21,"slug":"ginger-scallion-fish","title":"Ginger Scallion Fish","purpose":"China · Fish","chapter":"table","intro":"","servings":4,"unit":"serving","prep":null,"cook":null,"ingredients":["4 white-fish fillets","2 tbsp low-sodium soy sauce","1 tbsp grated ginger","4 scallions, sliced","1 tsp sesame oil","Lime or rice vinegar"],"steps":["Place fish in a shallow baking dish.","Top with soy, ginger and scallions.","Bake at 400°F for 10–12 minutes; finish with sesame oil and lime."],"nutrition":{"cal":220,"protein":33,"carbs":4,"fat":8,"fiber":1},"image":"assets/images/nectar/ginger-scallion-fish.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":22,"slug":"peanut-lime-chicken-satay","title":"Peanut Lime Chicken Satay","purpose":"Indonesia · Chicken","chapter":"table","intro":"","servings":4,"unit":"serving","prep":null,"cook":null,"ingredients":["1 1/2 lb chicken tenders","2 tbsp peanut butter","1 tbsp soy sauce","1 lime","1 tsp honey","1/2 tsp curry powder","Cucumber"],"steps":["Whisk peanut butter, soy, lime, honey and curry with warm water.","Coat chicken lightly, reserving some sauce.","Grill or sear chicken; serve with cucumber and reserved sauce."],"nutrition":{"cal":350,"protein":48,"carbs":8,"fat":14,"fiber":2},"image":"assets/images/nectar/peanut-lime-chicken-satay.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":23,"slug":"chicken-adobo-express","title":"Chicken Adobo Express","purpose":"Philippines · Chicken","chapter":"table","intro":"","servings":4,"unit":"serving","prep":null,"cook":null,"ingredients":["1 1/2 lb boneless chicken thighs","1/3 cup soy sauce","1/3 cup rice vinegar","4 garlic cloves","2 bay leaves","1 tsp black pepper","1 tsp honey"],"steps":["Combine everything in a skillet.","Simmer covered 15 minutes.","Uncover and reduce sauce until glossy."],"nutrition":{"cal":355,"protein":39,"carbs":8,"fat":18,"fiber":1},"image":"assets/images/nectar/chicken-adobo-express.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":24,"slug":"chicken-tinga-tostadas","title":"Chicken Tinga Tostadas","purpose":"Mexico · Chicken","chapter":"table","intro":"","servings":4,"unit":"serving","prep":null,"cook":null,"ingredients":["2 cups shredded chicken","1 cup crushed tomatoes","1 chipotle in adobo","1/2 onion, sliced","8 baked tostadas","Avocado, cilantro, lime"],"steps":["Sauté onion.","Add tomatoes, chipotle and chicken; simmer 8 minutes.","Pile onto tostadas with avocado, cilantro and lime."],"nutrition":{"cal":445,"protein":33,"carbs":49,"fat":15,"fiber":9},"image":"assets/images/nectar/chicken-tinga-tostadas.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":25,"slug":"green-chicken-aji-bowls","title":"Green Chicken Aji Bowls","purpose":"Peru · Chicken","chapter":"table","intro":"","servings":4,"unit":"serving","prep":null,"cook":null,"ingredients":["1 1/2 lb chicken breast","1 jalapeño","1 cup cilantro","1/2 cup Greek yogurt","1 lime","1 garlic clove","Cooked rice and sliced cucumber"],"steps":["Sear seasoned chicken and slice.","Blend jalapeño, cilantro, yogurt, lime and garlic.","Serve chicken over rice with cucumber and green sauce."],"nutrition":{"cal":500,"protein":49,"carbs":50,"fat":12,"fiber":3},"image":"assets/images/nectar/green-chicken-aji-bowls.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":26,"slug":"chimichurri-skirt-steak","title":"Chimichurri Skirt Steak","purpose":"Argentina · Steak","chapter":"table","intro":"","servings":4,"unit":"serving","prep":null,"cook":null,"ingredients":["1 1/2 lb skirt steak","1 cup parsley","2 tbsp red wine vinegar","2 garlic cloves","1 tbsp olive oil","1/2 tsp chili flakes","Salt"],"steps":["Sear steak 3–4 minutes per side; rest.","Chop parsley with vinegar, garlic, oil and chili.","Slice steak across the grain and spoon over chimichurri."],"nutrition":{"cal":430,"protein":43,"carbs":3,"fat":27,"fiber":1},"image":"assets/images/nectar/chimichurri-skirt-steak.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":27,"slug":"dijon-herb-chicken","title":"Dijon Herb Chicken","purpose":"France · Chicken","chapter":"table","intro":"","servings":4,"unit":"serving","prep":null,"cook":null,"ingredients":["4 chicken breasts","1 tbsp Dijon","1 tsp thyme","1 tsp olive oil","1/2 cup broth","1/4 cup Greek yogurt","Lemon"],"steps":["Sear chicken in olive oil.","Add broth, Dijon and thyme; simmer until chicken is done.","Remove from heat and stir in yogurt; finish with lemon."],"nutrition":{"cal":285,"protein":47,"carbs":5,"fat":8,"fiber":1},"image":"assets/images/nectar/dijon-herb-chicken.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":28,"slug":"jerk-pineapple-chicken","title":"Jerk Pineapple Chicken","purpose":"Caribbean · Chicken","chapter":"table","intro":"","servings":4,"unit":"serving","prep":null,"cook":null,"ingredients":["1 1/2 lb chicken breast","1 cup pineapple chunks","1 tbsp jerk seasoning","1 tsp olive oil","1 lime","Scallions"],"steps":["Season chicken with jerk spice and oil.","Sear until nearly cooked; add pineapple.","Cook until caramelized and finish with lime and scallions."],"nutrition":{"cal":320,"protein":48,"carbs":15,"fat":7,"fiber":2},"image":"assets/images/nectar/jerk-pineapple-chicken.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":29,"slug":"ahi-poke-bowl","title":"Ahi Poke Bowl","purpose":"Hawaii · Fish","chapter":"table","intro":"","servings":4,"unit":"serving","prep":null,"cook":null,"ingredients":["1 lb sushi-grade ahi tuna, cubed","1 tbsp soy sauce","1 tsp sesame oil","1 tsp rice vinegar","2 cups cooked rice","Cucumber, avocado, scallions","Sesame seeds"],"steps":["Toss tuna with soy, sesame oil and vinegar.","Divide rice among bowls.","Top with tuna, cucumber, avocado, scallions and sesame."],"nutrition":{"cal":455,"protein":33,"carbs":52,"fat":13,"fiber":6},"image":"assets/images/nectar/ahi-poke-bowl.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":30,"slug":"berbere-chickpea-skillet","title":"Berbere Chickpea Skillet","purpose":"Ethiopia · Chickpeas","chapter":"table","intro":"","servings":4,"unit":"serving","prep":null,"cook":null,"ingredients":["2 cans chickpeas","1 onion, diced","1 can diced tomatoes","1 tsp berbere spice, or to taste","2 cups spinach","1 tsp olive oil","Lemon"],"steps":["Sauté onion in olive oil.","Add berbere, chickpeas and tomatoes; simmer 12 minutes.","Stir in spinach and finish with lemon."],"nutrition":{"cal":335,"protein":16,"carbs":55,"fat":7,"fiber":14},"image":"assets/images/nectar/berbere-chickpea-skillet.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":31,"slug":"metztli-blue-pineapple-nectar","title":"Metztli · Blue Pineapple Nectar","purpose":"Palmaïa-inspired · Mexico","chapter":"nectar","intro":"An original Casta Effect home version inspired by reported Palmaïa flavors, not the resort's formula.","servings":1,"unit":"glass","prep":null,"cook":null,"ingredients":["1 cup pineapple","1/2 cup cold water","1 tbsp lime juice","1/2 tsp grated ginger","1/2 tsp blue spirulina","1–2 tsp honey or agave","Pinch cardamom"],"steps":["Blend everything except spirulina.","Whisk spirulina with a spoonful of water.","Pour over ice and layer the blue spirulina slowly."],"nutrition":{"cal":0,"protein":0,"carbs":0,"fat":0,"fiber":0},"image":"assets/images/nectar/metztli-blue-pineapple-nectar.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":32,"slug":"kuxtal-jicama-passion-coconut-fizz","title":"Kuxtal · Jicama Passion Coconut Fizz","purpose":"Palmaïa-inspired · Mexico","chapter":"nectar","intro":"An original Casta Effect home version inspired by reported Palmaïa flavors, not the resort's formula.","servings":1,"unit":"glass","prep":null,"cook":null,"ingredients":["1/2 cup jicama juice or blended strained jicama","2 tbsp passion-fruit purée","1 tsp ginger-honey syrup","1/2 cup sparkling water","Pinch black salt","2 tbsp coconut foam"],"steps":["Shake jicama, passion fruit and ginger-honey with ice.","Strain over fresh ice and top with sparkling water.","Finish with black salt and coconut foam."],"nutrition":{"cal":0,"protein":0,"carbs":0,"fat":0,"fiber":0},"image":"assets/images/nectar/kuxtal-jicama-passion-coconut-fizz.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":33,"slug":"cocoreyes-coconut-lime-cloud","title":"Cocoreyes · Coconut Lime Cloud","purpose":"Palmaïa-inspired · Mexico","chapter":"nectar","intro":"An original Casta Effect home version inspired by reported Palmaïa flavors, not the resort's formula.","servings":1,"unit":"glass","prep":null,"cook":null,"ingredients":["1/2 cup coconut water","1/3 cup oat milk","2 tbsp coconut cream","1 1/2 tbsp lime juice","Ice"],"steps":["Shake vigorously with ice.","Strain over crushed ice.","Garnish with lime."],"nutrition":{"cal":0,"protein":0,"carbs":0,"fat":0,"fiber":0},"image":"assets/images/nectar/cocoreyes-coconut-lime-cloud.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":34,"slug":"eolo-watermelon-pineapple-cooler","title":"Eolo Watermelon Pineapple Cooler","purpose":"Palmaïa-reported · Cooler","chapter":"nectar","intro":"An original Casta Effect home version inspired by reported Palmaïa flavors, not the resort's formula.","servings":1,"unit":"glass","prep":null,"cook":null,"ingredients":["1 cup watermelon","1/2 cup pineapple","2 tbsp unsweetened cranberry juice","1 tbsp lime","Ice"],"steps":["Blend fruit and lime.","Strain if desired.","Pour over ice and float cranberry juice."],"nutrition":{"cal":0,"protein":0,"carbs":0,"fat":0,"fiber":0},"image":"assets/images/nectar/eolo-watermelon-pineapple-cooler.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":35,"slug":"eolo-passion-pineapple-refresher","title":"Eolo Passion Pineapple Refresher","purpose":"Palmaïa-reported · Refresher","chapter":"nectar","intro":"An original Casta Effect home version inspired by reported Palmaïa flavors, not the resort's formula.","servings":1,"unit":"glass","prep":null,"cook":null,"ingredients":["1/2 cup pineapple juice","2 tbsp passion-fruit purée","1 tbsp lime juice","1/2 cup sparkling water","Mint"],"steps":["Shake pineapple, passion fruit and lime.","Pour over ice.","Top with sparkling water and mint."],"nutrition":{"cal":0,"protein":0,"carbs":0,"fat":0,"fiber":0},"image":"assets/images/nectar/eolo-passion-pineapple-refresher.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":36,"slug":"agua-de-coco-com-limao","title":"Água de Coco com Limão","purpose":"Brazil · Cooler","chapter":"nectar","intro":"","servings":1,"unit":"glass","prep":null,"cook":null,"ingredients":["1 cup chilled coconut water","1 tbsp lime juice","Lime wheel","Ice"],"steps":["Stir coconut water and lime.","Serve very cold over ice."],"nutrition":{"cal":0,"protein":0,"carbs":0,"fat":0,"fiber":0},"image":"assets/images/nectar/agua-de-coco-com-limao.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":37,"slug":"brazilian-passion-fruit-limonada","title":"Brazilian Passion-Fruit Limonada","purpose":"Brazil · Limonada","chapter":"nectar","intro":"","servings":2,"unit":"glass","prep":null,"cook":null,"ingredients":["1/3 cup passion-fruit pulp","1 lemon, peeled and seeded","2 cups cold water","1–2 tbsp honey","Ice"],"steps":["Blend briefly.","Strain if desired.","Serve over ice."],"nutrition":{"cal":0,"protein":0,"carbs":0,"fat":0,"fiber":0},"image":"assets/images/nectar/brazilian-passion-fruit-limonada.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":38,"slug":"abacaxi-com-hortela","title":"Abacaxi com Hortelã","purpose":"Brazil · Pineapple","chapter":"nectar","intro":"","servings":2,"unit":"glass","prep":null,"cook":null,"ingredients":["1 1/2 cups pineapple","8 mint leaves","2 cups cold water","1 lime","Ice"],"steps":["Blend pineapple, mint, water and lime.","Strain if desired and serve cold."],"nutrition":{"cal":0,"protein":0,"carbs":0,"fat":0,"fiber":0},"image":"assets/images/nectar/abacaxi-com-hortela.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":39,"slug":"agua-de-valencia-zero-proof","title":"Agua de Valencia Zero-Proof","purpose":"Spain · Spritz","chapter":"nectar","intro":"","servings":1,"unit":"glass","prep":null,"cook":null,"ingredients":["1 cup fresh orange juice","1/2 cup sparkling water","1 tbsp lemon juice","Orange slices","Ice"],"steps":["Combine over ice.","Top with sparkling water.","Garnish with orange."],"nutrition":{"cal":0,"protein":0,"carbs":0,"fat":0,"fiber":0},"image":"assets/images/nectar/agua-de-valencia-zero-proof.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":40,"slug":"spanish-lemon-mint-granizado","title":"Spanish Lemon-Mint Granizado","purpose":"Spain · Granizado","chapter":"nectar","intro":"","servings":2,"unit":"glass","prep":null,"cook":null,"ingredients":["1/2 cup lemon juice","2 cups water","2 tbsp honey","Handful mint","2 cups ice"],"steps":["Blend everything until slushy.","Serve immediately."],"nutrition":{"cal":0,"protein":0,"carbs":0,"fat":0,"fiber":0},"image":"assets/images/nectar/spanish-lemon-mint-granizado.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":41,"slug":"italian-limonata-al-basilico","title":"Italian Limonata al Basilico","purpose":"Italy · Limonata","chapter":"nectar","intro":"","servings":2,"unit":"glass","prep":null,"cook":null,"ingredients":["1/3 cup lemon juice","2 cups sparkling water","6 basil leaves","1–2 tbsp honey","Ice"],"steps":["Muddle basil with honey and lemon.","Add ice and sparkling water."],"nutrition":{"cal":0,"protein":0,"carbs":0,"fat":0,"fiber":0},"image":"assets/images/nectar/italian-limonata-al-basilico.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":42,"slug":"italian-peach-rosemary-spritz","title":"Italian Peach Rosemary Spritz","purpose":"Italy · Spritz","chapter":"nectar","intro":"","servings":1,"unit":"glass","prep":null,"cook":null,"ingredients":["1 ripe peach","1 tsp lemon juice","1 small rosemary sprig","1 cup sparkling water","Ice"],"steps":["Muddle peach and lemon.","Add ice and sparkling water.","Clap rosemary and garnish."],"nutrition":{"cal":0,"protein":0,"carbs":0,"fat":0,"fiber":0},"image":"assets/images/nectar/italian-peach-rosemary-spritz.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":43,"slug":"yuzu-ginger-sparkler","title":"Yuzu Ginger Sparkler","purpose":"Japan · Sparkler","chapter":"nectar","intro":"","servings":1,"unit":"glass","prep":null,"cook":null,"ingredients":["2 tbsp yuzu juice or lemon-lime blend","1 tsp grated ginger","1 tsp honey","1 cup sparkling water","Ice"],"steps":["Stir juice, ginger and honey.","Strain over ice.","Top with sparkling water."],"nutrition":{"cal":0,"protein":0,"carbs":0,"fat":0,"fiber":0},"image":"assets/images/nectar/yuzu-ginger-sparkler.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":44,"slug":"matcha-coconut-cloud","title":"Matcha Coconut Cloud","purpose":"Japan · Matcha","chapter":"nectar","intro":"","servings":1,"unit":"glass","prep":null,"cook":null,"ingredients":["1 tsp matcha","1/4 cup warm water","3/4 cup coconut water","2 tbsp oat milk","1 tsp honey","Ice"],"steps":["Whisk matcha with warm water.","Pour over ice with coconut water.","Float oat milk."],"nutrition":{"cal":0,"protein":0,"carbs":0,"fat":0,"fiber":0},"image":"assets/images/nectar/matcha-coconut-cloud.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":45,"slug":"thai-lemongrass-lime-cooler","title":"Thai Lemongrass Lime Cooler","purpose":"Thailand · Cooler","chapter":"nectar","intro":"","servings":1,"unit":"glass","prep":null,"cook":null,"ingredients":["1 stalk lemongrass, bruised","1 cup hot water","1 tbsp lime juice","1 tsp honey","1/2 cup sparkling water","Ice"],"steps":["Steep lemongrass 8 minutes and cool.","Add lime and honey.","Serve over ice topped with sparkling water."],"nutrition":{"cal":0,"protein":0,"carbs":0,"fat":0,"fiber":0},"image":"assets/images/nectar/thai-lemongrass-lime-cooler.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":46,"slug":"thai-butterfly-pea-limeade","title":"Thai Butterfly Pea Limeade","purpose":"Thailand · Limeade","chapter":"nectar","intro":"","servings":1,"unit":"glass","prep":null,"cook":null,"ingredients":["1 tsp butterfly-pea tea","1 cup hot water","1 1/2 tbsp lime juice","1 tsp honey","Ice"],"steps":["Steep tea 5 minutes and cool.","Pour over ice.","Add lime at the table to transform the color."],"nutrition":{"cal":0,"protein":0,"carbs":0,"fat":0,"fiber":0},"image":"assets/images/nectar/thai-butterfly-pea-limeade.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":47,"slug":"vietnamese-lime-mint-soda","title":"Vietnamese Lime Mint Soda","purpose":"Vietnam · Soda","chapter":"nectar","intro":"","servings":1,"unit":"glass","prep":null,"cook":null,"ingredients":["2 tbsp lime juice","1 tsp honey","8 mint leaves","1 cup sparkling water","Ice"],"steps":["Muddle mint with lime and honey.","Add ice and sparkling water."],"nutrition":{"cal":0,"protein":0,"carbs":0,"fat":0,"fiber":0},"image":"assets/images/nectar/vietnamese-lime-mint-soda.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":48,"slug":"korean-omija-berry-fizz","title":"Korean Omija Berry Fizz","purpose":"Korea · Fizz","chapter":"nectar","intro":"","servings":1,"unit":"glass","prep":null,"cook":null,"ingredients":["2 tbsp omija berry concentrate or unsweetened berry concentrate","1 tsp lemon juice","1 cup sparkling water","Ice"],"steps":["Combine concentrate and lemon over ice.","Top with sparkling water."],"nutrition":{"cal":0,"protein":0,"carbs":0,"fat":0,"fiber":0},"image":"assets/images/nectar/korean-omija-berry-fizz.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":49,"slug":"moroccan-mint-tea","title":"Moroccan Mint Tea","purpose":"Morocco · Tea","chapter":"nectar","intro":"","servings":2,"unit":"glass","prep":null,"cook":null,"ingredients":["1 tsp green tea","Large handful fresh mint","2 cups hot water","Honey to taste"],"steps":["Steep green tea 2 minutes.","Add mint and steep 3 minutes more.","Sweeten lightly and pour from height."],"nutrition":{"cal":0,"protein":0,"carbs":0,"fat":0,"fiber":0},"image":"assets/images/nectar/moroccan-mint-tea.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":50,"slug":"moroccan-orange-blossom-lemonade","title":"Moroccan Orange Blossom Lemonade","purpose":"Morocco · Lemonade","chapter":"nectar","intro":"","servings":2,"unit":"glass","prep":null,"cook":null,"ingredients":["1/3 cup lemon juice","2 cups cold water","1 tsp orange-blossom water","1–2 tbsp honey","Mint","Ice"],"steps":["Stir everything together.","Chill and serve with mint."],"nutrition":{"cal":0,"protein":0,"carbs":0,"fat":0,"fiber":0},"image":"assets/images/nectar/moroccan-orange-blossom-lemonade.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":51,"slug":"israeli-limonana","title":"Israeli Limonana","purpose":"Israel · Mint","chapter":"nectar","intro":"","servings":2,"unit":"glass","prep":null,"cook":null,"ingredients":["1/3 cup lemon juice","1 packed cup mint","2 cups cold water","1–2 tbsp honey","2 cups ice"],"steps":["Blend until frosty and bright green.","Serve immediately."],"nutrition":{"cal":0,"protein":0,"carbs":0,"fat":0,"fiber":0},"image":"assets/images/nectar/israeli-limonana.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":52,"slug":"persian-rose-pomegranate-fizz","title":"Persian Rose Pomegranate Fizz","purpose":"Iran / Persia · Fizz","chapter":"nectar","intro":"","servings":1,"unit":"glass","prep":null,"cook":null,"ingredients":["1/2 cup pomegranate juice","1 tsp rose water","1 tsp lime juice","1/2 cup sparkling water","Ice"],"steps":["Combine juice, rose water and lime over ice.","Top with sparkling water."],"nutrition":{"cal":0,"protein":0,"carbs":0,"fat":0,"fiber":0},"image":"assets/images/nectar/persian-rose-pomegranate-fizz.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":53,"slug":"indian-mango-lassi-light","title":"Indian Mango Lassi Light","purpose":"India · Lassi","chapter":"nectar","intro":"","servings":1,"unit":"glass","prep":null,"cook":null,"ingredients":["1 cup mango","3/4 cup plain Greek yogurt","1/2 cup cold water","Pinch cardamom","Ice"],"steps":["Blend until silky.","Serve very cold."],"nutrition":{"cal":0,"protein":0,"carbs":0,"fat":0,"fiber":0},"image":"assets/images/nectar/indian-mango-lassi-light.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":54,"slug":"indian-nimbu-pani","title":"Indian Nimbu Pani","purpose":"India · Lime","chapter":"nectar","intro":"","servings":1,"unit":"glass","prep":null,"cook":null,"ingredients":["2 tbsp lemon or lime juice","1 1/2 cups cold water","1 tsp honey","Pinch black salt","Pinch roasted cumin","Ice"],"steps":["Stir until honey dissolves.","Serve over ice."],"nutrition":{"cal":0,"protein":0,"carbs":0,"fat":0,"fiber":0},"image":"assets/images/nectar/indian-nimbu-pani.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":55,"slug":"mexican-agua-de-jamaica","title":"Mexican Agua de Jamaica","purpose":"Mexico · Hibiscus","chapter":"nectar","intro":"","servings":3,"unit":"glass","prep":null,"cook":null,"ingredients":["1/3 cup dried hibiscus","3 cups hot water","1–2 tbsp honey","Lime","Ice"],"steps":["Steep hibiscus 10 minutes.","Strain, sweeten lightly and cool.","Serve over ice with lime."],"nutrition":{"cal":0,"protein":0,"carbs":0,"fat":0,"fiber":0},"image":"assets/images/nectar/mexican-agua-de-jamaica.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":56,"slug":"mexican-cucumber-lime-agua-fresca","title":"Mexican Cucumber Lime Agua Fresca","purpose":"Mexico · Agua Fresca","chapter":"nectar","intro":"","servings":2,"unit":"glass","prep":null,"cook":null,"ingredients":["1 cucumber","2 tbsp lime juice","2 cups cold water","1 tsp honey","Ice"],"steps":["Blend until smooth.","Strain if desired and serve cold."],"nutrition":{"cal":0,"protein":0,"carbs":0,"fat":0,"fiber":0},"image":"assets/images/nectar/mexican-cucumber-lime-agua-fresca.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":57,"slug":"caribbean-pineapple-ginger-swizzle","title":"Caribbean Pineapple Ginger Swizzle","purpose":"Caribbean · Swizzle","chapter":"nectar","intro":"","servings":1,"unit":"glass","prep":null,"cook":null,"ingredients":["3/4 cup pineapple juice","1 tsp fresh ginger juice","1 tbsp lime juice","1/2 cup sparkling water","Mint","Ice"],"steps":["Shake pineapple, ginger and lime.","Pour over crushed ice and top with sparkling water."],"nutrition":{"cal":0,"protein":0,"carbs":0,"fat":0,"fiber":0},"image":"assets/images/nectar/caribbean-pineapple-ginger-swizzle.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":58,"slug":"hawaiian-guava-lime-cooler","title":"Hawaiian Guava Lime Cooler","purpose":"Hawaii · Cooler","chapter":"nectar","intro":"","servings":1,"unit":"glass","prep":null,"cook":null,"ingredients":["3/4 cup guava nectar, preferably no-sugar-added","1 tbsp lime juice","1/2 cup coconut water","Ice"],"steps":["Stir over ice.","Garnish with lime."],"nutrition":{"cal":0,"protein":0,"carbs":0,"fat":0,"fiber":0},"image":"assets/images/nectar/hawaiian-guava-lime-cooler.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":59,"slug":"greek-honey-lemon-mountain-tea","title":"Greek Honey Lemon Mountain Tea","purpose":"Greece · Tea","chapter":"nectar","intro":"","servings":2,"unit":"glass","prep":null,"cook":null,"ingredients":["2 tsp Greek mountain tea or herbal tea","2 cups hot water","1 lemon slice","1 tsp honey"],"steps":["Steep tea 7 minutes.","Add lemon and honey."],"nutrition":{"cal":0,"protein":0,"carbs":0,"fat":0,"fiber":0},"image":"assets/images/nectar/greek-honey-lemon-mountain-tea.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":60,"slug":"golden-ginger-turmeric-honey-tonic","title":"Golden Ginger Turmeric Honey Tonic","purpose":"Global · Tonic","chapter":"nectar","intro":"","servings":2,"unit":"glass","prep":null,"cook":null,"ingredients":["2 cups water","1 inch ginger","1/2 tsp turmeric","1 tbsp lemon juice","1–2 tsp honey","Pinch black pepper"],"steps":["Simmer ginger and turmeric 8 minutes.","Strain and cool slightly.","Add lemon, honey and a tiny pinch of pepper."],"nutrition":{"cal":0,"protein":0,"carbs":0,"fat":0,"fiber":0},"image":"assets/images/nectar/golden-ginger-turmeric-honey-tonic.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":61,"slug":"crazy-deep","title":"Crazy Deep","purpose":"Palmaïa · Smoothie","chapter":"palmaia","intro":"Creamy berries, banana and almond milk. The resort's optional aged-rum add-on is omitted.","servings":1,"unit":"glass","prep":null,"cook":null,"ingredients":["1 cup unsweetened almond milk","1/2 cup raspberries","1/2 cup strawberries","1/2 medium banana","2 tsp agave syrup","Ice as desired"],"steps":["Blend all ingredients until completely smooth.","Add ice and blend again for a colder, thicker texture.","Pour into a chilled glass and serve immediately."],"nutrition":{"cal":245,"protein":4,"carbs":48,"fat":5,"fiber":9},"image":"assets/images/nectar/crazy-deep.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":62,"slug":"the-plant","title":"The Plant","purpose":"Palmaïa · Nectar","chapter":"palmaia","intro":"Bright citrus and chamomile with a silky botanical foam. The optional vodka add-on is omitted.","servings":1,"unit":"glass","prep":null,"cook":null,"ingredients":["3/4 cup fresh orange juice","1 tbsp fresh lime juice","2 tbsp strong chilled chamomile reduction","2 tbsp aquafaba","Freshly grated nutmeg","Ice"],"steps":["Add orange juice, lime, chamomile and aquafaba to a shaker with ice.","Shake vigorously for 15–20 seconds until cold and foamy.","Double-strain and finish with freshly grated nutmeg."],"nutrition":{"cal":120,"protein":2,"carbs":25,"fat":1,"fiber":1},"image":"assets/images/nectar/the-plant.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":63,"slug":"mezcaliha","title":"Mezcali'ha","purpose":"Palmaïa · Nectar","chapter":"palmaia","intro":"Smoky, floral, bitter and citrus-forward. The optional mezcal add-on is omitted.","servings":1,"unit":"glass","prep":null,"cook":null,"ingredients":["1/4 tsp recado negro, or a very small amount to taste","1/3 cup chilled hibiscus-orange bitter juice","1/2 cup fresh orange juice","2 tsp agave syrup","Ice","Orange peel, optional"],"steps":["Whisk the recado negro into the hibiscus-orange mixture until evenly dispersed.","Shake with orange juice, agave and ice.","Strain over fresh ice and garnish with orange peel."],"nutrition":{"cal":125,"protein":1,"carbs":30,"fat":0,"fiber":1},"image":"assets/images/nectar/mezcaliha.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":64,"slug":"buscate-la-vida","title":"Buscate la Vida","purpose":"Palmaïa · Refresher","chapter":"palmaia","intro":"A crisp garden refresher with cucumber, basil, lime and cardamom. The optional mezcal add-on is omitted.","servings":1,"unit":"glass","prep":null,"cook":null,"ingredients":["1/2 cucumber, chopped","6 fresh basil leaves","1 1/2 tbsp fresh lime juice","2 tsp agave syrup","3/4 cup chilled seltzer","Pinch ground cardamom","Ice"],"steps":["Gently muddle cucumber and basil with lime and agave.","Add ice and cardamom; shake briefly.","Strain over fresh ice and top with chilled seltzer."],"nutrition":{"cal":65,"protein":1,"carbs":16,"fat":0,"fiber":1},"image":"assets/images/nectar/buscate-la-vida.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":65,"slug":"cocoreyes","title":"Cocoreyes","purpose":"Palmaïa · Nectar","chapter":"palmaia","intro":"Creamy, tropical and minimal. The optional tequila add-on is omitted.","servings":1,"unit":"glass","prep":null,"cook":null,"ingredients":["1 1/2 tbsp fresh lime juice","1/3 cup coconut cream","2/3 cup unsweetened oat milk","Ice","Lime wheel or toasted coconut, optional"],"steps":["Shake lime juice, coconut cream and oat milk vigorously with ice.","Strain over fresh ice, or serve up in a chilled glass.","Garnish with lime or a small amount of toasted coconut."],"nutrition":{"cal":250,"protein":3,"carbs":17,"fat":20,"fiber":2},"image":"assets/images/nectar/cocoreyes.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":66,"slug":"acai-smoothie","title":"Acai Smoothie","purpose":"Smoothie · Bowl","chapter":"palmaia","intro":"Deep berry flavor with creamy almond and lucuma notes.","servings":1,"unit":"glass","prep":null,"cook":null,"ingredients":["1/2 cup unsweetened frozen acai puree","1/3 cup raspberries","1/3 cup blueberries","1/2 small banana","1/3 cup strawberries","1 tbsp almond butter","1 tbsp lucuma powder","1/2 cup unsweetened almond milk","Ice as needed"],"steps":["Add all ingredients to a high-speed blender.","Blend until smooth, adding only enough extra almond milk to move the blades.","For a bowl, keep it thick; for a drink, thin slightly. Serve cold."],"nutrition":{"cal":330,"protein":7,"carbs":49,"fat":13,"fiber":10},"image":"assets/images/nectar/acai-smoothie.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":67,"slug":"green-powerhouse","title":"Green Powerhouse","purpose":"Smoothie · Green","chapter":"palmaia","intro":"A substantial green smoothie built around fruit, greens, nuts and spirulina.","servings":1,"unit":"glass","prep":null,"cook":null,"ingredients":["1 packed cup spinach","1/2 tsp spirulina","1/2 green apple, chopped","1 tbsp cashews","1 small banana","1 tbsp natural peanut butter","1/4 tsp cinnamon","2 Medjool dates, pitted","3/4 cup unsweetened almond milk","Ice"],"steps":["Add almond milk first, followed by spinach, fruit, dates, cashews, peanut butter, cinnamon and spirulina.","Blend on high until completely silky.","Add ice and blend again until cold and thick."],"nutrition":{"cal":455,"protein":15,"carbs":67,"fat":18,"fiber":11},"image":"assets/images/nectar/green-powerhouse.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":68,"slug":"cacao-smoothie","title":"Cacao Smoothie","purpose":"Smoothie · Cacao","chapter":"palmaia","intro":"Chocolate-forward and creamy, with maca and lucuma adding earthy caramel notes.","servings":1,"unit":"glass","prep":null,"cook":null,"ingredients":["1 cup unsweetened coconut milk beverage","1 serving chocolate plant protein powder","1 tbsp unsweetened cocoa powder","1 small banana","1 tbsp natural peanut butter","1 tsp maca powder","1 tbsp lucuma powder","1 tsp coconut oil","Tiny pinch cayenne","1 tsp coconut sugar","Ice"],"steps":["Add all ingredients to a blender.","Blend until thick, glossy and completely smooth.","Taste before adding any additional cayenne. Serve immediately."],"nutrition":{"cal":520,"protein":21,"carbs":54,"fat":27,"fiber":10},"image":"assets/images/nectar/cacao-smoothie.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":69,"slug":"kids-tropical-berry-smoothie","title":"Kids Tropical Berry Smoothie","purpose":"Smoothie · Tropical","chapter":"palmaia","intro":"Naturally sweet tropical fruit flavor without additional syrup.","servings":1,"unit":"glass","prep":null,"cook":null,"ingredients":["3/4 cup unsweetened organic coconut milk beverage","1/2 cup organic mango","1/2 cup organic strawberries","1/2 small banana","2 Medjool dates, pitted","Ice, optional"],"steps":["Add coconut milk, mango, strawberries, banana and dates to a blender.","Blend until completely smooth.","Add ice if desired and blend once more. Serve cold."],"nutrition":{"cal":300,"protein":4,"carbs":64,"fat":5,"fiber":8},"image":"assets/images/nectar/kids-tropical-berry-smoothie.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":70,"slug":"power-shot","title":"Power Shot","purpose":"Shot · Ginger","chapter":"palmaia","intro":"A concentrated ginger-turmeric-lime shot with a bright, sharp finish.","servings":1,"unit":"shot","prep":null,"cook":null,"ingredients":["1-inch piece fresh ginger","1-inch piece fresh turmeric","Juice of 1 lime","1–2 tbsp cold water, if needed"],"steps":["Juice ginger and turmeric and stir in lime juice.","If using a blender, blend with a little water and strain through a fine sieve.","Serve as a small shot or dilute with cold water."],"nutrition":{"cal":35,"protein":1,"carbs":8,"fat":0,"fiber":1},"image":"assets/images/nectar/power-shot.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":71,"slug":"betaminated-shot","title":"Betaminated Shot","purpose":"Shot · Beet","chapter":"palmaia","intro":"Earthy beet and carrot balanced by pineapple and lime. Oregano essential oil is extremely concentrated.","servings":1,"unit":"shot","prep":null,"cook":null,"ingredients":["1 medium carrot","1/2 small beet","1/2 cup pineapple","Juice of 1 lime","1 drop food-grade oregano essential oil, optional"],"steps":["Juice carrot, beet and pineapple; stir in lime juice.","If blending, add a splash of water, blend thoroughly and strain.","If using oregano essential oil, use only a product explicitly labeled food-grade and follow its label directions."],"nutrition":{"cal":70,"protein":1,"carbs":17,"fat":0,"fiber":2},"image":"assets/images/nectar/betaminated-shot.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}},{"n":72,"slug":"gracia-verde","title":"Gracia Verde","purpose":"Juice · Green","chapter":"palmaia","intro":"Green, cooling and herbaceous with apple and lime for brightness. Chaya is cooked first for safe preparation.","servings":1,"unit":"glass","prep":null,"cook":null,"ingredients":["1 packed cup chaya leaves, prepared safely and cooled","2 holy basil (tulsi) leaves or 1 tbsp loosely packed","1/2 cucumber","2 romaine lettuce leaves","1/2-inch piece fresh ginger","Juice of 1 lime","1/2 green apple","6 peppermint leaves","Cold water as needed"],"steps":["Cook chaya leaves before use; do not consume them raw. Cool completely.","Juice prepared chaya with cucumber, lettuce, ginger, apple and peppermint; stir in lime.","If blending, add cold water, blend until smooth and strain if desired."],"nutrition":{"cal":95,"protein":3,"carbs":22,"fat":1,"fiber":5},"image":"assets/images/nectar/gracia-verde.jpg","pairing":"","compass":"","paths":{"simple":"","elevated":"","divine":""}}],"recipesEs":{"ahi-poke-bowl":{"i":"","ing":["1 libra de atún ahi grado sushi, en cubos","1 cucharada de salsa de soya","1 cucharadita de aceite de sésamo","1 cucharadita de vinagre de arroz","2 tazas de arroz cocido","Pepino, aguacate, cebollines","Semillas de sésamo"],"p":"Hawái · Pescado","st":["Mezcla el atún con la soya, el aceite de sésamo y el vinagre.","Divide el arroz entre los bowls.","Cubre con atún, pepino, aguacate, cebollines y sésamo."],"t":"Bowl de Poke de Atún Ahi"},"apricot-chickpea-tagine":{"i":"","ing":["2 latas de garbanzos, escurridos","1 cebolla, en cubitos","1 zanahoria, en rodajas","1 taza de tomates triturados","1/2 taza de albaricoques secos, picados","1 cucharadita de comino","1 cucharadita de canela","2 tazas de caldo","Cilantro"],"p":"Marruecos · Garbanzos","st":["Sofríe la cebolla y la zanahoria.","Agrega las especias, los garbanzos, los tomates, los albaricoques y el caldo.","Cocina a fuego lento 20 minutos hasta que espese; termina con cilantro."],"t":"Tajine de Garbanzos y Albaricoque"},"basil-chicken":{"i":"","ing":["1 1/4 libras de pollo molido","4 dientes de ajo","1 chile rojo, opcional","1 cucharada de salsa de soya baja en sodio","1 cucharada de salsa de pescado","1 cucharadita de miel","2 tazas de albahaca tailandesa o albahaca común"],"p":"Tailandia · Pollo","st":["Dora el pollo con el ajo y el chile.","Agrega la soya, la salsa de pescado y la miel.","Incorpora la albahaca hasta que apenas se marchite."],"t":"Pollo con Albahaca"},"berbere-chickpea-skillet":{"i":"","ing":["2 latas de garbanzos","1 cebolla, en cubitos","1 lata de tomates en cubos","1 cucharadita de especia berbere, o al gusto","2 tazas de espinaca","1 cucharadita de aceite de oliva","Limón"],"p":"Etiopía · Garbanzos","st":["Sofríe la cebolla en aceite de oliva.","Agrega el berbere, los garbanzos y los tomates; cocina a fuego lento 12 minutos.","Incorpora la espinaca y termina con limón."],"t":"Sartén de Garbanzos Berbere"},"chermoula-salmon":{"i":"","ing":["4 filetes de salmón","1 taza de cilantro y perejil","2 dientes de ajo","1 limón","1 cucharadita de comino","1 cucharadita de pimentón","1 cucharada de aceite de oliva"],"p":"Marruecos · Salmón","st":["Licúa las hierbas, el ajo, el limón, las especias y el aceite.","Unta sobre el salmón.","Hornea a 425°F de 10 a 12 minutos."],"t":"Salmón con Chermoula"},"chicken-adobo-express":{"i":"","ing":["1 1/2 libras de muslos de pollo deshuesados","1/3 taza de salsa de soya","1/3 taza de vinagre de arroz","4 dientes de ajo","2 hojas de laurel","1 cucharadita de pimienta negra","1 cucharadita de miel"],"p":"Filipinas · Pollo","st":["Combina todo en una sartén.","Cocina tapado a fuego lento 15 minutos.","Destapa y reduce la salsa hasta que quede brillante."],"t":"Adobo de Pollo Exprés"},"chicken-souvlaki-bowls":{"i":"","ing":["1 1/2 libras de pechuga de pollo, en cubos","1 limón","1 cucharada de aceite de oliva","1 cucharadita de orégano","2 tazas de arroz o quinoa cocidos","Pepino, tomate, cebolla morada","Tzatziki"],"p":"Grecia · Pollo","st":["Mezcla el pollo con limón, aceite y orégano.","Ensarta en brochetas o sella en sartén hasta que esté bien cocido.","Sirve sobre los granos con verduras y tzatziki."],"t":"Bowls de Souvlaki de Pollo"},"chicken-tinga-tostadas":{"i":"","ing":["2 tazas de pollo deshebrado","1 taza de tomates triturados","1 chipotle en adobo","1/2 cebolla, en rodajas","8 tostadas horneadas","Aguacate, cilantro, lima"],"p":"México · Pollo","st":["Sofríe la cebolla.","Agrega los tomates, el chipotle y el pollo; cocina a fuego lento 8 minutos.","Sirve sobre las tostadas con aguacate, cilantro y lima."],"t":"Tostadas de Tinga de Pollo"},"chimichurri-skirt-steak":{"i":"","ing":["1 1/2 libras de arrachera","1 taza de perejil","2 cucharadas de vinagre de vino tinto","2 dientes de ajo","1 cucharada de aceite de oliva","1/2 cucharadita de hojuelas de chile","Sal"],"p":"Argentina · Carne","st":["Sella la carne de 3 a 4 minutos por lado; deja reposar.","Pica el perejil con el vinagre, el ajo, el aceite y el chile.","Corta la carne en contra de la fibra y sirve el chimichurri por encima."],"t":"Arrachera con Chimichurri"},"coconut-lime-shrimp-soup":{"i":"","ing":["1 libra de camarones","4 tazas de caldo","1 taza de leche de coco ligera","1 tallo de hierba limón o la ralladura de 1 lima","1 cucharada de jengibre rallado","8 onzas de champiñones","1 lima","Cilantro"],"p":"Tailandia · Sopa","st":["Cocina a fuego lento el caldo, la leche de coco, el jengibre, la hierba limón y los champiñones por 8 minutos.","Agrega los camarones y cocina de 3 a 4 minutos.","Termina con lima y cilantro."],"t":"Sopa de Camarones con Coco y Lima"},"coconut-tomato-chicken-curry":{"i":"","ing":["1 1/2 libras de pechuga de pollo, en cubos","1 cebolla","1 cucharada de curry en polvo","1 taza de tomates triturados","3/4 taza de leche de coco ligera","2 tazas de espinaca","Cilantro"],"p":"India · Curry","st":["Sofríe la cebolla y el curry en polvo.","Agrega el pollo y dora ligeramente.","Agrega los tomates y la leche de coco; cocina a fuego lento 12 minutos. Incorpora la espinaca."],"t":"Curry de Pollo con Coco y Tomate"},"dijon-herb-chicken":{"i":"","ing":["4 pechugas de pollo","1 cucharada de Dijon","1 cucharadita de tomillo","1 cucharadita de aceite de oliva","1/2 taza de caldo","1/4 taza de yogur griego","Limón"],"p":"Francia · Pollo","st":["Sella el pollo en aceite de oliva.","Agrega el caldo, la Dijon y el tomillo; cocina a fuego lento hasta que el pollo esté listo.","Retira del fuego e incorpora el yogur; termina con limón."],"t":"Pollo Dijon con Hierbas"},"garlic-shrimp-tapas":{"i":"","ing":["1 libra de camarones","5 dientes de ajo, en láminas","1 1/2 cucharadas de aceite de oliva","1/2 cucharadita de pimentón ahumado","Pizca de hojuelas de chile","Perejil","Limón"],"p":"España · Mariscos","st":["Calienta el aceite y el ajo hasta que estén fragantes.","Agrega los camarones, el pimentón y el chile; cocina de 2 a 3 minutos por lado.","Termina con perejil y limón."],"t":"Tapas de Camarones al Ajo"},"ginger-scallion-fish":{"i":"","ing":["4 filetes de pescado blanco","2 cucharadas de salsa de soya baja en sodio","1 cucharada de jengibre rallado","4 cebollines, en rodajas","1 cucharadita de aceite de sésamo","Lima o vinagre de arroz"],"p":"China · Pescado","st":["Coloca el pescado en un recipiente bajo para horno.","Cubre con soya, jengibre y cebollines.","Hornea a 400°F de 10 a 12 minutos; termina con aceite de sésamo y lima."],"t":"Pescado con Jengibre y Cebollín"},"gochujang-turkey-rice-bowls":{"i":"","ing":["1 1/4 libras de pavo molido","1 cucharada de gochujang","1 cucharada de salsa de soya","1 cucharadita de miel","2 tazas de arroz cocido","Zanahorias ralladas y pepino","Cebollines"],"p":"Corea · Pavo","st":["Dora el pavo.","Incorpora el gochujang, la soya y la miel.","Sirve sobre arroz con verduras crujientes."],"t":"Bowls de Arroz con Pavo y Gochujang"},"green-chicken-aji-bowls":{"i":"","ing":["1 1/2 libras de pechuga de pollo","1 jalapeño","1 taza de cilantro","1/2 taza de yogur griego","1 lima","1 diente de ajo","Arroz cocido y pepino en rodajas"],"p":"Perú · Pollo","st":["Sella el pollo sazonado y córtalo en rodajas.","Licúa el jalapeño, el cilantro, el yogur, la lima y el ajo.","Sirve el pollo sobre arroz con pepino y la salsa verde."],"t":"Bowls de Pollo con Ají Verde"},"jerk-pineapple-chicken":{"i":"","ing":["1 1/2 libras de pechuga de pollo","1 taza de trozos de piña","1 cucharada de condimento jerk","1 cucharadita de aceite de oliva","1 lima","Cebollines"],"p":"Caribe · Pollo","st":["Sazona el pollo con la especia jerk y el aceite.","Sella hasta que esté casi cocido; agrega la piña.","Cocina hasta caramelizar y termina con lima y cebollines."],"t":"Pollo Jerk con Piña"},"lemon-garlic-chicken-tawook":{"i":"","ing":["1 1/2 libras de pechuga de pollo, en cubos","1/3 taza de yogur griego","1 limón","3 dientes de ajo","1 cucharadita de pimentón","1 cucharadita de orégano"],"p":"Líbano · Pollo","st":["Mezcla el yogur, el limón, el ajo y las especias.","Marina el pollo 20 minutos.","Ensarta en brochetas o sella en sartén hasta que esté dorado y bien cocido."],"t":"Pollo Tawook al Limón y Ajo"},"lemon-ricotta-pasta":{"i":"","ing":["10 onzas de espagueti","1 taza de ricotta","1 limón, ralladura y jugo","1/3 taza de parmesano","2 tazas de espinaca baby","Pimienta negra","1/2 taza de agua de la pasta"],"p":"Italia · Pasta","st":["Cocina la pasta; reserva el agua.","Mezcla la ricotta, el limón y el parmesano.","Mezcla la pasta caliente con la mezcla de ricotta, la espinaca y suficiente agua de la pasta para que quede sedosa."],"t":"Pasta con Ricotta y Limón"},"lemongrass-chicken-lettuce-cups":{"i":"","ing":["1 1/4 libras de pollo molido","1 cucharada de hierba limón picada","2 dientes de ajo","1 cucharada de salsa de soya","1 cucharadita de miel","Lechuga mantecosa","Pepino y hierbas"],"p":"Vietnam · Pollo","st":["Dora el pollo con la hierba limón y el ajo.","Sazona con soya y miel.","Sirve con cuchara en las copas de lechuga con pepino y hierbas."],"t":"Copas de Lechuga con Pollo y Hierba Limón"},"masala-lentil-dal":{"i":"","ing":["1 taza de lentejas rojas","1 lata de tomates en cubos","1 cucharadita de comino","1 cucharadita de cúrcuma","1 cucharadita de garam masala","3 tazas de caldo","1 taza de espinaca","Limón"],"p":"India · Lentejas","st":["Combina las lentejas, los tomates, las especias y el caldo.","Cocina a fuego lento de 18 a 20 minutos hasta que quede cremoso.","Incorpora la espinaca y termina con limón."],"t":"Dal de Lentejas Masala"},"menemen":{"i":"","ing":["4 huevos","2 tomates, picados","1 pimiento verde, picado","1 cucharadita de aceite de oliva","1/2 cucharadita de pimentón","Perejil","Sal y pimienta"],"p":"Turquía · Huevos","st":["Sofríe el pimiento en aceite de oliva.","Agrega los tomates y cocina hasta que estén melosos.","Incorpora los huevos y cocina suavemente; termina con perejil."],"t":"Menemen"},"miso-sesame-soba":{"i":"","ing":["8 onzas de fideos soba","1 cucharada de miso blanco","1 cucharada de aceite de sésamo","1 cucharada de vinagre de arroz","1 cucharadita de miel","1 pepino, en cintas","2 cebollines","Semillas de sésamo"],"p":"Japón · Fideos","st":["Cocina y enjuaga los soba.","Bate el miso, el aceite de sésamo, el vinagre y la miel con 2 cucharadas de agua.","Mezcla los fideos con el aderezo, el pepino y los cebollines."],"t":"Soba con Miso y Sésamo"},"moqueca-express":{"i":"","ing":["1 libra de pescado blanco firme o camarones","1 pimiento rojo, en rodajas","1 cebolla pequeña, en rodajas","1 taza de leche de coco ligera","1 taza de tomates triturados","1 cucharada de aceite de oliva","1 lima","Cilantro, sal, pimienta"],"p":"Brasil · Mariscos","st":["Sofríe la cebolla y el pimiento en aceite de oliva por 4 minutos.","Agrega los tomates y la leche de coco; cocina a fuego lento 6 minutos.","Agrega los mariscos, tapa y cocina suavemente hasta que estén listos, de 5 a 8 minutos. Termina con lima y cilantro."],"t":"Moqueca Exprés"},"pao-de-queijo-blender-bites":{"i":"","ing":["1 taza de harina de tapioca","1/2 taza de leche","1/3 taza de aceite de oliva","1 huevo","3/4 taza de parmesano rallado","Pizca de sal"],"p":"Brasil · Pan","st":["Licúa todo hasta que quede suave.","Vierte en un molde para mini muffins engrasado.","Hornea a 400°F de 15 a 18 minutos hasta que se inflen y estén dorados."],"t":"Pão de Queijo en Licuadora"},"peanut-lime-chicken-satay":{"i":"","ing":["1 1/2 libras de tiras de pollo","2 cucharadas de mantequilla de maní","1 cucharada de salsa de soya","1 lima","1 cucharadita de miel","1/2 cucharadita de curry en polvo","Pepino"],"p":"Indonesia · Pollo","st":["Bate la mantequilla de maní, la soya, la lima, la miel y el curry con agua tibia.","Cubre el pollo ligeramente, reservando parte de la salsa.","Asa o sella el pollo; sirve con pepino y la salsa reservada."],"t":"Satay de Pollo con Maní y Lima"},"sabich-inspired-pita":{"i":"","ing":["4 pitas integrales","1 berenjena, en cubos","4 huevos duros","1 pepino, en cubitos","1 tomate, en cubitos","2 cucharadas de tahini","Limón","Perejil"],"p":"Israel · Pita","st":["Asa la berenjena a 425°F hasta que esté dorada.","Rellena las pitas calientes con berenjena, huevo, pepino y tomate.","Rocía con tahini al limón y perejil."],"t":"Pita Estilo Sabich"},"shakshuka":{"i":"","ing":["6 huevos","1 lata de tomates triturados","1 pimiento rojo, en cubitos","1 cebolla, en cubitos","1 cucharadita de comino","1 cucharadita de pimentón","Perejil o cilantro"],"p":"Israel · Huevos","st":["Sofríe la cebolla y el pimiento.","Agrega los tomates y las especias; cocina a fuego lento 10 minutos.","Haz huecos, casca los huevos, tapa y cocina hasta que las claras cuajen."],"t":"Shakshuka"},"sheet-pan-caprese-chicken":{"i":"","ing":["4 pechugas de pollo delgadas","2 tazas de tomates cherry","4 onzas de mozzarella fresca","Albahaca fresca","1 cucharada de aceite de oliva","Glaseado balsámico","Sal y pimienta"],"p":"Italia · Pollo","st":["Asa el pollo sazonado y los tomates a 425°F por 15 minutos.","Cubre el pollo con mozzarella; hornea de 3 a 5 minutos más.","Termina con albahaca y un toque ligero de balsámico."],"t":"Pollo Caprese en Bandeja"},"tortilla-espanola-shortcut":{"i":"","ing":["1 libra de papas Yukon Gold, en rodajas finas","1 cebolla pequeña, en rodajas","6 huevos","1 1/2 cucharadas de aceite de oliva","Sal y pimienta"],"p":"España · Huevos","st":["Cocina las papas en el microondas con un chorrito de agua hasta que estén casi tiernas.","Sofríe la cebolla y las papas en aceite de oliva.","Agrega los huevos batidos y cocina suavemente hasta que casi cuajen; gratina brevemente para terminar la parte superior."],"t":"Tortilla Española Rápida"},"abacaxi-com-hortela":{"i":"","ing":["1 1/2 tazas de piña","8 hojas de menta","2 tazas de agua fría","1 lima","Hielo"],"p":"Brasil · Piña","st":["Licúa la piña, la menta, el agua y la lima.","Cuela si lo deseas y sirve frío."],"t":"Piña con Menta"},"agua-de-coco-com-limao":{"i":"","ing":["1 taza de agua de coco fría","1 cucharada de jugo de lima","Rodaja de lima","Hielo"],"p":"Brasil · Refresco","st":["Mezcla el agua de coco y la lima.","Sirve muy frío sobre hielo."],"t":"Agua de Coco con Limón"},"agua-de-valencia-zero-proof":{"i":"","ing":["1 taza de jugo de naranja fresco","1/2 taza de agua con gas","1 cucharada de jugo de limón","Rodajas de naranja","Hielo"],"p":"España · Spritz","st":["Combina sobre hielo.","Completa con agua con gas.","Decora con naranja."],"t":"Agua de Valencia Sin Alcohol"},"brazilian-passion-fruit-limonada":{"i":"","ing":["1/3 taza de pulpa de maracuyá","1 limón, pelado y sin semillas","2 tazas de agua fría","1 a 2 cucharadas de miel","Hielo"],"p":"Brasil · Limonada","st":["Licúa brevemente.","Cuela si lo deseas.","Sirve sobre hielo."],"t":"Limonada Brasileña de Maracuyá"},"caribbean-pineapple-ginger-swizzle":{"i":"","ing":["3/4 taza de jugo de piña","1 cucharadita de jugo de jengibre fresco","1 cucharada de jugo de lima","1/2 taza de agua con gas","Menta","Hielo"],"p":"Caribe · Swizzle","st":["Agita la piña, el jengibre y la lima.","Vierte sobre hielo picado y completa con agua con gas."],"t":"Swizzle Caribeño de Piña y Jengibre"},"cocoreyes-coconut-lime-cloud":{"i":"Una versión casera original de The Casta Effect, inspirada en los sabores de Palmaïa que se conocen, no es la fórmula del resort.","ing":["1/2 taza de agua de coco","1/3 taza de leche de avena","2 cucharadas de crema de coco","1 1/2 cucharadas de jugo de lima","Hielo"],"p":"Inspirado en Palmaïa · México","st":["Agita vigorosamente con hielo.","Cuela sobre hielo picado.","Decora con lima."],"t":"Cocoreyes · Nube de Coco y Lima"},"eolo-passion-pineapple-refresher":{"i":"Una versión casera original de The Casta Effect, inspirada en los sabores de Palmaïa que se conocen, no es la fórmula del resort.","ing":["1/2 taza de jugo de piña","2 cucharadas de puré de maracuyá","1 cucharada de jugo de lima","1/2 taza de agua con gas","Menta"],"p":"Reportado de Palmaïa · Refrescante","st":["Agita la piña, el maracuyá y la lima.","Vierte sobre hielo.","Completa con agua con gas y menta."],"t":"Eolo · Refrescante de Maracuyá y Piña"},"eolo-watermelon-pineapple-cooler":{"i":"Una versión casera original de The Casta Effect, inspirada en los sabores de Palmaïa que se conocen, no es la fórmula del resort.","ing":["1 taza de sandía","1/2 taza de piña","2 cucharadas de jugo de arándano sin azúcar","1 cucharada de lima","Hielo"],"p":"Reportado de Palmaïa · Refresco","st":["Licúa la fruta y la lima.","Cuela si lo deseas.","Vierte sobre hielo y deja flotar el jugo de arándano."],"t":"Eolo · Refresco de Sandía y Piña"},"golden-ginger-turmeric-honey-tonic":{"i":"","ing":["2 tazas de agua","1 pulgada de jengibre","1/2 cucharadita de cúrcuma","1 cucharada de jugo de limón","1 a 2 cucharaditas de miel","Pizca de pimienta negra"],"p":"Global · Tónico","st":["Cocina a fuego lento el jengibre y la cúrcuma 8 minutos.","Cuela y deja enfriar un poco.","Agrega el limón, la miel y una pizca diminuta de pimienta."],"t":"Tónico Dorado de Jengibre, Cúrcuma y Miel"},"greek-honey-lemon-mountain-tea":{"i":"","ing":["2 cucharaditas de té griego de montaña o té de hierbas","2 tazas de agua caliente","1 rodaja de limón","1 cucharadita de miel"],"p":"Grecia · Té","st":["Deja reposar el té 7 minutos.","Agrega el limón y la miel."],"t":"Té Griego de Montaña con Miel y Limón"},"hawaiian-guava-lime-cooler":{"i":"","ing":["3/4 taza de néctar de guayaba, de preferencia sin azúcar añadida","1 cucharada de jugo de lima","1/2 taza de agua de coco","Hielo"],"p":"Hawái · Refresco","st":["Mezcla sobre hielo.","Decora con lima."],"t":"Refresco Hawaiano de Guayaba y Lima"},"indian-mango-lassi-light":{"i":"","ing":["1 taza de mango","3/4 taza de yogur griego natural","1/2 taza de agua fría","Pizca de cardamomo","Hielo"],"p":"India · Lassi","st":["Licúa hasta que quede sedoso.","Sirve muy frío."],"t":"Lassi Ligero de Mango de la India"},"indian-nimbu-pani":{"i":"","ing":["2 cucharadas de jugo de limón o lima","1 1/2 tazas de agua fría","1 cucharadita de miel","Pizca de sal negra","Pizca de comino tostado","Hielo"],"p":"India · Lima","st":["Mezcla hasta que la miel se disuelva.","Sirve sobre hielo."],"t":"Nimbu Pani de la India"},"israeli-limonana":{"i":"","ing":["1/3 taza de jugo de limón","1 taza compacta de menta","2 tazas de agua fría","1 a 2 cucharadas de miel","2 tazas de hielo"],"p":"Israel · Menta","st":["Licúa hasta que quede helado y verde brillante.","Sirve de inmediato."],"t":"Limonana Israelí"},"italian-limonata-al-basilico":{"i":"","ing":["1/3 taza de jugo de limón","2 tazas de agua con gas","6 hojas de albahaca","1 a 2 cucharadas de miel","Hielo"],"p":"Italia · Limonata","st":["Machaca la albahaca con la miel y el limón.","Agrega hielo y agua con gas."],"t":"Limonata Italiana con Albahaca"},"italian-peach-rosemary-spritz":{"i":"","ing":["1 durazno maduro","1 cucharadita de jugo de limón","1 ramita pequeña de romero","1 taza de agua con gas","Hielo"],"p":"Italia · Spritz","st":["Machaca el durazno y el limón.","Agrega hielo y agua con gas.","Aplaude el romero entre las manos y decora."],"t":"Spritz Italiano de Durazno y Romero"},"korean-omija-berry-fizz":{"i":"","ing":["2 cucharadas de concentrado de bayas omija o concentrado de bayas sin azúcar","1 cucharadita de jugo de limón","1 taza de agua con gas","Hielo"],"p":"Corea · Fizz","st":["Combina el concentrado y el limón sobre hielo.","Completa con agua con gas."],"t":"Fizz Coreano de Bayas Omija"},"kuxtal-jicama-passion-coconut-fizz":{"i":"Una versión casera original de The Casta Effect, inspirada en los sabores de Palmaïa que se conocen, no es la fórmula del resort.","ing":["1/2 taza de jugo de jícama o jícama licuada y colada","2 cucharadas de puré de maracuyá","1 cucharadita de jarabe de jengibre y miel","1/2 taza de agua con gas","Pizca de sal negra","2 cucharadas de espuma de coco"],"p":"Inspirado en Palmaïa · México","st":["Agita la jícama, el maracuyá y el jarabe de jengibre y miel con hielo.","Cuela sobre hielo fresco y completa con agua con gas.","Termina con sal negra y espuma de coco."],"t":"Kuxtal · Fizz de Jícama, Maracuyá y Coco"},"matcha-coconut-cloud":{"i":"","ing":["1 cucharadita de matcha","1/4 taza de agua tibia","3/4 taza de agua de coco","2 cucharadas de leche de avena","1 cucharadita de miel","Hielo"],"p":"Japón · Matcha","st":["Bate el matcha con el agua tibia.","Vierte sobre hielo con el agua de coco.","Deja flotar la leche de avena."],"t":"Nube de Matcha y Coco"},"metztli-blue-pineapple-nectar":{"i":"Una versión casera original de The Casta Effect, inspirada en los sabores de Palmaïa que se conocen, no es la fórmula del resort.","ing":["1 taza de piña","1/2 taza de agua fría","1 cucharada de jugo de lima","1/2 cucharadita de jengibre rallado","1/2 cucharadita de espirulina azul","1 a 2 cucharaditas de miel o agave","Pizca de cardamomo"],"p":"Inspirado en Palmaïa · México","st":["Licúa todo excepto la espirulina.","Bate la espirulina con una cucharada de agua.","Vierte sobre hielo y agrega la espirulina azul en capas, lentamente."],"t":"Metztli · Néctar Azul de Piña"},"mexican-agua-de-jamaica":{"i":"","ing":["1/3 taza de jamaica seca","3 tazas de agua caliente","1 a 2 cucharadas de miel","Lima","Hielo"],"p":"México · Jamaica","st":["Deja reposar la jamaica 10 minutos.","Cuela, endulza ligeramente y enfría.","Sirve sobre hielo con lima."],"t":"Agua de Jamaica Mexicana"},"mexican-cucumber-lime-agua-fresca":{"i":"","ing":["1 pepino","2 cucharadas de jugo de lima","2 tazas de agua fría","1 cucharadita de miel","Hielo"],"p":"México · Agua Fresca","st":["Licúa hasta que quede suave.","Cuela si lo deseas y sirve fría."],"t":"Agua Fresca Mexicana de Pepino y Lima"},"moroccan-mint-tea":{"i":"","ing":["1 cucharadita de té verde","Puñado grande de menta fresca","2 tazas de agua caliente","Miel al gusto"],"p":"Marruecos · Té","st":["Deja reposar el té verde 2 minutos.","Agrega la menta y deja reposar 3 minutos más.","Endulza ligeramente y sirve desde lo alto."],"t":"Té Marroquí de Menta"},"moroccan-orange-blossom-lemonade":{"i":"","ing":["1/3 taza de jugo de limón","2 tazas de agua fría","1 cucharadita de agua de azahar","1 a 2 cucharadas de miel","Menta","Hielo"],"p":"Marruecos · Limonada","st":["Mezcla todo junto.","Enfría y sirve con menta."],"t":"Limonada Marroquí de Azahar"},"persian-rose-pomegranate-fizz":{"i":"","ing":["1/2 taza de jugo de granada","1 cucharadita de agua de rosas","1 cucharadita de jugo de lima","1/2 taza de agua con gas","Hielo"],"p":"Irán / Persia · Fizz","st":["Combina el jugo, el agua de rosas y la lima sobre hielo.","Completa con agua con gas."],"t":"Fizz Persa de Rosa y Granada"},"spanish-lemon-mint-granizado":{"i":"","ing":["1/2 taza de jugo de limón","2 tazas de agua","2 cucharadas de miel","Puñado de menta","2 tazas de hielo"],"p":"España · Granizado","st":["Licúa todo hasta que quede como granizado.","Sirve de inmediato."],"t":"Granizado Español de Limón y Menta"},"thai-butterfly-pea-limeade":{"i":"","ing":["1 cucharadita de té de flor de mariposa (butterfly pea)","1 taza de agua caliente","1 1/2 cucharadas de jugo de lima","1 cucharadita de miel","Hielo"],"p":"Tailandia · Limonada de Lima","st":["Deja reposar el té 5 minutos y enfría.","Vierte sobre hielo.","Agrega la lima en la mesa para transformar el color."],"t":"Limonada Tailandesa de Flor de Mariposa"},"thai-lemongrass-lime-cooler":{"i":"","ing":["1 tallo de hierba limón, machacado","1 taza de agua caliente","1 cucharada de jugo de lima","1 cucharadita de miel","1/2 taza de agua con gas","Hielo"],"p":"Tailandia · Refresco","st":["Deja reposar la hierba limón 8 minutos y enfría.","Agrega la lima y la miel.","Sirve sobre hielo y completa con agua con gas."],"t":"Refresco Tailandés de Hierba Limón y Lima"},"vietnamese-lime-mint-soda":{"i":"","ing":["2 cucharadas de jugo de lima","1 cucharadita de miel","8 hojas de menta","1 taza de agua con gas","Hielo"],"p":"Vietnam · Soda","st":["Machaca la menta con la lima y la miel.","Agrega hielo y agua con gas."],"t":"Soda Vietnamita de Lima y Menta"},"yuzu-ginger-sparkler":{"i":"","ing":["2 cucharadas de jugo de yuzu o mezcla de limón y lima","1 cucharadita de jengibre rallado","1 cucharadita de miel","1 taza de agua con gas","Hielo"],"p":"Japón · Espumoso","st":["Mezcla el jugo, el jengibre y la miel.","Cuela sobre hielo.","Completa con agua con gas."],"t":"Espumoso de Yuzu y Jengibre"},"acai-smoothie":{"i":"Sabor profundo a bayas con notas cremosas de almendra y lúcuma.","ing":["1/2 taza de puré de açaí congelado sin azúcar","1/3 taza de frambuesas","1/3 taza de arándanos","1/2 banana pequeña","1/3 taza de fresas","1 cucharada de mantequilla de almendras","1 cucharada de lúcuma en polvo","1/2 taza de leche de almendras sin azúcar","Hielo según sea necesario"],"p":"Smoothie · Tazón","st":["Agrega todos los ingredientes a una licuadora de alta velocidad.","Licúa hasta que quede suave, agregando solo la leche de almendras extra necesaria para mover las cuchillas.","Para un tazón, déjalo espeso; para beber, aligéralo un poco. Sirve frío."],"t":"Smoothie de Açaí"},"betaminated-shot":{"i":"Remolacha y zanahoria terrosas, equilibradas con piña y lima. El aceite esencial de orégano es extremadamente concentrado.","ing":["1 zanahoria mediana","1/2 remolacha pequeña","1/2 taza de piña","Jugo de 1 lima","1 gota de aceite esencial de orégano grado alimenticio, opcional"],"p":"Shot · Remolacha","st":["Extrae el jugo de la zanahoria, la remolacha y la piña; mezcla el jugo de lima.","Si licúas, agrega un chorrito de agua, licúa muy bien y cuela.","Si usas aceite esencial de orégano, usa solo un producto etiquetado explícitamente como grado alimenticio y sigue las indicaciones de su etiqueta."],"t":"Shot de Remolacha"},"buscate-la-vida":{"i":"Un refresco de jardín crujiente con pepino, albahaca, lima y cardamomo. Se omite el toque opcional de mezcal.","ing":["1/2 pepino, picado","6 hojas frescas de albahaca","1 1/2 cucharadas de jugo de lima fresco","2 cucharaditas de jarabe de agave","3/4 taza de agua mineral con gas fría","Pizca de cardamomo molido","Hielo"],"p":"Palmaïa · Refrescante","st":["Machaca suavemente el pepino y la albahaca con la lima y el agave.","Agrega hielo y cardamomo; agita brevemente.","Cuela sobre hielo fresco y completa con el agua mineral fría."],"t":"Búscate la Vida"},"cacao-smoothie":{"i":"Con el chocolate al frente y cremoso, con maca y lúcuma que aportan notas terrosas de caramelo.","ing":["1 taza de bebida de leche de coco sin azúcar","1 porción de proteína vegetal en polvo de chocolate","1 cucharada de cacao en polvo sin azúcar","1 banana pequeña","1 cucharada de mantequilla de maní natural","1 cucharadita de maca en polvo","1 cucharada de lúcuma en polvo","1 cucharadita de aceite de coco","Pizca diminuta de cayena","1 cucharadita de azúcar de coco","Hielo"],"p":"Smoothie · Cacao","st":["Agrega todos los ingredientes a una licuadora.","Licúa hasta que quede espeso, brillante y completamente suave.","Prueba antes de agregar más cayena. Sirve de inmediato."],"t":"Smoothie de Cacao"},"cocoreyes":{"i":"Cremoso, tropical y minimalista. Se omite el toque opcional de tequila.","ing":["1 1/2 cucharadas de jugo de lima fresco","1/3 taza de crema de coco","2/3 taza de leche de avena sin azúcar","Hielo","Rodaja de lima o coco tostado, opcional"],"p":"Palmaïa · Néctar","st":["Agita el jugo de lima, la crema de coco y la leche de avena vigorosamente con hielo.","Cuela sobre hielo fresco, o sirve solo en un vaso frío.","Decora con lima o un poco de coco tostado."],"t":"Cocoreyes"},"crazy-deep":{"i":"Bayas cremosas, banana y leche de almendras. Se omite el toque opcional de ron añejo del resort.","ing":["1 taza de leche de almendras sin azúcar","1/2 taza de frambuesas","1/2 taza de fresas","1/2 banana mediana","2 cucharaditas de jarabe de agave","Hielo al gusto"],"p":"Palmaïa · Smoothie","st":["Licúa todos los ingredientes hasta que queden completamente suaves.","Agrega hielo y licúa de nuevo para una textura más fría y espesa.","Vierte en un vaso frío y sirve de inmediato."],"t":"Crazy Deep"},"gracia-verde":{"i":"Verde, refrescante y herbáceo, con manzana y lima para dar brillo. La chaya se cocina primero para una preparación segura.","ing":["1 taza compacta de hojas de chaya, preparadas de forma segura y enfriadas","2 hojas de albahaca sagrada (tulsi) o 1 cucharada ligeramente compacta","1/2 pepino","2 hojas de lechuga romana","Trozo de 1/2 pulgada de jengibre fresco","Jugo de 1 lima","1/2 manzana verde","6 hojas de menta","Agua fría según sea necesario"],"p":"Jugo · Verde","st":["Cocina las hojas de chaya antes de usarlas; no las consumas crudas. Enfría por completo.","Extrae el jugo de la chaya preparada con el pepino, la lechuga, el jengibre, la manzana y la menta; mezcla la lima.","Si licúas, agrega agua fría, licúa hasta que quede suave y cuela si lo deseas."],"t":"Gracia Verde"},"green-powerhouse":{"i":"Un smoothie verde sustancioso construido con fruta, hojas verdes, nueces y espirulina.","ing":["1 taza compacta de espinaca","1/2 cucharadita de espirulina","1/2 manzana verde, picada","1 cucharada de nueces de la India","1 banana pequeña","1 cucharada de mantequilla de maní natural","1/4 cucharadita de canela","2 dátiles Medjool, sin hueso","3/4 taza de leche de almendras sin azúcar","Hielo"],"p":"Smoothie · Verde","st":["Agrega primero la leche de almendras, seguida de la espinaca, la fruta, los dátiles, las nueces de la India, la mantequilla de maní, la canela y la espirulina.","Licúa a alta velocidad hasta que quede completamente sedoso.","Agrega hielo y licúa de nuevo hasta que esté frío y espeso."],"t":"Potencia Verde"},"kids-tropical-berry-smoothie":{"i":"Sabor natural y dulce de fruta tropical, sin jarabe adicional.","ing":["3/4 taza de bebida de leche de coco orgánica sin azúcar","1/2 taza de mango orgánico","1/2 taza de fresas orgánicas","1/2 banana pequeña","2 dátiles Medjool, sin hueso","Hielo, opcional"],"p":"Smoothie · Tropical","st":["Agrega la leche de coco, el mango, las fresas, la banana y los dátiles a una licuadora.","Licúa hasta que quede completamente suave.","Agrega hielo si lo deseas y licúa una vez más. Sirve frío."],"t":"Smoothie Tropical de Bayas para Niños"},"mezcaliha":{"i":"Ahumado, floral, amargo y cítrico. Se omite el toque opcional de mezcal.","ing":["1/4 cucharadita de recado negro, o una cantidad muy pequeña al gusto","1/3 taza de jugo amargo de jamaica y naranja frío","1/2 taza de jugo de naranja fresco","2 cucharaditas de jarabe de agave","Hielo","Cáscara de naranja, opcional"],"p":"Palmaïa · Néctar","st":["Bate el recado negro en la mezcla de jamaica y naranja hasta que se disperse de manera uniforme.","Agita con el jugo de naranja, el agave y hielo.","Cuela sobre hielo fresco y decora con cáscara de naranja."],"t":"Mezcali'ha"},"power-shot":{"i":"Un shot concentrado de jengibre, cúrcuma y lima con un final brillante y picante.","ing":["Trozo de 1 pulgada de jengibre fresco","Trozo de 1 pulgada de cúrcuma fresca","Jugo de 1 lima","1 a 2 cucharadas de agua fría, si es necesario"],"p":"Shot · Jengibre","st":["Extrae el jugo del jengibre y la cúrcuma y mezcla el jugo de lima.","Si usas licuadora, licúa con un poco de agua y cuela con un colador fino.","Sirve como un shot pequeño o diluye con agua fría."],"t":"Shot de Energía"},"the-plant":{"i":"Cítricos brillantes y manzanilla con una espuma botánica sedosa. Se omite el toque opcional de vodka.","ing":["3/4 taza de jugo de naranja fresco","1 cucharada de jugo de lima fresco","2 cucharadas de reducción fuerte de manzanilla fría","2 cucharadas de aquafaba","Nuez moscada recién rallada","Hielo"],"p":"Palmaïa · Néctar","st":["Agrega el jugo de naranja, la lima, la manzanilla y la aquafaba a una coctelera con hielo.","Agita vigorosamente de 15 a 20 segundos hasta que esté frío y espumoso.","Cuela dos veces y termina con nuez moscada recién rallada."],"t":"The Plant"}},"groceryEs":{"can|chickpea":"Garbanzos","can|crushed tomato":"Tomates Triturados","can|diced tomato":"Tomates en Cubos","cup|blueberry":"Arándanos","cup|broth":"Caldo","cup|cherry tomato":"Tomates Cherry","cup|chicken":"Pollo","cup|chilled coconut water":"Agua de Coco Fría","cup|chilled hibiscus orange bitter juice":"Jugo Amargo de Jamaica y Naranja Frío","cup|chilled seltzer":"Agua Mineral con Gas Fría","cup|cilantro":"Cilantro","cup|cilantro and parsley":"Cilantro y Perejil","cup|coconut cream":"Crema de Coco","cup|coconut milk":"Leche de Coco","cup|coconut water":"Agua de Coco","cup|cooked rice":"Arroz Cocido","cup|cooked rice or quinoa":"Arroz o Quinoa Cocidos","cup|crushed tomato":"Tomates Triturados","cup|dried apricot":"Albaricoques Secos","cup|dried hibiscu":"Jamaica Seca","cup|grated parmesan":"Parmesano Rallado","cup|greek yogurt":"Yogur Griego","cup|guava nectar":"Néctar de Guayaba","cup|hot water":"Agua Caliente","cup|ice":"Hielo","cup|jicama juice or blended strained jicama":"Jugo de Jícama o Jícama Licuada y Colada","cup|lemon juice":"Jugo de Limón","cup|mango":"Mango","cup|milk":"Leche","cup|oat milk":"Leche de Avena","cup|olive oil":"Aceite de Oliva","cup|orange juice":"Jugo de Naranja","cup|organic mango":"Mango Orgánico","cup|organic strawberry":"Fresas Orgánicas","cup|parmesan":"Parmesano","cup|parsley":"Perejil","cup|passion fruit pulp":"Pulpa de Maracuyá","cup|pasta water":"Agua de la Pasta","cup|pineapple":"Piña","cup|pineapple chunk":"Trozos de Piña","cup|pineapple juice":"Jugo de Piña","cup|pomegranate juice":"Jugo de Granada","cup|raspberry":"Frambuesas","cup|red lentil":"Lentejas Rojas","cup|rice vinegar":"Vinagre de Arroz","cup|ricotta":"Ricotta","cup|soy sauce":"Salsa de Soya","cup|sparkling water":"Agua con Gas","cup|spinach":"Espinaca","cup|strawberry":"Fresas","cup|tapioca flour":"Harina de Tapioca","cup|thai basil or regular basil":"Albahaca Tailandesa o Albahaca Común","cup|unsweetened almond milk":"Leche de Almendras sin Azúcar","cup|unsweetened coconut milk beverage":"Bebida de Leche de Coco sin Azúcar","cup|unsweetened frozen acai puree":"Puré de Açaí Congelado sin Azúcar","cup|unsweetened oat milk":"Leche de Avena sin Azúcar","cup|unsweetened organic coconut milk beverage":"Bebida de Leche de Coco Orgánica sin Azúcar","cup|water":"Agua","cup|watermelon":"Sandía","handful|mint":"Menta","lb|boneless chicken thigh":"Muslos de Pollo Deshuesados","lb|chicken breast":"Pechuga de Pollo","lb|chicken tender":"Tiras de Pollo","lb|firm white fish or shrimp":"Pescado Blanco Firme o Camarones","lb|ground chicken":"Pollo Molido","lb|ground turkey":"Pavo Molido","lb|shrimp":"Camarones","lb|skirt steak":"Arrachera","lb|sushi grade ahi tuna":"Atún Ahi Grado Sushi","lb|yukon gold potato":"Papas Yukon Gold","oz|mozzarella":"Mozzarella","oz|mushroom":"Champiñones","oz|soba noodle":"Fideos Soba","oz|spaghetti":"Espagueti","pinch|black pepper":"Pimienta Negra","pinch|black salt":"Sal Negra","pinch|cardamom":"Cardamomo","pinch|chili flake":"Hojuelas de Chile","pinch|cumin":"Comino","pinch|ground cardamom":"Cardamomo Molido","pinch|salt":"Sal","stalk|lemongrass":"Hierba Limón","stalk|lemongrass or zest of 1 lime":"Hierba Limón o Ralladura de 1 Lima","tbsp|almond butter":"Mantequilla de Almendras","tbsp|aquafaba":"Aquafaba","tbsp|cashew":"Nueces de la India","tbsp|coconut cream":"Crema de Coco","tbsp|coconut foam":"Espuma de Coco","tbsp|curry powder":"Curry en Polvo","tbsp|dijon":"Dijon","tbsp|fish sauce":"Salsa de Pescado","tbsp|gochujang":"Gochujang","tbsp|grated ginger":"Jengibre Rallado","tbsp|honey":"Miel","tbsp|jerk seasoning":"Condimento Jerk","tbsp|lemon juice":"Jugo de Limón","tbsp|lemon or lime juice":"Jugo de Limón o Lima","tbsp|lime":"Lima","tbsp|lime juice":"Jugo de Lima","tbsp|low sodium soy sauce":"Salsa de Soya Baja en Sodio","tbsp|lucuma powder":"Lúcuma en Polvo","tbsp|minced lemongrass":"Hierba Limón Picada","tbsp|natural peanut butter":"Mantequilla de Maní Natural","tbsp|oat milk":"Leche de Avena","tbsp|olive oil":"Aceite de Oliva","tbsp|omija berry concentrate or unsweetened berry concentrate":"Concentrado de Bayas Omija o Concentrado de Bayas sin Azúcar","tbsp|passion fruit puree":"Puré de Maracuyá","tbsp|peanut butter":"Mantequilla de Maní","tbsp|red wine vinegar":"Vinagre de Vino Tinto","tbsp|rice vinegar":"Vinagre de Arroz","tbsp|sesame oil":"Aceite de Sésamo","tbsp|soy sauce":"Salsa de Soya","tbsp|strong chilled chamomile reduction":"Reducción Fuerte de Manzanilla Fría","tbsp|tahini":"Tahini","tbsp|unsweetened cocoa powder":"Cacao en Polvo sin Azúcar","tbsp|unsweetened cranberry juice":"Jugo de Arándano sin Azúcar","tbsp|water":"Agua","tbsp|white miso":"Miso Blanco","tbsp|yuzu juice or lemon lime blend":"Jugo de Yuzu o Mezcla de Limón y Lima","tsp|agave syrup":"Jarabe de Agave","tsp|berbere spice":"Especia Berbere","tsp|black pepper":"Pimienta Negra","tsp|blue spirulina":"Espirulina Azul","tsp|butterfly pea tea":"Té de Flor de Mariposa","tsp|chili flake":"Hojuelas de Chile","tsp|cinnamon":"Canela","tsp|coconut oil":"Aceite de Coco","tsp|coconut sugar":"Azúcar de Coco","tsp|cumin":"Comino","tsp|curry powder":"Curry en Polvo","tsp|garam masala":"Garam Masala","tsp|ginger honey syrup":"Jarabe de Jengibre y Miel","tsp|ginger juice":"Jugo de Jengibre","tsp|grated ginger":"Jengibre Rallado","tsp|greek mountain tea or herbal tea":"Té Griego de Montaña o Té de Hierbas","tsp|green tea":"Té Verde","tsp|honey":"Miel","tsp|honey or agave":"Miel o Agave","tsp|lemon juice":"Jugo de Limón","tsp|lime juice":"Jugo de Lima","tsp|maca powder":"Maca en Polvo","tsp|matcha":"Matcha","tsp|olive oil":"Aceite de Oliva","tsp|orange blossom water":"Agua de Azahar","tsp|oregano":"Orégano","tsp|paprika":"Pimentón","tsp|recado negro":"Recado Negro","tsp|rice vinegar":"Vinagre de Arroz","tsp|rose water":"Agua de Rosas","tsp|sesame oil":"Aceite de Sésamo","tsp|smoked paprika":"Pimentón Ahumado","tsp|spirulina":"Espirulina","tsp|thyme":"Tomillo","tsp|turmeric":"Cúrcuma","|avocado":"Aguacate","|baked tostada":"Tostadas Horneadas","|balsamic glaze":"Glaseado Balsámico","|banana":"Banana","|basil":"Albahaca","|basil leave":"Hojas de Albahaca","|bay leave":"Hojas de Laurel","|beet":"Remolacha","|black pepper":"Pimienta Negra","|bruised":"Machacado","|butter lettuce":"Lechuga Mantecosa","|carrot":"Zanahoria","|carrots and cucumber":"Zanahorias y Pepino","|chicken breast":"Pechugas de Pollo","|chipotle in adobo":"Chipotle en Adobo","|cilantro":"Cilantro","|cooked rice and sliced cucumber":"Arroz Cocido y Pepino en Rodajas","|cubed":"En Cubos","|cucumber":"Pepino","|cucumber and herb":"Pepino y Hierbas","|drop food grade oregano essential oil":"Gota de Aceite Esencial de Orégano Grado Alimenticio","|egg":"Huevo","|eggplant":"Berenjena","|freshly grated nutmeg":"Nuez Moscada Recién Rallada","|garlic clove":"Dientes de Ajo","|green apple":"Manzana Verde","|green pepper":"Pimiento Verde","|handful fresh mint":"Puñado de Menta Fresca","|hard boiled egg":"Huevos Duros","|holy basil tulsi leaves or 1 tbsp loosely packed":"Hojas de Albahaca Sagrada (Tulsi) o 1 Cucharada sin Apretar","|honey to taste":"Miel al Gusto","|ice":"Hielo","|ice as desired":"Hielo al Gusto","|ice as needed":"Hielo según sea Necesario","|if needed":"Si es Necesario","|inch ginger":"Pulgada de Jengibre","|inch piece fresh ginger":"Trozo de 1 Pulgada de Jengibre Fresco","|inch piece fresh turmeric":"Trozo de 1 Pulgada de Cúrcuma Fresca","|jalapeno":"Jalapeño","|juice of 1 lime":"Jugo de 1 Lima","|lemon":"Limón","|lemon slice":"Rodaja de Limón","|lime":"Lima","|lime or rice vinegar":"Lima o Vinagre de Arroz","|lime wheel":"Rodaja de Lima","|lime wheel or toasted coconut":"Rodaja de Lima o Coco Tostado","|medium banana":"Banana Mediana","|medium carrot":"Zanahoria Mediana","|medjool date":"Dátiles Medjool","|mint":"Menta","|mint leave":"Hojas de Menta","|onion":"Cebolla","|or a very small amount to taste":"O una Cantidad Muy Pequeña al Gusto","|or to taste":"O al Gusto","|orange peel":"Cáscara de Naranja","|orange slice":"Rodajas de Naranja","|packed cup chaya leave":"Taza Compacta de Hojas de Chaya","|packed cup mint":"Taza Compacta de Menta","|packed cup spinach":"Taza Compacta de Espinaca","|parsley":"Perejil","|parsley or cilantro":"Perejil o Cilantro","|peach":"Durazno","|peeled and seeded":"Pelado y sin Semillas","|pepper":"Pimienta","|peppermint leave":"Hojas de Menta Piperita","|pitted":"Sin Hueso","|preferably no sugar added":"De Preferencia sin Azúcar Añadida","|prepared safely and cooled":"Preparadas de Forma Segura y Enfriadas","|red bell pepper":"Pimiento Rojo","|red chili":"Chile Rojo","|red onion":"Cebolla Morada","|red pepper":"Pimiento Rojo","|romaine lettuce leave":"Hojas de Lechuga Romana","|rosemary sprig":"Ramita de Romero","|salmon fillet":"Filetes de Salmón","|salt":"Sal","|salt and pepper":"Sal y Pimienta","|scallion":"Cebollines","|serving chocolate plant protein powder":"Porción de Proteína Vegetal en Polvo de Chocolate","|sesame seed":"Semillas de Sésamo","|tiny pinch cayenne":"Pizca Diminuta de Cayena","|tomato":"Tomate","|tzatziki":"Tzatziki","|water as needed":"Agua según sea Necesario","|wheat pita":"Pitas de Trigo","|white fish fillet":"Filetes de Pescado Blanco","|zest and juice":"Ralladura y Jugo"},"uiEn":{"aNote":"A note","addToMarket":"Add to market","addedMsg":"Added to the market. Matching groceries are totaled together.","allRecipes":"All recipes","alreadyMsg":"These ingredients are already on the market list.","back":"Back","backToPlate":"Back to the plate","basket":"Basket","bookPageLabel":"The book","browseCollection":"Browse the collection","buyBook":"BUY THIS BOOK","buyNote":"Payment opens as soon as Stripe is connected. Thank you for your patience.","calUnit":"cal","checkPrefix":"Check","checkedWord":"checked","clearAll":"Clear all","clearChecked":"Clear checked","collectionEmpty":"Nothing on the table matches.","collectionIntro":"Search by name or ingredient. Filter by chapter. Save the plates you want at the table this week.","collectionKicker":"The collection","collectionLink":"Collection","collectionPageLabel":"Recipes","collectionTitle":"Recipes","compass":"The balance compass","contentsPageLabel":"Contents","cookThis":"Cook this","copied":"List copied.","copyFailed":"Copy did not work. Press and hold the list to copy it by hand.","copyList":"Copy list","dlContents":"Contents","dlHtml":"HTML edition","dlIngredients":"Ingredients","dlMethod":"Method","dlNutrition":"Nutrition","dlPerServing":"per serving","dlServings":"Servings","dlTxt":"Text edition","download":"Download","downloadBook":"Download the book","emailList":"Email my list","emailSubject":"My grocery list from The Divine Table V","fewerServings":"Fewer servings","filterAll":"All","filterSaved":"Saved","forward":"Forward","ingredients":"Ingredients","lessPrefix":"Less","marketAllChecked":"Everything is checked.","marketEmpty":"Your market is empty. Open a recipe and press Add to market, and its ingredients will appear here. The same grocery from another recipe is added to the amount you already have.","marketFrom":"from","marketKicker":"Grocery list","marketMatching":"Matching items are added together.","marketPageLabel":"Market","marketRecipeMany":"recipes","marketRecipeOne":"recipe","marketStill":"still to buy.","marketSummaryMany":"groceries","marketSummaryOne":"grocery","marketTitle":"Market","marketUnits":{},"menuMarket":"Market","menuSaved":"Saved","morePrefix":"More","moreServings":"More servings","navBook":"The Book","navContents":"Contents","navEffect":"The Casta Effect","navRecipes":"Recipes","nextStep":"Next step","notInBook":"This plate is not in the book.","nutCal":"Cal","nutCarbs":"Carbs","nutFat":"Fat","nutFiber":"Fiber","nutProtein":"Protein","openRecipes":"Open the recipes","pairsWith":"Pairs beautifully with","pathDivine":"Divine","pathElevated":"Elevated","pathSimple":"Simple","perServing":"Estimated per serving","plateIt":"Plate it","previous":"Previous","proteinWord":"protein","quantitiesCombined":"quantities combined","returnCollection":"Return to the collection","save":"Save","saveRecipe":"Save recipe","savedBtn":"Saved","savedEmpty":"Nothing saved yet. Open a recipe and press the heart.","savedKicker":"Keep close","savedPageLabel":"Saved","savedTitle":"Saved","searchLabel":"Search recipes","searchPlaceholder":"Search by name or ingredient","sendTitle":"Send this list to yourself","serveTitle":"Serve like a goddess","stillToBuy":"still to buy","tabBook":"Book","tabMarket":"Market","tabSaved":"Saved","textList":"Text my list","threePaths":"Three paths","unitNames":{"glass":["glass","glasses"],"serving":["serving","servings"],"shot":["shot","shots"]},"unsaveRecipe":"Unsave recipe","viewContents":"View contents"},"uiEs":{"aNote":"Una nota","addToMarket":"Agregar al mercado","addedMsg":"Agregado al mercado. Los ingredientes iguales se suman.","allRecipes":"Todas las recetas","alreadyMsg":"Estos ingredientes ya están en la lista del mercado.","back":"Atrás","backToPlate":"Volver al plato","basket":"Canasta","bookPageLabel":"El libro","browseCollection":"Ver la colección","buyBook":"COMPRAR ESTE LIBRO","buyNote":"El pago se abrirá en cuanto Stripe esté conectado. Gracias por tu paciencia.","calUnit":"cal","checkPrefix":"Marcar","checkedWord":"marcados","clearAll":"Borrar todo","clearChecked":"Borrar marcados","collectionEmpty":"Nada en la mesa coincide.","collectionIntro":"Busca por nombre o ingrediente. Filtra por capítulo. Guarda los platos que quieres en tu mesa esta semana.","collectionKicker":"La colección","collectionLink":"Colección","collectionPageLabel":"Recetas","collectionTitle":"Recetas","compass":"La brújula del equilibrio","contentsPageLabel":"Índice","cookThis":"A cocinar","copied":"Lista copiada.","copyFailed":"No se pudo copiar. Mantén presionada la lista para copiarla a mano.","copyList":"Copiar la lista","dlContents":"Índice","dlHtml":"Edición HTML","dlIngredients":"Ingredientes","dlMethod":"Preparación","dlNutrition":"Nutrición","dlPerServing":"por porción","dlServings":"Porciones","dlTxt":"Edición de texto","download":"Descargar","downloadBook":"Descargar el libro","emailList":"Enviar por correo","emailSubject":"Mi lista de compras de The Divine Table V","fewerServings":"Menos porciones","filterAll":"Todas","filterSaved":"Guardados","forward":"Adelante","ingredients":"Ingredientes","lessPrefix":"Menos","marketAllChecked":"Todo está marcado.","marketEmpty":"Tu mercado está vacío. Abre una receta y toca Agregar al mercado, y sus ingredientes aparecerán aquí. El mismo ingrediente de otra receta se suma a la cantidad que ya tienes.","marketFrom":"de","marketKicker":"Lista de compras","marketMatching":"Los ingredientes iguales se suman.","marketPageLabel":"Mercado","marketRecipeMany":"recetas","marketRecipeOne":"receta","marketStill":"quedan por comprar.","marketSummaryMany":"ingredientes","marketSummaryOne":"ingrediente","marketTitle":"Mercado","marketUnits":{"bunch":["manojo","manojos"],"can":["lata","latas"],"clove":["diente","dientes"],"cup":["taza","tazas"],"fillet":["filete","filetes"],"g":["g","g"],"handful":["puñado","puñados"],"head":["cabeza","cabezas"],"kg":["kg","kg"],"lb":["libra","libras"],"ml":["ml","ml"],"oz":["onza","onzas"],"piece":["pieza","piezas"],"pinch":["pizca","pizcas"],"slice":["rodaja","rodajas"],"sprig":["ramita","ramitas"],"stalk":["tallo","tallos"],"tbsp":["cucharada","cucharadas"],"tsp":["cucharadita","cucharaditas"]},"menuMarket":"Mercado","menuSaved":"Guardados","morePrefix":"Más","moreServings":"Más porciones","navBook":"El Libro","navContents":"Índice","navEffect":"The Casta Effect","navRecipes":"Recetas","nextStep":"Siguiente paso","notInBook":"Este plato no está en el libro.","nutCal":"Cal","nutCarbs":"Carbohidratos","nutFat":"Grasa","nutFiber":"Fibra","nutProtein":"Proteína","openRecipes":"Abrir las recetas","pairsWith":"Acompaña de maravilla con","pathDivine":"Divino","pathElevated":"Elevado","pathSimple":"Simple","perServing":"Estimado por porción","plateIt":"A emplatar","previous":"Anterior","proteinWord":"de proteína","quantitiesCombined":"cantidades combinadas","returnCollection":"Volver a la colección","save":"Guardar","saveRecipe":"Guardar receta","savedBtn":"Guardado","savedEmpty":"Aún no has guardado nada. Abre una receta y toca el corazón.","savedKicker":"Tenlos cerca","savedPageLabel":"Guardados","savedTitle":"Guardados","searchLabel":"Buscar recetas","searchPlaceholder":"Busca por nombre o ingrediente","sendTitle":"Envíate esta lista","serveTitle":"Sirve como una diosa","stillToBuy":"por comprar","tabBook":"Libro","tabMarket":"Mercado","tabSaved":"Guardados","textList":"Enviar por mensaje","threePaths":"Tres caminos","unitNames":{"glass":["vaso","vasos"],"serving":["porción","porciones"],"shot":["shot","shots"]},"unsaveRecipe":"Quitar de guardados","viewContents":"Ver el índice"}};
+var Z={"½":1/2,"⅓":1/3,"⅔":2/3,"¼":1/4,"¾":3/4,"⅛":1/8,"⅜":3/8,"⅝":5/8,"⅞":7/8},Ge=[[1/8,`⅛`],[1/4,`¼`],[1/3,`⅓`],[3/8,`⅜`],[1/2,`½`],[5/8,`⅝`],[2/3,`⅔`],[3/4,`¾`],[7/8,`⅞`]],Ke=String.raw`(?:\d+[½⅓⅔¼¾⅛]|\d+\s+\d+/\d+|\d+/\d+|[½⅓⅔¼¾⅛]|\d+(?:\.\d+)?)`,qe=RegExp(`^(${Ke})(?:\\s*[–-]\\s*(${Ke}))?(.*)$`),Je=new Set(`toasted.sliced.chopped.minced.diced.peeled.seeded.drained.softened.melted.halved.quartered.grated.shaved.zested.juiced.beaten.whisked.pressed.smashed.rinsed.crumbled.torn.optional.warmed.divided.garnish.thinly.roughly.squeezed.dry.patted.room.temperature.taste.softly.lightly.plus.more.for.serving.cut.into.strips.pieces.ribbon.ribboned.scrambled.poached.fried.roasted.grilled.sauteed.braised.shredded.crispy.caramelized.boiled.jammy.melted.toasted`.split(`.`)),Ye=new Set(`split.thick.large.small.thin.ripe.generous.crusty.fresh.baby.mixed.whole.light.aged.extra.plain.soft.softly.poached.scrambled.fried.boiled.hard-boiled.jammy.roasted.grilled.toasted.sauteed.sautéed.braised.shredded.crispy.caramelized.warm.cold.high-quality.optional`.split(`.`)),Xe=new Set([`asparagus`,`hummus`,`swiss`,`citrus`,`molasses`,`couscous`,`oats`,`greens`]),Ze={tablespoon:`tbsp`,tablespoons:`tbsp`,tbsp:`tbsp`,teaspoon:`tsp`,teaspoons:`tsp`,tsp:`tsp`,cup:`cup`,cups:`cup`,ounce:`oz`,ounces:`oz`,oz:`oz`,pound:`lb`,pounds:`lb`,lb:`lb`,lbs:`lb`,gram:`g`,grams:`g`,g:`g`,kg:`kg`,ml:`ml`,slice:`slice`,slices:`slice`,clove:`clove`,cloves:`clove`,can:`can`,cans:`can`,bunch:`bunch`,bunches:`bunch`,sprig:`sprig`,sprigs:`sprig`,piece:`piece`,pieces:`piece`,head:`head`,heads:`head`,stalk:`stalk`,stalks:`stalk`,fillet:`fillet`,fillets:`fillet`,pinch:`pinch`,pinches:`pinch`,handful:`handful`,handfuls:`handful`},Qe=RegExp(`^(${Object.keys(Ze).sort((e,t)=>t.length-e.length).join(`|`)})\\b\\.?\\s*`,`i`),$e=new Set([`tbsp`,`tsp`,`oz`,`g`,`kg`,`ml`,`lb`]),et={slice:`slices`,cup:`cups`,clove:`cloves`,can:`cans`,bunch:`bunches`,sprig:`sprigs`,piece:`pieces`,head:`heads`,stalk:`stalks`,fillet:`fillets`,pinch:`pinches`,handful:`handfuls`};function Q(e){let t=e.match(/^(\d+)([½⅓⅔¼¾⅛])$/);if(t)return Number(t[1])+(Z[t[2]]??0);if(e in Z)return Z[e]??0;let n=e.match(/^(\d+)\s+(\d+)\/(\d+)$/);if(n)return Number(n[1])+Number(n[2])/Number(n[3]);let r=e.match(/^(\d+)\/(\d+)$/);return r?Number(r[1])/Number(r[2]):Number(e)}function tt(e){if(!Number.isFinite(e)||e<=0)return`0`;let t=Math.floor(e+1e-8),n=e-t,r={d:1,s:``};for(let[e,t]of Ge){let i=Math.abs(n-e);i<r.d&&(r={d:i,s:t})}return r.d<.045&&r.s?t?`${t}${r.s}`:r.s:Math.abs(e-Math.round(e))<.06?String(Math.round(e)):String(Math.round(e*10)/10)}function nt(e,t){if(!Number.isFinite(t)||Math.abs(t-1)<.001)return e;let n=e.match(qe);if(!n?.[1])return e;let r=tt(Q(n[1])*t),i=n[3]??``;if(n[2]){let a=tt(Q(n[2])*t);return`${r}${e.includes(`–`)?`–`:`-`}${a}${i}`}return`${r}${i}`}function rt(e){let t=e.trim().match(qe);if(!t?.[1])return{qty:null,rest:e.trim()};let n=Q(t[1]),r=(t[3]??``).replace(/^\s+/,``);return t[2]?{qty:Math.max(n,Q(t[2])),rest:r}:{qty:n,rest:r}}function it(e){return e.normalize(`NFD`).replace(/\p{M}/gu,``).toLowerCase().replace(/&/g,` and `).replace(/[^a-z0-9\s]/g,` `).replace(/\s+/g,` `).trim()}function at(e){let t=e.split(` `).filter(Boolean);if(!t.length)return e;let n=t[t.length-1];if(Xe.has(n))return t.join(` `);let r=n;return r.endsWith(`oes`)?r=r.slice(0,-2):r.endsWith(`ies`)&&r.length>4?r=`${r.slice(0,-3)}y`:r.endsWith(`s`)&&!r.endsWith(`ss`)&&r.length>3&&(r=r.slice(0,-1)),t[t.length-1]=r,t.join(` `)}function ot(e){let t=e.split(` `).filter(Boolean);for(;t.length>1&&Ye.has(t[0]);)t.shift();return t.join(` `)}function st(e){let t=it(e).split(` `).filter(Boolean);return!t.length||t.every(e=>Je.has(e))}function ct(e){let t=e.match(Qe);return!t?.[1]||t[0]==null?{unit:``,name:e.trim()}:{unit:Ze[t[1].toLowerCase()]??t[1].toLowerCase(),name:e.slice(t[0].length).trim()}}function lt(e){return e.replace(/\b([a-z])/g,e=>e.toUpperCase())}function ut(e){let t=e.split(`,`).map(e=>e.trim()).filter(Boolean),n=[];return t.forEach((e,t)=>{if(st(e))return;let r=t===0||/^\d|[½⅓⅔¼¾⅛]/.test(e)?rt(e):{qty:null,rest:e},{unit:i,name:a}=ct(r.rest),o=ot(it(a)),s=at(o);s&&!st(s)&&n.push({key:`${i}|${s}`,name:lt(o),unit:i,qty:r.qty})}),n}function $(e){return Math.round(e*1e3)/1e3}function dt(e){let t=e.parts.map(e=>e.qty).filter(e=>e!=null),n=t.length?t.reduce((e,t)=>e+t,0):null;return n==null?e.extra>0?e.extra:null:$(n+e.extra)}function ft(e,t){return e.flatMap(e=>e.parts.filter(e=>e.slug===t).map(t=>`${e.key}:${t.qty??``}`)).sort().join(`|`)}function pt(e,t,n,r,i=Date.now()){let a=new Map;for(let e of r)for(let t of ut(e)){let e=a.get(t.key);if(!e){a.set(t.key,{...t});continue}e.qty!=null&&t.qty!=null?e.qty=$(e.qty+t.qty):e.qty??=t.qty}let o=ft(e,t),s=e.map(e=>({...e,extra:e.extra??0,parts:(e.parts??[]).filter(e=>e.slug!==t)})).filter(e=>e.parts.length>0||e.extra>0);for(let e of a.values()){let r=s.find(t=>t.key===e.key),a={slug:t,title:n,qty:e.qty};if(r){r.parts.push(a),r.checked=!1;continue}s.push({id:`${e.key}-${i}-${s.length}`,key:e.key,name:e.name,unit:e.unit,checked:!1,extra:0,parts:[a]})}return s.sort((e,t)=>e.name.localeCompare(t.name)),{basket:s,added:o===ft(s,t)?0:a.size}}function mt(e,t){return e?$e.has(e)?e:t>1&&et[e]?et[e]:e:``}function ht(e){let t=dt(e);if(t==null)return e.name;let n=tt(t),r=mt(e.unit,t);return r?`${n} ${r} ${e.name}`:`${n} ${e.name}`}function gt(e,t){let n=e.unit===`tsp`||e.unit===`tbsp`||e.unit===`cup`?.5:1,r=e.parts.map(e=>e.qty).filter(e=>e!=null),i=r.length?r.reduce((e,t)=>e+t,0):0,a=dt(e)??i,o=Math.max(n,$((a||n)+t*n));return{...e,extra:$(o-i),checked:!1}}
+/* ================= App ================= */
+var lang = "en";
+var savedSlugs = [];
+var basket = [];
+var menuOpen = false;
+var route = { name: "home", slug: null };
+var collState = { q: "", chapter: null, savedOnly: false };
+var recipeView = { slug: null, servings: 0, msg: "" };
+var cookView = { slug: null, step: 0 };
+
+function esc(s){ return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+function qs(sel){ return document.querySelector(sel); }
+function UI(){ return lang==="es" ? DATA.uiEs : DATA.uiEn; }
+function SITE(){ return lang==="es" ? DATA.siteEs : DATA.siteEn; }
+function CHAPS(){ return lang==="es" ? DATA.chEs : DATA.chEn; }
+function pad2(n){ return String(n).padStart(2,"0"); }
+function recipeEn(slug){ for (var i=0;i<DATA.recipes.length;i++) if (DATA.recipes[i].slug===slug) return DATA.recipes[i]; return null; }
+function R(slug){
+  var r = recipeEn(slug); if (!r) return null;
+  if (lang==="en") return r;
+  var t = DATA.recipesEs[slug] || {};
+  return { n:r.n, slug:r.slug, chapter:r.chapter, servings:r.servings, unit:r.unit, nutrition:r.nutrition, image:r.image,
+    title: t.t||r.title, purpose: t.p||r.purpose, intro: t.i||"", ingredients: t.ing||r.ingredients, steps: t.st||r.steps,
+    pairing:"", compass:"", paths:{simple:"",elevated:"",divine:""} };
+}
+function chapterOf(id){ var cs=CHAPS(); for (var i=0;i<cs.length;i++) if (cs[i].id===id) return cs[i]; return null; }
+function unitWord(r, count){ var pair = UI().unitNames[r.unit] || [r.unit, r.unit+"s"]; return count===1 ? pair[0] : pair[1]; }
+function isSaved(slug){ return savedSlugs.indexOf(slug)>=0; }
+function marketOpenCount(){ var n=0; for (var i=0;i<basket.length;i++) if(!basket[i].checked) n++; return n; }
+
+var ICON_HEART = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>';
+var ICON_HEART_SM = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>';
+var ICON_BAG = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>';
+var ICON_BOOK = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="width:20px;height:20px"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>';
+var ICON_MENU = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" style="width:24px;height:24px"><path d="M4 12h16"/><path d="M4 18h16"/><path d="M4 6h16"/></svg>';
+var ICON_X = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" style="width:24px;height:24px"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>';
+var ICON_DL = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>';
+function arrowLeft(sz){ return '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" style="width:'+sz+'px;height:'+sz+'px"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>'; }
+function arrowRight(sz){ return '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" style="width:'+sz+'px;height:'+sz+'px"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>'; }
+var ICON_MINUS = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" style="width:16px;height:16px"><path d="M5 12h14"/></svg>';
+var ICON_PLUS = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" style="width:16px;height:16px"><path d="M5 12h14"/><path d="M12 5v14"/></svg>';
+
+function go(path){ if (("#"+path) === location.hash) { render(); } else { location.hash = "#"+path; } }
+function parseRoute(){
+  var h = location.hash.replace(/^#/,"") || "/";
+  var m;
+  if (h==="/") return {name:"home"};
+  if (h==="/contents") return {name:"contents"};
+  if (h==="/collection") return {name:"collection"};
+  if (h==="/saved") return {name:"saved"};
+  if (h==="/market") return {name:"market"};
+  if (h==="/the-casta-effect") return {name:"effect"};
+  if (h==="/note") return {name:"note"};
+  m = h.match(/^\/recipes\/([a-z0-9-]+)$/); if (m) return {name:"recipe", slug:m[1]};
+  m = h.match(/^\/cook\/([a-z0-9-]+)$/); if (m) return {name:"cook", slug:m[1]};
+  return {name:"home"};
+}
+function currentPath(){
+  switch(route.name){
+    case "home": return "/";
+    case "contents": return "/contents";
+    case "collection": return "/collection";
+    case "saved": return "/saved";
+    case "market": return "/market";
+    case "effect": return "/the-casta-effect";
+    case "note": return "/note";
+    case "recipe": return "/recipes/"+route.slug;
+    case "cook": return "/recipes/"+route.slug;
+  }
+  return "/";
+}
+function PAGES(){
+  var ui=UI(), s=SITE(), list=[
+    {href:"/", label:ui.bookPageLabel, image:s.pageImages.book},
+    {href:"/contents", label:ui.contentsPageLabel, image:s.pageImages.contents},
+    {href:"/collection", label:ui.collectionPageLabel, image:s.pageImages.recipes}
+  ];
+  for (var i=0;i<DATA.recipes.length;i++){ var r=R(DATA.recipes[i].slug); list.push({href:"/recipes/"+r.slug, label:r.title, image:r.image}); }
+  list.push({href:"/saved", label:ui.savedPageLabel, image:s.pageImages.saved});
+  list.push({href:"/market", label:ui.marketPageLabel, image:s.pageImages.market});
+  list.push({href:"/the-casta-effect", label:ui.navEffect, image:s.pageImages.effect});
+  list.push({href:"/note", label:ui.aNote, image:s.pageImages.note});
+  return list;
+}
+function backForward(){
+  var pages=PAGES(), path=currentPath(), idx=-1;
+  for (var i=0;i<pages.length;i++) if (pages[i].href===path) { idx=i; break; }
+  return { back: idx>0?pages[idx-1]:null, forward: (idx>=0 && idx<pages.length-1)?pages[idx+1]:null };
+}
+function navActive(to){
+  var p=currentPath();
+  if (to==="/") return p==="/";
+  if (to==="/collection") return p==="/collection" || p.indexOf("/recipes")===0;
+  return p===to || p.indexOf(to+"/")===0;
+}
+function badgeHtml(n){ return n>0 ? '<span class="badge">'+(n>99?"99":n)+'</span>' : ''; }
+
+function renderShell(){
+  var ui=UI(), s=SITE(), bf=backForward(), mc=marketOpenCount(), sc=savedSlugs.length;
+  var navItems=[["/",ui.navBook],["/contents",ui.navContents],["/collection",ui.navRecipes],["/the-casta-effect",ui.navEffect]];
+  var navHtml = navItems.map(function(it){
+    return '<a href="#'+it[0]+'" class="'+(navActive(it[0])?"on":"")+'">'+esc(it[1])+'</a>';
+  }).join("");
+  var arrowBar =
+    (bf.back ? '<a class="nav-arrow live" href="#'+bf.back.href+'" aria-label="'+esc(ui.back)+'">'+arrowLeft(24)+'<span class="na-label">'+esc(ui.back)+'</span></a>'
+             : '<span class="nav-arrow">'+arrowLeft(24)+'<span class="na-label">'+esc(ui.back)+'</span></span>') +
+    (bf.forward ? '<a class="nav-arrow live" href="#'+bf.forward.href+'" aria-label="'+esc(ui.forward)+'"><span class="na-label">'+esc(ui.forward)+'</span>'+arrowRight(24)+'</a>'
+             : '<span class="nav-arrow"><span class="na-label">'+esc(ui.forward)+'</span>'+arrowRight(24)+'</span>');
+  var pill = '<div class="lang-pill" role="group" aria-label="Language / Idioma">' +
+    '<button type="button" class="'+(lang==="en"?"on":"")+'" onclick="setLang(\'en\')" aria-pressed="'+(lang==="en")+'">EN</button>' +
+    '<button type="button" class="'+(lang==="es"?"on":"")+'" onclick="setLang(\'es\')" aria-pressed="'+(lang==="es")+'">ES</button></div>';
+  var header =
+  '<header class="topbar"><div class="topbar-in">' +
+    '<a class="brand" href="#/"><span class="b-series">'+esc(s.series)+'</span><span class="b-title">'+esc(s.title)+'</span></a>' +
+    '<nav class="mainnav">'+navHtml+'</nav>' +
+    '<div class="head-icons">' +
+      '<a href="#/saved" aria-label="'+esc(ui.savedPageLabel)+'"><span class="badge-wrap">'+ICON_HEART+badgeHtml(sc)+'</span></a>' +
+      '<a href="#/market" aria-label="'+esc(ui.marketPageLabel)+'"><span class="badge-wrap">'+ICON_BAG+badgeHtml(mc)+'</span></a>' +
+    '</div>' + pill +
+    '<button type="button" class="dl-pill" onclick="openDownloads()" aria-label="'+esc(ui.downloadBook)+'">'+ICON_DL+esc(ui.download)+'</button>' +
+    '<button type="button" class="menu-btn" aria-label="'+(menuOpen?"Close menu":"Open menu")+'" aria-expanded="'+menuOpen+'" onclick="toggleMenu()">'+(menuOpen?ICON_X:ICON_MENU)+'</button>' +
+  '</div><div class="subbar"><div class="subbar-in">'+arrowBar+'</div></div></header>';
+  var menu = "";
+  if (menuOpen){
+    menu = '<div class="mobile-menu"><nav>' +
+      navItems.map(function(it){ return '<a class="mm-link" href="#'+it[0]+'" onclick="closeMenu()">'+esc(it[1])+'</a>'; }).join("") +
+      '<a class="mm-link" href="#/saved" onclick="closeMenu()">'+esc(ui.menuSaved)+'</a>' +
+      '<a class="mm-link" href="#/market" onclick="closeMenu()">'+esc(ui.menuMarket)+(mc>0?' · '+mc:'')+'</a>' +
+      '<button type="button" class="mm-dl" onclick="closeMenu();openDownloads()">'+ICON_DL+esc(ui.downloadBook)+'</button>' +
+    '</nav></div>';
+  }
+  qs("#shell").innerHTML = header + menu;
+  var footCell = function(page, dir){
+    if (!page) return '<div class="foot-cell"></div>';
+    var fwd = dir==="forward";
+    var txt = '<span class="foot-txt"><span class="foot-dir">'+(fwd?"":arrowLeft(14))+esc(fwd?ui.forward:ui.back)+(fwd?arrowRight(14):"")+'</span><span class="foot-name">'+esc(page.label)+'</span></span>';
+    var img = '<img class="foot-img" src="'+esc(page.image)+'" alt="" loading="lazy" />';
+    return '<div class="foot-cell"><a class="foot-link'+(fwd?" fwd":"")+'" href="#'+page.href+'" aria-label="'+esc(fwd?ui.forward:ui.back)+'">'+(fwd?txt+img:img+txt)+'</a></div>';
+  };
+  var footer = '<footer class="bookfoot"><div class="foot-grid">'+footCell(bf.back,"back")+footCell(bf.forward,"forward")+'</div>' +
+    '<a class="site-link" href="'+esc(s.siteUrl)+'" target="_blank" rel="noopener">'+esc(s.siteUrl)+'</a></footer>';
+  var tab = function(href, icon, label, on, badge){
+    return '<a href="#'+href+'" class="'+(on?"on":"")+'" '+(on?'aria-current="page"':"")+'><span class="badge-wrap">'+icon+badge+'</span><span class="t-label">'+esc(label)+'</span></a>';
+  };
+  var tabs = '<nav class="tabbar"><div class="tabbar-in">' +
+    tab("/", ICON_BOOK, ui.tabBook, route.name==="home", "") +
+    tab("/saved", ICON_HEART, ui.tabSaved, route.name==="saved", badgeHtml(sc)) +
+    tab("/market", ICON_BAG, ui.tabMarket, route.name==="market", badgeHtml(mc)) +
+  '</div></nav>';
+  qs("#below").innerHTML = footer + tabs;
+}
+
+function purposePills(p){
+  var parts = String(p||"").split("·").map(function(x){return x.trim();}).filter(Boolean);
+  if (!parts.length) return "";
+  return '<ul class="pills">'+parts.map(function(x){ return '<li class="pill-gold">'+esc(x)+'</li>'; }).join("")+'</ul>';
+}
+function cardMeta(r){
+  var u=UI();
+  if (r.nutrition && r.nutrition.cal>0) return r.nutrition.cal+" "+u.calUnit+" · "+r.nutrition.protein+"g "+u.proteinWord+" · "+r.servings+" "+unitWord(r, r.servings);
+  return r.servings+" "+unitWord(r, r.servings);
+}
+function cardHtml(r){
+  var saved = isSaved(r.slug);
+  return '<article class="card">' +
+    '<a href="#/recipes/'+r.slug+'"><div class="thumb"><img src="'+esc(r.image)+'" alt="'+esc(r.title)+'" loading="lazy" /><span class="pill-gold num">'+pad2(r.n)+'</span></div></a>' +
+    '<button type="button" class="heart'+(saved?" saved":"")+'" aria-label="'+esc(saved?UI().unsaveRecipe:UI().saveRecipe)+'" onclick="toggleSave(\''+r.slug+'\')">'+ICON_HEART_SM+'</button>' +
+    '<div class="card-body">'+purposePills(r.purpose)+'<h3><a href="#/recipes/'+r.slug+'">'+esc(r.title)+'</a></h3>' +
+    '<p class="card-meta">'+esc(cardMeta(r))+'</p></div></article>';
+}
+
+/* ---------- Pages ---------- */
+function pageHome(){
+  var ui=UI(), s=SITE();
+  var first = DATA.recipes.slice(0,6).map(function(x){ return cardHtml(R(x.slug)); }).join("");
+  return '' +
+  '<section class="hero"><img class="bg" src="'+esc(s.coverImage)+'" alt="" /><div class="shade"></div>' +
+    '<div class="hero-in"><div class="hero-card">' +
+      '<p class="kicker" style="color:var(--gold-soft)">'+esc(s.series)+'</p>' +
+      '<h1>'+esc(s.titleLines[0])+'<br/>'+esc(s.titleLines[1])+'</h1>' +
+      '<div class="gold-rule"></div>' +
+      '<p class="hero-sub">'+esc(s.subtitle)+'</p>' +
+      '<p class="hero-byline">'+esc(s.byline)+'</p>' +
+    '</div></div></section>' +
+  '<section class="philo"><div class="philo-grid">' +
+    '<div class="philo-img"><img src="'+esc(s.introImage)+'" alt="'+esc(s.introAlt)+'" loading="lazy" /></div>' +
+    '<div class="philo-txt"><p class="kicker">'+esc(s.pathKicker)+'</p><h2>'+esc(s.pathHeadline)+'</h2><div class="gold-rule"></div>' +
+    '<p class="philo-body">'+esc(s.pathBody)+'</p><p class="philo-sign">'+esc(s.pathSignoff)+'</p></div>' +
+  '</div></section>' +
+  '<section style="margin:0 auto;max-width:72rem;padding:5rem 1rem">' +
+    '<div class="sec-head"><div><p class="kicker">'+esc(s.collectionKicker)+'</p><h2>'+esc(s.collectionTitle)+'</h2></div>' +
+    '<a class="btn-outline-dark" href="#/contents">'+esc(ui.viewContents)+'</a></div>' +
+    '<div class="cards" style="margin-top:2.5rem">'+first+'</div>' +
+  '</section>' +
+  '<section class="closing" style="background-image:url('+esc(s.marbleImage)+')">' +
+    '<div class="row"><span class="rule"></span><p class="std">'+esc(s.livingStandard)+'</p><span class="rule"></span></div>' +
+    '<p class="mark">'+esc(s.effectMark)+'</p>' +
+    '<blockquote>&ldquo;'+esc(s.quote)+'&rdquo;</blockquote>' +
+    '<p class="close-lines">'+esc(s.closeLines[0])+'<br/>'+esc(s.closeLines[1])+'</p>' +
+  '</section>';
+}
+function pageContents(){
+  var ui=UI(), s=SITE();
+  var secs = CHAPS().map(function(ch){
+    var items = DATA.recipes.filter(function(r){ return r.chapter===ch.id; }).map(function(r0){
+      var r=R(r0.slug);
+      return '<li><a href="#/recipes/'+r.slug+'"><span class="cn">'+pad2(r.n)+'</span><span class="ct">'+esc(r.title)+'</span></a></li>';
+    }).join("");
+    return '<section style="margin-top:3rem"><div class="chap-head"><h2>'+esc(ch.name)+'</h2><span>'+esc(ch.range)+'</span></div><ol class="contents-list">'+items+'</ol></section>';
+  }).join("");
+  return '<div class="wrap-3xl"><p class="kicker">'+esc(s.contentsKicker)+'</p>' +
+    '<h1 class="page-title">'+esc(s.contentsTitle)+'</h1><div class="gold-rule" style="margin-top:1.25rem"></div>' +
+    '<p style="margin-top:1.5rem;max-width:36rem;line-height:1.7">'+esc(s.contentsIntro)+'</p>' +
+    '<div style="margin-top:1rem">'+secs+'</div>' +
+    '<figure class="contents-fig"><img src="'+esc(s.noteImage)+'" alt="'+esc(s.contentsNoteAlt)+'" loading="lazy" /></figure></div>';
+}
+function collGridHtml(){
+  var q = collState.q.trim().toLowerCase();
+  var list = DATA.recipes.filter(function(r0){
+    var r = R(r0.slug);
+    if (collState.chapter && r.chapter!==collState.chapter) return false;
+    if (collState.savedOnly && !isSaved(r.slug)) return false;
+    if (!q) return true;
+    var en = recipeEn(r.slug);
+    var hay = [r.title, r.purpose, r.intro, en.title, en.purpose].concat(r.ingredients).concat(en.ingredients).join(" ").toLowerCase();
+    return hay.indexOf(q)>=0;
+  });
+  if (!list.length) return '<p class="collection-empty">'+esc(UI().collectionEmpty)+'</p>';
+  return '<div class="cards" style="margin-top:2.5rem">'+list.map(function(r0){ return cardHtml(R(r0.slug)); }).join("")+'</div>';
+}
+function pageCollection(){
+  var ui=UI();
+  var chips = '<button type="button" class="chip-btn'+(!collState.chapter?" on":"")+'" onclick="setChapter(null)">'+esc(ui.filterAll)+' '+DATA.recipes.length+'</button>' +
+    CHAPS().map(function(ch){ return '<button type="button" class="chip-btn'+(collState.chapter===ch.id?" on":"")+'" onclick="setChapter(\''+ch.id+'\')">'+esc(ch.name)+'</button>'; }).join("") +
+    '<button type="button" class="chip-btn'+(collState.savedOnly?" on":"")+'" onclick="toggleSavedFilter()">'+esc(ui.filterSaved)+'</button>';
+  return '<div class="wrap-6xl"><p class="kicker">'+esc(ui.collectionKicker)+'</p>' +
+    '<h1 class="page-title">'+esc(ui.collectionTitle)+'</h1>' +
+    '<p style="margin-top:.75rem;max-width:36rem;color:var(--muted);line-height:1.6">'+esc(ui.collectionIntro)+'</p>' +
+    '<div style="margin-top:2rem"><label><span class="sr-only">'+esc(ui.searchLabel)+'</span>' +
+    '<input id="collSearch" class="search-input" type="text" value="'+esc(collState.q)+'" placeholder="'+esc(ui.searchPlaceholder)+'" oninput="onSearch(this.value)" /></label>' +
+    '<div class="filter-row">'+chips+'</div></div>' +
+    '<div id="collGrid">'+collGridHtml()+'</div></div>';
+}
+function pageRecipe(slug){
+  var ui=UI(), s=SITE(), r=R(slug);
+  if (!r) return '<div class="wrap-3xl" style="padding-top:5rem;padding-bottom:5rem"><h1 style="font-family:var(--font-display);font-size:2.25rem">'+esc(ui.notInBook)+'</h1><a href="#/collection" style="display:inline-flex;min-height:44px;align-items:center;margin-top:1.5rem;color:var(--gold)">'+esc(ui.returnCollection)+'</a></div>';
+  if (recipeView.slug!==slug){ recipeView={slug:slug, servings:r.servings, msg:""}; }
+  var servings = recipeView.servings;
+  var factor = servings / r.servings;
+  var en = recipeEn(slug);
+  var ingLines = (lang==="es" ? r.ingredients : en.ingredients).map(function(line){ return nt(line, factor); });
+  var saved = isSaved(slug);
+  var nut = "";
+  if (r.nutrition && r.nutrition.cal>0){
+    var rows = [[ui.nutCal, r.nutrition.cal],[ui.nutProtein, r.nutrition.protein+"g"],[ui.nutCarbs, r.nutrition.carbs+"g"],[ui.nutFat, r.nutrition.fat+"g"],[ui.nutFiber, r.nutrition.fiber+"g"]];
+    nut = '<div class="nutrition"><p style="font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)">'+esc(s.series)+'</p><dl>' +
+      rows.map(function(x){ return '<div><dt>'+esc(x[0])+'</dt><dd>'+esc(x[1])+'</dd></div>'; }).join("") +
+      '</dl><p class="per">'+esc(ui.perServing)+'</p></div>';
+  }
+  var extra = "";
+  var enExtra = en.pairing || en.compass || (en.paths && en.paths.simple);
+  if (enExtra){
+    var blocks = "";
+    if (en.pairing) blocks += '<div><h2>'+esc(ui.pairsWith)+'</h2><p>'+esc(en.pairing)+'</p></div>';
+    if (en.compass) blocks += '<div><h2>'+esc(ui.compass)+'</h2><p>'+esc(en.compass)+'</p></div>';
+    if (en.paths && en.paths.simple) blocks += '<div><h2>'+esc(ui.threePaths)+'</h2><dl style="margin-top:.75rem;display:flex;flex-direction:column;gap:.75rem">' +
+      [[ui.pathSimple,en.paths.simple],[ui.pathElevated,en.paths.elevated],[ui.pathDivine,en.paths.divine]].map(function(x){ return '<div><dt>'+esc(x[0])+'</dt><dd>'+esc(x[1])+'</dd></div>'; }).join("")+'</dl></div>';
+    extra = '<div class="extra-box">'+blocks+'</div>';
+  }
+  return '<article>' +
+    '<div class="recipe-hero"><div class="frame"><img src="'+esc(r.image)+'" alt="'+esc(r.title)+'" /></div></div>' +
+    '<div class="recipe-body">' +
+      '<p class="kicker">'+pad2(r.n)+' · '+esc((chapterOf(r.chapter)||{}).name||"")+'</p>' +
+      '<h1>'+esc(r.title)+'</h1>' +
+      '<div style="margin-top:1rem">'+purposePills(r.purpose)+'</div>' +
+      (r.intro ? '<p class="recipe-intro">'+esc(r.intro)+'</p>' : '') +
+      '<div class="recipe-actions">' +
+        '<a class="pill-gold" href="#/cook/'+r.slug+'">'+esc(ui.cookThis)+'</a>' +
+        '<button type="button" class="pill-gold" onclick="addToMarketFromRecipe()">'+esc(ui.addToMarket)+'</button>' +
+        '<button type="button" class="pill-gold" onclick="toggleSave(\''+r.slug+'\')">'+esc(saved?ui.savedBtn:ui.save)+'</button>' +
+      '</div>' +
+      (recipeView.msg ? '<p class="added-msg" role="status">'+esc(recipeView.msg)+'</p>' : '') +
+      '<div class="ing-head"><h2>'+esc(ui.ingredients)+'</h2>' +
+        '<div class="stepper"><button type="button" aria-label="'+esc(ui.fewerServings)+'" onclick="bumpServings(-1)">&minus;</button>' +
+        '<span class="sv">'+servings+' '+esc(unitWord(r, servings))+'</span>' +
+        '<button type="button" aria-label="'+esc(ui.moreServings)+'" onclick="bumpServings(1)">+</button></div></div>' +
+      '<ul class="ing-list">'+ingLines.map(function(line){ return '<li>'+esc(line)+'</li>'; }).join("")+'</ul>' +
+      '<ol class="steps-list">'+r.steps.map(function(st,i){ return '<li><span class="sn">'+pad2(i+1)+'</span><p>'+esc(st)+'</p></li>'; }).join("")+'</ol>' +
+      nut + extra +
+      '<div class="serve-box"><h2>'+esc(ui.serveTitle)+'</h2><p>'+esc(SITE().serveNote)+'</p></div>' +
+    '</div></article>';
+}
+function pageCook(slug){
+  var ui=UI(), r=R(slug);
+  if (!r) return '<div class="wrap-3xl" style="padding-top:5rem;padding-bottom:5rem"><p style="font-family:var(--font-display);font-size:1.875rem">'+esc(ui.notInBook)+'</p><a href="#/collection" style="display:inline-flex;min-height:44px;align-items:center;margin-top:1rem;color:var(--gold)">'+esc(ui.collectionLink)+'</a></div>';
+  if (cookView.slug!==slug){ cookView={slug:slug, step:0}; }
+  var step = Math.min(cookView.step, r.steps.length-1);
+  var last = step>=r.steps.length-1;
+  return '<div class="cook"><header>' +
+    '<a class="back-link" href="#/recipes/'+r.slug+'">'+esc(ui.backToPlate)+'</a>' +
+    '<p class="count">'+pad2(step+1)+' / '+pad2(r.steps.length)+'</p></header>' +
+    '<div class="frame"><img src="'+esc(r.image)+'" alt="'+esc(r.title)+'" /></div>' +
+    '<div class="inner"><div><p class="ct-title">'+esc(r.title)+'</p>' +
+    '<p class="ct-step">'+esc(r.steps[step])+'</p>' +
+    '<div class="ct-actions">' +
+      '<button type="button" class="pill-gold" '+(step===0?"disabled":"")+' onclick="cookStep(-1)">'+esc(ui.previous)+'</button>' +
+      (last ? '<a class="pill-gold" href="#/recipes/'+r.slug+'">'+esc(ui.plateIt)+'</a>'
+            : '<button type="button" class="pill-gold" onclick="cookStep(1)">'+esc(ui.nextStep)+'</button>') +
+    '</div></div></div></div>';
+}
+function pageSaved(){
+  var ui=UI();
+  var list = DATA.recipes.filter(function(r){ return isSaved(r.slug); });
+  return '<div class="wrap-6xl"><p class="kicker">'+esc(ui.savedKicker)+'</p>' +
+    '<h1 class="page-title">'+esc(ui.savedTitle)+'</h1>' +
+    (list.length===0
+      ? '<p style="margin-top:1.5rem;max-width:28rem;font-size:1.125rem;color:var(--muted);line-height:1.6">'+esc(ui.savedEmpty)+'</p>'
+      : '<div class="saved-grid">'+list.map(function(r0){ return cardHtml(R(r0.slug)); }).join("")+'</div>') +
+    '<a href="#/collection" style="display:inline-flex;min-height:44px;align-items:center;margin-top:2.5rem;font-size:.875rem;color:var(--gold)">'+esc(ui.allRecipes)+'</a></div>';
+}
+function fmtItem(item){
+  if (lang==="en") return ht(item);
+  var name = DATA.groceryEs[item.key] || item.name;
+  var total = dt(item);
+  if (total==null) return name;
+  var num = tt(total);
+  var pair = UI().marketUnits[item.unit];
+  if (pair) return num+" "+(total>1?pair[1]:pair[0])+" "+name;
+  return num+" "+name;
+}
+function listText(){
+  var ui=UI(), s=SITE();
+  var lines = [s.title+" · "+ui.marketKicker, ""];
+  for (var i=0;i<basket.length;i++) lines.push("• "+fmtItem(basket[i]));
+  return lines.join("\n");
+}
+function pageMarket(){
+  var ui=UI();
+  var head = '<div class="wrap-3xl"><p class="kicker" style="margin-top:.5rem">'+esc(ui.marketKicker)+'</p>' +
+    '<div class="market-head"><h1 class="page-title" style="margin-top:0">'+esc(ui.marketTitle)+'</h1>' +
+    (basket.length>0 ? '<div class="market-tools"><button type="button" onclick="clearChecked()">'+esc(ui.clearChecked)+'</button><button type="button" onclick="clearMarket()">'+esc(ui.clearAll)+'</button></div>' : '') +
+    '</div>';
+  if (basket.length===0){
+    return head + '<p class="market-empty">'+esc(ui.marketEmpty)+'</p>' +
+      '<a href="#/collection" style="display:inline-flex;min-height:44px;align-items:center;margin-top:2.5rem;font-size:.875rem;color:var(--gold)">'+esc(ui.browseCollection)+'</a></div>';
+  }
+  var srcSet = {};
+  basket.forEach(function(it){ (it.parts||[]).forEach(function(p){ srcSet[p.slug]=1; }); });
+  var nsrc = Object.keys(srcSet).length;
+  var open = marketOpenCount();
+  var summary = basket.length+" "+(basket.length===1?ui.marketSummaryOne:ui.marketSummaryMany)+" "+ui.marketFrom+" "+nsrc+" "+(nsrc===1?ui.marketRecipeOne:ui.marketRecipeMany)+". "+ui.marketMatching+" "+(open===0?ui.marketAllChecked:open+" "+ui.marketStill);
+  var items = basket.map(function(it){
+    var parts = (it.parts||[]).map(function(p, idx){
+      var t = R(p.slug); return (idx>0?" · ":"")+'<a href="#/recipes/'+p.slug+'">'+esc(t?t.title:p.title)+'</a>';
+    }).join("");
+    return '<li><div class="market-row">' +
+      '<label class="market-check"><input type="checkbox" '+(it.checked?"checked":"")+' onchange="toggleMarketItem(\''+it.id+'\')" aria-label="'+esc(ui.checkPrefix+" "+fmtItem(it))+'" /></label>' +
+      '<div class="market-item"><p class="market-name'+(it.checked?" done":"")+'">'+esc(fmtItem(it))+'</p><p class="market-parts">'+parts+'</p></div>' +
+      '<div class="market-bump"><button type="button" aria-label="'+esc(ui.lessPrefix+" "+fmtItem(it))+'" onclick="bumpMarketItem(\''+it.id+'\',-1)">'+ICON_MINUS+'</button>' +
+      '<button type="button" aria-label="'+esc(ui.morePrefix+" "+fmtItem(it))+'" onclick="bumpMarketItem(\''+it.id+'\',1)">'+ICON_PLUS+'</button></div>' +
+    '</div></li>';
+  }).join("");
+  return head +
+    '<p class="market-summary">'+esc(summary)+'</p>' +
+    '<ul class="market-list">'+items+'</ul>' +
+    '<div class="basket-foot"><div><p class="kicker">'+esc(ui.basket)+'</p><p class="basket-num">'+open+'</p><p class="basket-sub">'+esc(ui.stillToBuy)+'</p></div>' +
+    '<p class="basket-right">'+(basket.length-open)+' '+esc(ui.checkedWord)+'<br/>'+esc(ui.quantitiesCombined)+'</p></div>' +
+    '<div class="send-panel"><h2>'+esc(ui.sendTitle)+'</h2><div class="send-actions">' +
+      '<button type="button" class="pill-gold" onclick="emailList()">'+esc(ui.emailList)+'</button>' +
+      '<button type="button" class="pill-gold" onclick="textList()">'+esc(ui.textList)+'</button>' +
+      '<button type="button" class="pill-gold" onclick="copyList()">'+esc(ui.copyList)+'</button>' +
+    '</div><p class="send-msg" id="sendMsg" role="status"></p></div>' +
+    '<a href="#/collection" style="display:inline-flex;min-height:44px;align-items:center;margin-top:2.5rem;font-size:.875rem;color:var(--gold)">'+esc(ui.browseCollection)+'</a></div>';
+}
+function pageEffect(){
+  var s=SITE();
+  var bmsAlt = s.pillars.map(function(p){ return p.name+": "+p.line; }).join(" ");
+  return '<section class="casta-pages">' +
+    '<figure><img src="assets/images/casta-effect.jpg" alt="'+esc(s.series+" — "+s.effectHero[0]+" "+s.effectHero[1])+'" /></figure>' +
+    '<figure><img src="assets/images/body-mind-soul.jpg" alt="'+esc(bmsAlt)+'" loading="lazy" /></figure>' +
+    '<figure><img src="assets/images/author-note.jpg" alt="'+esc(s.effectNoteAlt)+'" loading="lazy" /></figure></section>';
+}
+function pageNote(){
+  var s=SITE();
+  return '<article class="note-page"><img src="'+esc(s.noteImage)+'" alt="'+esc(s.notePageAlt)+'" /></article>';
+}
+
+/* ---------- Actions ---------- */
+function toggleMenu(){ menuOpen=!menuOpen; renderShell(); }
+function closeMenu(){ if(menuOpen){ menuOpen=false; renderShell(); } }
+function setLang(l){ if (l!==lang){ lang=l; document.documentElement.lang = (l==="es"?"es":"en"); syncDlLabels(); render(); } }
+function toggleSave(slug){
+  var i = savedSlugs.indexOf(slug);
+  if (i>=0) savedSlugs.splice(i,1); else savedSlugs.push(slug);
+  render();
+}
+function setChapter(id){ collState.chapter=id; render(); var el=qs("#collSearch"); if(el){ el.focus(); } }
+function toggleSavedFilter(){ collState.savedOnly=!collState.savedOnly; render(); }
+function onSearch(v){ collState.q=v; var g=qs("#collGrid"); if (g) g.innerHTML=collGridHtml(); }
+function bumpServings(d){
+  var r=R(recipeView.slug); if(!r) return;
+  recipeView.servings = Math.max(1, Math.min(r.servings*4, recipeView.servings+d));
+  render();
+}
+function addToMarketFromRecipe(){
+  var en = recipeEn(recipeView.slug); if(!en) return;
+  var factor = recipeView.servings / en.servings;
+  var lines = en.ingredients.map(function(line){ return nt(line, factor); });
+  var res = pt(basket, en.slug, en.title, lines);
+  basket = res.basket;
+  recipeView.msg = res.added ? UI().addedMsg : UI().alreadyMsg;
+  render();
+}
+function toggleMarketItem(id){ basket = basket.map(function(it){ return it.id===id ? Object.assign({}, it, {checked:!it.checked}) : it; }); render(); }
+function bumpMarketItem(id, d){ basket = basket.map(function(it){ return it.id===id ? gt(it, d) : it; }); render(); }
+function clearChecked(){ basket = basket.filter(function(it){ return !it.checked; }); render(); }
+function clearMarket(){ basket = []; render(); }
+function cookStep(d){ var r=R(cookView.slug); if(!r) return; cookView.step = Math.max(0, Math.min(r.steps.length-1, cookView.step+d)); render(); }
+function buyBook(){
+  if (STRIPE_PAYMENT_LINK){ window.open(STRIPE_PAYMENT_LINK, "_blank", "noopener"); return; }
+  var n = qs("#buyNote"); if (n) n.hidden = false;
+}
+function followLink(url){ var a=document.createElement("a"); a.href=url; document.body.appendChild(a); a.click(); document.body.removeChild(a); }
+function emailList(){ followLink("mailto:?subject="+encodeURIComponent(UI().emailSubject)+"&body="+encodeURIComponent(listText())); }
+function textList(){ followLink("sms:?&body="+encodeURIComponent(listText())); }
+function copyList(){
+  var ui=UI(), done=function(ok){ var m=qs("#sendMsg"); if(m) m.textContent = ok?ui.copied:ui.copyFailed; };
+  if (navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(listText()).then(function(){ done(true); }, function(){ fallbackCopy(done); });
+  } else { fallbackCopy(done); }
+}
+function fallbackCopy(done){
+  try {
+    var ta=document.createElement("textarea");
+    ta.value=listText(); ta.style.position="fixed"; ta.style.opacity="0";
+    document.body.appendChild(ta); ta.select();
+    var ok=document.execCommand("copy");
+    document.body.removeChild(ta); done(!!ok);
+  } catch(e){ done(false); }
+}
+
+/* ---------- Downloads ---------- */
+function openDownloads(){ qs("#dlSheet").classList.add("open"); }
+function closeDownloads(){ qs("#dlSheet").classList.remove("open"); }
+function syncDlLabels(){ var ui=UI(); qs("#dlTitle").textContent=ui.downloadBook; qs("#dlHtml").textContent=ui.dlHtml; qs("#dlTxt").textContent=ui.dlTxt; }
+function saveFile(name, content, type){
+  var blob = new Blob([content], {type:type});
+  var url = URL.createObjectURL(blob);
+  var a = document.createElement("a");
+  a.href=url; a.download=name;
+  document.body.appendChild(a); a.click();
+  document.body.removeChild(a);
+  setTimeout(function(){ URL.revokeObjectURL(url); }, 4000);
+}
+function bookFileBase(){ return lang==="es" ? "The-Divine-Table-Book-V-ES" : "The-Divine-Table-Book-V"; }
+function recipeTextBlock(r, ui){
+  var lines = [];
+  lines.push(pad2(r.n)+" · "+r.title);
+  lines.push(r.purpose);
+  if (r.intro) lines.push(r.intro);
+  lines.push(ui.dlServings+": "+r.servings+" "+unitWord(r, r.servings));
+  lines.push("");
+  lines.push(ui.dlIngredients);
+  r.ingredients.forEach(function(x){ lines.push("- "+x); });
+  lines.push("");
+  lines.push(ui.dlMethod);
+  r.steps.forEach(function(x,i){ lines.push((i+1)+". "+x); });
+  if (r.nutrition && r.nutrition.cal>0){
+    lines.push("");
+    lines.push(ui.dlNutrition+": "+r.nutrition.cal+" "+ui.calUnit+" · "+r.nutrition.protein+"g "+ui.nutProtein+" · "+r.nutrition.carbs+"g "+ui.nutCarbs+" · "+r.nutrition.fat+"g "+ui.nutFat+" · "+r.nutrition.fiber+"g "+ui.nutFiber+" ("+ui.dlPerServing+")");
+  }
+  return lines.join("\n");
+}
+function bookText(){
+  var ui=UI(), s=SITE(), out=[];
+  out.push(s.series.toUpperCase());
+  out.push(s.title);
+  out.push(s.subtitle);
+  out.push(s.byline);
+  out.push("");
+  out.push(ui.dlContents);
+  DATA.recipes.forEach(function(r0){ var r=R(r0.slug); out.push(pad2(r.n)+"  "+r.title); });
+  CHAPS().forEach(function(ch){
+    out.push("");
+    out.push("========================================");
+    out.push(ch.name+"  ("+ch.range+")");
+    out.push(ch.line);
+    out.push("========================================");
+    DATA.recipes.filter(function(r){ return r.chapter===ch.id; }).forEach(function(r0){
+      out.push("");
+      out.push(recipeTextBlock(R(r0.slug), ui));
+    });
+  });
+  out.push("");
+  out.push(s.effectSignoff);
+  out.push(s.siteUrl);
+  return out.join("\n");
+}
+function bookHtml(){
+  var ui=UI(), s=SITE();
+  var toc = DATA.recipes.map(function(r0){ var r=R(r0.slug); return '<li><span>'+pad2(r.n)+'</span> '+esc(r.title)+'</li>'; }).join("");
+  var body = CHAPS().map(function(ch){
+    var rs = DATA.recipes.filter(function(r){ return r.chapter===ch.id; }).map(function(r0){
+      var r=R(r0.slug);
+      var nut = (r.nutrition && r.nutrition.cal>0) ? '<p class="nut">'+r.nutrition.cal+' '+esc(ui.calUnit)+' · '+r.nutrition.protein+'g '+esc(ui.nutProtein)+' · '+r.nutrition.carbs+'g '+esc(ui.nutCarbs)+' · '+r.nutrition.fat+'g '+esc(ui.nutFat)+' · '+r.nutrition.fiber+'g '+esc(ui.nutFiber)+' ('+esc(ui.dlPerServing)+')</p>' : '';
+      return '<article><h3>'+pad2(r.n)+' · '+esc(r.title)+'</h3><p class="pur">'+esc(r.purpose)+'</p>' +
+        (r.intro?'<p>'+esc(r.intro)+'</p>':'') +
+        '<p class="sv">'+esc(ui.dlServings)+': '+r.servings+' '+esc(unitWord(r, r.servings))+'</p>' +
+        '<h4>'+esc(ui.dlIngredients)+'</h4><ul>'+r.ingredients.map(function(x){ return '<li>'+esc(x)+'</li>'; }).join("")+'</ul>' +
+        '<h4>'+esc(ui.dlMethod)+'</h4><ol>'+r.steps.map(function(x){ return '<li>'+esc(x)+'</li>'; }).join("")+'</ol>'+nut+'</article>';
+    }).join("");
+    return '<section><h2>'+esc(ch.name)+' <small>'+esc(ch.range)+'</small></h2><p class="line">'+esc(ch.line)+'</p>'+rs+'</section>';
+  }).join("");
+  return '<!doctype html>\n<html lang="'+(lang==="es"?"es":"en")+'"><head><meta charset="utf-8" /><title>'+esc(s.title)+'</title>' +
+    '<style>body{font-family:Georgia,serif;background:#f6f0e6;color:#1c1814;max-width:44rem;margin:0 auto;padding:2.5rem 1.25rem;line-height:1.65}' +
+    'h1{font-size:2.8rem;line-height:1.05;margin:.4rem 0}h2{font-size:2rem;margin-top:3rem;border-bottom:1px solid #a6853a;padding-bottom:.4rem}' +
+    'h3{font-size:1.5rem;margin-top:2.2rem}.kick{letter-spacing:.28em;text-transform:uppercase;color:#a6853a;font-size:.7rem}' +
+    '.pur{color:#7a6f62;font-style:italic}.sv{color:#7a6f62}h4{margin:1rem 0 .3rem;letter-spacing:.12em;text-transform:uppercase;font-size:.75rem;color:#a6853a}' +
+    'ul,ol{margin:.3rem 0 0 1.2rem;padding:0}.toc{list-style:none;margin-left:0}.toc span{color:#a6853a;margin-right:.6rem}.nut{color:#7a6f62;font-size:.9rem}</style></head><body>' +
+    '<p class="kick">'+esc(s.series)+'</p><h1>'+esc(s.title)+'</h1><p class="pur">'+esc(s.subtitle)+'</p><p>'+esc(s.byline)+'</p>' +
+    '<h2>'+esc(ui.dlContents)+'</h2><ul class="toc">'+toc+'</ul>' + body +
+    '<p style="margin-top:3rem">'+esc(s.effectSignoff)+'<br/><a href="'+esc(s.siteUrl)+'">'+esc(s.siteUrl)+'</a></p></body></html>';
+}
+function downloadHtml(){ saveFile(bookFileBase()+".html", bookHtml(), "text/html"); closeDownloads(); }
+function downloadTxt(){ saveFile(bookFileBase()+".txt", bookText(), "text/plain"); closeDownloads(); }
+
+/* ---------- Render ---------- */
+function render(){
+  route = parseRoute();
+  menuOpen = false;
+  renderShell();
+  var html = "";
+  switch(route.name){
+    case "home": html = pageHome(); break;
+    case "contents": html = pageContents(); break;
+    case "collection": html = pageCollection(); break;
+    case "recipe": html = pageRecipe(route.slug); break;
+    case "cook": html = pageCook(route.slug); break;
+    case "saved": html = pageSaved(); break;
+    case "market": html = pageMarket(); break;
+    case "effect": html = pageEffect(); break;
+    case "note": html = pageNote(); break;
+    default: html = pageHome();
+  }
+  qs("#app").innerHTML = html;
+}
+window.addEventListener("hashchange", function(){ render(); window.scrollTo(0,0); });
+document.addEventListener("keydown", function(e){
+  if (route.name==="cook"){
+    if (e.key==="ArrowRight") cookStep(1);
+    if (e.key==="ArrowLeft") cookStep(-1);
+  }
+  if (e.key==="Escape") closeDownloads();
+});
+qs("#dlScrim").addEventListener("click", closeDownloads);
+qs("#dlHtml").addEventListener("click", downloadHtml);
+qs("#dlTxt").addEventListener("click", downloadTxt);
+syncDlLabels();
+render();
+
+</script>
+</body>
+</html>
