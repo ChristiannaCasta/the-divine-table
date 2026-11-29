@@ -45,6 +45,6 @@ World Nectar: 72 numbered recipes gathered from the world's tables.
 Status: In book form · KDP files built Nov 29, 2026
 Author: Christianna Casta · Series: Prompts Vault, Book 1
 
-The novel of the Prompts Vault system, under The Casta Method: Marcus Hale, Agent 888, and the golden key. Built for KDP in two editions from her manuscript with not one word changed: a printable 6 x 9 paperback (29 pages, her dedication standing after the title page) and a Kindle e-book. Her cover is built; the companion film is added here the moment it is finished.
+The novel of the Prompts Vault system, under The Casta Method: Marcus Hale, Agent 888, and the golden key. Built for KDP in two editions from her manuscript with not one word changed: a printable 6 x 9 paperback (82 pages, her dedication standing after the title page, and 51 pictures from her own film frames matched to the chapters, with her title and name on the spine) and a Kindle e-book. Her cover is built; the companion film is added here the moment it is finished.
 
 © Christianna Casta, Inc. All rights reserved. Book interiors are sold content and are not published in this repository.
